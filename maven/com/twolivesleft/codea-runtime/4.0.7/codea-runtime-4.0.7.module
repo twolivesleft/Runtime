@@ -1,0 +1,130 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "com.twolivesleft",
+    "module": "codea-runtime",
+    "version": "4.0.7",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "8.11.1"
+    }
+  },
+  "variants": [
+    {
+      "name": "releaseVariantReleaseApiPublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.0.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "codea-runtime-4.0.7.aar",
+          "url": "codea-runtime-4.0.7.aar",
+          "size": 20197403,
+          "sha512": "357b727acd5d37ca3a43e3972740babd9f3efa977c4d3344ead92f440fdcf79388fb0328d4948a1e728edcfdd6245a10f3dd122b73c5e22de9a61c894ffce01d",
+          "sha256": "1693f7c4f280d6ba01eee8324f0c7ec55b7b328931f0c31b0a32a1598f7c527b",
+          "sha1": "1349126d48448e5e82b0777a7d56823786c45337",
+          "md5": "cfc5f0d270c8555aa842e729ef2950f0"
+        }
+      ]
+    },
+    {
+      "name": "releaseVariantReleaseRuntimePublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "androidx.core",
+          "module": "core-ktx",
+          "version": {
+            "requires": "1.15.0"
+          }
+        },
+        {
+          "group": "androidx.appcompat",
+          "module": "appcompat",
+          "version": {
+            "requires": "1.7.0"
+          }
+        },
+        {
+          "group": "com.google.android.material",
+          "module": "material",
+          "version": {
+            "requires": "1.12.0"
+          }
+        },
+        {
+          "group": "androidx.games",
+          "module": "games-activity",
+          "version": {
+            "requires": "4.4.1"
+          }
+        },
+        {
+          "group": "androidx.compose",
+          "module": "compose-bom",
+          "version": {
+            "requires": "2025.06.00"
+          },
+          "attributes": {
+            "org.gradle.category": "platform"
+          }
+        },
+        {
+          "group": "androidx.compose.ui",
+          "module": "ui"
+        },
+        {
+          "group": "androidx.compose.foundation",
+          "module": "foundation"
+        },
+        {
+          "group": "androidx.compose.material3",
+          "module": "material3"
+        },
+        {
+          "group": "androidx.compose.material",
+          "module": "material-icons-extended"
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.0.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "codea-runtime-4.0.7.aar",
+          "url": "codea-runtime-4.0.7.aar",
+          "size": 20197403,
+          "sha512": "357b727acd5d37ca3a43e3972740babd9f3efa977c4d3344ead92f440fdcf79388fb0328d4948a1e728edcfdd6245a10f3dd122b73c5e22de9a61c894ffce01d",
+          "sha256": "1693f7c4f280d6ba01eee8324f0c7ec55b7b328931f0c31b0a32a1598f7c527b",
+          "sha1": "1349126d48448e5e82b0777a7d56823786c45337",
+          "md5": "cfc5f0d270c8555aa842e729ef2950f0"
+        }
+      ]
+    }
+  ]
+}
