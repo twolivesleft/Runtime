@@ -90,10 +90,6 @@ public struct CloudDirectoryHelper {
   @objc public var templateProjects: [RuntimeKit::Project] {
     @objc get
   }
-  public var sortOrder: RuntimeKit::ProjectCollectionSorting {
-    get
-    set
-  }
   public static func isProjectStringValid(_ projectString: Swift::String) -> Swift::Bool
   @objc public func saveProject(_ project: RuntimeKit::Project) -> Swift::Bool
   @objc public func embedDependenciesIntoProject(_ project: RuntimeKit::Project)
@@ -158,9 +154,6 @@ public struct ProjectRepositoryMetadata : Swift::Codable {
     public func encode(to encoder: any Swift::Encoder) throws
     public init(from decoder: any Swift::Decoder) throws
   }
-  public func visibility(forCollection collection: RuntimeKit::ProjectCollection) -> RuntimeKit::ProjectRepositoryMetadata.RuntimeKit::CollectionVisibility
-  public func type(forCollection collection: RuntimeKit::ProjectCollection) -> RuntimeKit::ProjectRepositoryMetadata.RuntimeKit::CollectionType
-  public func order(for name: Swift::String) -> Swift::Int
   public func order(forCollection collection: RuntimeKit::ProjectCollection) -> Swift::Int
   public func localizedTitleKey(forCollection collection: RuntimeKit::ProjectCollection) -> Swift::String?
   public func encode(to encoder: any Swift::Encoder) throws
@@ -168,9 +161,6 @@ public struct ProjectRepositoryMetadata : Swift::Codable {
 }
 extension RuntimeKit::ProjectRepositoryMetadata {
   public func updateCollections(_ collections: [RuntimeKit::ProjectCollection]) -> RuntimeKit::ProjectRepositoryMetadata
-  public func updateCollections(names: [Swift::String]) -> RuntimeKit::ProjectRepositoryMetadata
-  public func updateOrders(_ orders: [(Swift::Int, Swift::String)]) -> RuntimeKit::ProjectRepositoryMetadata
-  public func updateVisibility(_ visibility: RuntimeKit::ProjectRepositoryMetadata.RuntimeKit::CollectionVisibility, forCollection collection: RuntimeKit::ProjectCollection) -> RuntimeKit::ProjectRepositoryMetadata?
   public func updateLocalizedTitleKey(_ localizedTitleKey: Swift::String?, forCollection collection: RuntimeKit::ProjectCollection) -> RuntimeKit::ProjectRepositoryMetadata?
 }
 @_inheritsConvenienceInitializers @objc public class OSCManager : ObjectiveC::NSObject {
@@ -197,6 +187,10 @@ extension RuntimeKit::ProjectRepositoryMetadata {
   @objc func repositoryDidReload(_ repository: RuntimeKit::ProjectRepository)
 }
 @objc @_inheritsConvenienceInitializers public class ProjectRepository : AssetKit::DirectoryMonitor, RuntimeKit::ProjectCollectionDelegate {
+  public static let projectListDidChange: Foundation::Notification.Foundation::Name
+  public var initialScanCompleted: Swift::Bool {
+    get
+  }
   public var delegate: Tools::MulticastDelegate<any RuntimeKit::ProjectCollectionRepositoryDelegate>
   @objc deinit
   public var rootCollection: RuntimeKit::ProjectCollection? {
@@ -211,16 +205,10 @@ extension RuntimeKit::ProjectRepositoryMetadata {
   public var nonEmptyCollections: [RuntimeKit::ProjectCollection] {
     get
   }
-  public func isCollectionVisible(_ collection: RuntimeKit::ProjectCollection) -> Swift::Bool
-  public func setCollectionVisible(_ collection: RuntimeKit::ProjectCollection, visible: Swift::Bool)
-  public func isCollectionVisibleAtIndex(_ index: Swift::Int) -> Swift::Bool
-  public func setCollectionVisible(atIndex index: Swift::Int, visible: Swift::Bool)
   public func localizedName(_ collection: RuntimeKit::ProjectCollection) -> Swift::String?
   public func localizedNameAtIndex(_ index: Swift::Int) -> Swift::String?
   public func applyLocalizationKeys(_ localizationKeys: [Swift::String : Swift::String])
-  public func order(for name: Swift::String) -> Swift::Int
   public func order(for collection: RuntimeKit::ProjectCollection) -> Swift::Int
-  public func updateOrders(_ orders: [(Swift::Int, Swift::String)])
   public func createCollection(withName name: Swift::String, completion: @escaping (RuntimeKit::ProjectCollection?, (any Swift::Error)?) -> ())
   public func deleteCollection(withName name: Swift::String, completion: @escaping ((any Swift::Error)?) -> ())
   override public func shouldManageUrl(_ url: Foundation::URL) -> Swift::Bool
@@ -324,16 +312,6 @@ extension RuntimeKit::ProjectManager {
   @objc public func codea(_ controller: RuntimeKit::ThreadedRuntimeViewController, didCreateLuaState L: Swift::OpaquePointer, isValidating validating: Swift::Bool)
   @objc deinit
 }
-@objc public enum ProjectCollectionSorting : Swift::Int {
-  case date
-  case name
-  case ordered
-  public init?(rawValue: Swift::Int)
-  public typealias RawValue = Swift::Int
-  public var rawValue: Swift::Int {
-    get
-  }
-}
 @objc public protocol ProjectCollectionDelegate : ObjectiveC::NSObjectProtocol {
   @objc func projectCollection(_ collection: RuntimeKit::ProjectCollection, removedProject project: RuntimeKit::Project, at index: Swift::Int)
   @objc func projectCollection(_ collection: RuntimeKit::ProjectCollection, insertedProject project: RuntimeKit::Project, at index: Swift::Int)
@@ -360,17 +338,17 @@ extension RuntimeKit::ProjectManager {
   public var isBuiltIn: Swift::Bool {
     get
   }
-  @objc public var sortOrder: RuntimeKit::ProjectCollectionSorting {
-    @objc get
-    @objc set
-  }
   @objc public var sortedProjects: [RuntimeKit::Project] {
     @objc get
   }
-  public static func projects(_ projects: [RuntimeKit::Project], sortedBy sortOption: RuntimeKit::ProjectCollectionSorting, isBuiltIn: Swift::Bool) -> [RuntimeKit::Project]
   override public func shouldManageUrl(_ url: Foundation::URL) -> Swift::Bool
   override public func itemChanged(_ url: Foundation::URL, change: AssetKit::DirectoryMonitor.AssetKit::ChangeType)
   public static func == (lhs: RuntimeKit::ProjectCollection, rhs: RuntimeKit::ProjectCollection) -> Swift::Bool
+}
+extension Foundation::URL {
+  public var iCloudProjectPlaceholderFilename: Swift::String? {
+    get
+  }
 }
 extension RuntimeKit::RuntimeOutputType : Swift::Equatable {}
 extension RuntimeKit::RuntimeOutputType : Swift::Hashable {}
@@ -380,6 +358,3 @@ extension RuntimeKit::ProjectRepositoryMetadata.RuntimeKit::CollectionVisibility
 extension RuntimeKit::ProjectRepositoryMetadata.RuntimeKit::CollectionType : Swift::Equatable {}
 extension RuntimeKit::ProjectRepositoryMetadata.RuntimeKit::CollectionType : Swift::Hashable {}
 extension RuntimeKit::ProjectRepositoryMetadata.RuntimeKit::CollectionType : Swift::RawRepresentable {}
-extension RuntimeKit::ProjectCollectionSorting : Swift::Equatable {}
-extension RuntimeKit::ProjectCollectionSorting : Swift::Hashable {}
-extension RuntimeKit::ProjectCollectionSorting : Swift::RawRepresentable {}

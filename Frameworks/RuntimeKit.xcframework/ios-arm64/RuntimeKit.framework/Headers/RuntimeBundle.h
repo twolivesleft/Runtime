@@ -47,6 +47,7 @@
 - (BOOL) isFileValid:(nonnull NSString*)path;
 
 - (void) invalidateLastModifiedDate;
+- (void) invalidateBundleContents;
 - (void) updateLastModifiedDate:(nonnull NSDate *)date updateFileAttributes:(BOOL)update;
 - (void) updateLastModifiedDate:(nonnull NSDate *)date;
 

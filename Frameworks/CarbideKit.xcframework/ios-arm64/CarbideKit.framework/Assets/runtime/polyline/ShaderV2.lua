@@ -36,22 +36,22 @@
                 uniform int miter;
                 #endif
 
-                layout (location = POSITION) in vec4 a_position;
-                layout (location = TEXCOORD0) in vec3 a_texcoord0;
-                layout (location = TEXCOORD1) in vec3 a_texcoord1;
-                layout (location = COLOR0) in vec4 a_color0;
+                layout (location = POSITION) in vec4 position;
+                layout (location = TEXCOORD0) in vec3 uv;
+                layout (location = TEXCOORD1) in vec3 uv1;
+                layout (location = COLOR0) in vec4 color;
 
                 layout (location = 0) noperspective out vec4 v_color0;
                 layout (location = 1) noperspective out float v_edge;
 
                 void main()
                 {
-                    vec3 prev = a_texcoord0;
-                    vec3 next = a_texcoord1;
+                    vec3 prev = uv;
+                    vec3 next = uv1;
 
                     vec2 aspectVec = vec2(u_viewRect.z / u_viewRect.w, 1.0);
                     vec4 previousProjected = u_modelViewProj * vec4(prev, 1.0);
-                    vec4 currentProjected = u_modelViewProj * vec4(a_position.xyz, 1.0);
+                    vec4 currentProjected = u_modelViewProj * vec4(position.xyz, 1.0);
                     vec4 nextProjected = u_modelViewProj * vec4(next, 1.0);
 
                     //get 2D screen space with W divide and aspect correction
@@ -61,7 +61,7 @@
 
                     float thicknessNorm = 2.0 * thickness / u_viewRect.w;
                     float len = thicknessNorm;
-                    float orientation = a_position.w;
+                    float orientation = position.w;
 
                     v_edge = orientation;
 
@@ -103,7 +103,7 @@
 
                     gl_Position = vec4((currentScreen + offset) / aspectVec * currentProjected.w, currentProjected.z, currentProjected.w);
 
-                    v_color0 = a_color0;
+                    v_color0 = color;
                 }
             ]],
 

@@ -499,6 +499,53 @@
                 ]
               },
               {
+                "kind": "Constructor",
+                "name": "init",
+                "printedName": "init(url:downloadingStatus:isDownloading:isShared:)",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "MetadataItem",
+                    "printedName": "AssetKit.MetadataMonitor.MetadataItem",
+                    "usr": "s:8AssetKit15MetadataMonitorC0C4ItemV"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "URL",
+                    "printedName": "Foundation.URL",
+                    "usr": "s:10Foundation3URLV"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "URLUbiquitousItemDownloadingStatus",
+                    "printedName": "Foundation.URLUbiquitousItemDownloadingStatus",
+                    "usr": "c:@T@NSURLUbiquitousItemDownloadingStatus"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Bool",
+                    "printedName": "Swift.Bool",
+                    "hasDefaultArg": true,
+                    "usr": "s:Sb"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Bool",
+                    "printedName": "Swift.Bool",
+                    "hasDefaultArg": true,
+                    "usr": "s:Sb"
+                  }
+                ],
+                "declKind": "Constructor",
+                "usr": "s:8AssetKit15MetadataMonitorC0C4ItemV3url17downloadingStatus13isDownloading0I6SharedAE10Foundation3URLV_So015NSURLUbiquitousejH0aS2btcfc",
+                "mangledName": "$s8AssetKit15MetadataMonitorC0C4ItemV3url17downloadingStatus13isDownloading0I6SharedAE10Foundation3URLV_So015NSURLUbiquitousejH0aS2btcfc",
+                "moduleName": "AssetKit",
+                "declAttributes": [
+                  "AccessControl"
+                ],
+                "init_kind": "Designated"
+              },
+              {
                 "kind": "Var",
                 "name": "hashValue",
                 "printedName": "hashValue",
@@ -2356,6 +2403,46 @@
             "declAttributes": [
               "AccessControl"
             ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "moveItem",
+            "printedName": "moveItem(at:to:in:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "URL",
+                "printedName": "Foundation.URL",
+                "usr": "s:10Foundation3URLV"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "URL",
+                "printedName": "Foundation.URL",
+                "usr": "s:10Foundation3URLV"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "DirectoryMonitor",
+                "printedName": "AssetKit.DirectoryMonitor",
+                "usr": "c:@M@AssetKit@objc(cs)DirectoryMonitor"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:8AssetKit16DirectoryMonitorC8moveItem2at2to2iny10Foundation3URLV_AjCtKF",
+            "mangledName": "$s8AssetKit16DirectoryMonitorC8moveItem2at2to2iny10Foundation3URLV_AjCtKF",
+            "moduleName": "AssetKit",
+            "declAttributes": [
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "throwing": true,
             "funcSelfKind": "NonMutating"
           },
           {
@@ -6783,36 +6870,50 @@
   "ConstValues": [
     {
       "filePath": "\/Users\/sim\/Developer\/Codea\/AssetKit\/AssetKit\/Directory\/MetadataMonitor.swift",
+      "kind": "BooleanLiteral",
+      "offset": 1331,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/sim\/Developer\/Codea\/AssetKit\/AssetKit\/Directory\/MetadataMonitor.swift",
+      "kind": "BooleanLiteral",
+      "offset": 1355,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/sim\/Developer\/Codea\/AssetKit\/AssetKit\/Directory\/MetadataMonitor.swift",
       "kind": "StringLiteral",
-      "offset": 2126,
+      "offset": 2423,
       "length": 7,
       "value": "\"codea\""
     },
     {
       "filePath": "\/Users\/sim\/Developer\/Codea\/AssetKit\/AssetKit\/Directory\/MetadataMonitor.swift",
       "kind": "BooleanLiteral",
-      "offset": 2552,
+      "offset": 2849,
       "length": 4,
       "value": "true"
     },
     {
       "filePath": "\/Users\/sim\/Developer\/Codea\/AssetKit\/AssetKit\/Directory\/MetadataMonitor.swift",
       "kind": "FloatLiteral",
-      "offset": 2604,
+      "offset": 2901,
       "length": 3,
       "value": "5.0"
     },
     {
       "filePath": "\/Users\/sim\/Developer\/Codea\/AssetKit\/AssetKit\/Directory\/MetadataMonitor.swift",
       "kind": "StringLiteral",
-      "offset": 2658,
+      "offset": 2955,
       "length": 6,
       "value": "\"*.%@\""
     },
     {
       "filePath": "\/Users\/sim\/Developer\/Codea\/AssetKit\/AssetKit\/Directory\/MetadataMonitor.swift",
       "kind": "StringLiteral",
-      "offset": 2747,
+      "offset": 3044,
       "length": 12,
       "value": "\"%K LIKE %@\""
     },
@@ -6868,7 +6969,7 @@
     {
       "filePath": "\/Users\/sim\/Developer\/Codea\/AssetKit\/AssetKit\/Directory\/DirectoryMonitor.swift",
       "kind": "Dictionary",
-      "offset": 11386,
+      "offset": 12673,
       "length": 3,
       "value": "[]"
     },

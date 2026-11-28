@@ -484,7 +484,6 @@ SWIFT_CLASS_PROPERTY(@property (nonatomic, class, readonly, strong) OSCManager *
 @end
 
 @protocol ProjectCollectionDelegate;
-SWIFT_ENUM_FWD_DECL(NSInteger, ProjectCollectionSorting)
 /// Monitors a directory on the system and maintains a list
 /// of Codea projects in that directory
 SWIFT_RESILIENT_CLASS("_TtC10RuntimeKit17ProjectCollection")
@@ -501,7 +500,6 @@ SWIFT_RESILIENT_CLASS("_TtC10RuntimeKit17ProjectCollection")
 - (BOOL)hasProjectWithName:(NSString * _Nonnull)name SWIFT_WARN_UNUSED_RESULT;
 - (Project * _Nullable)projectWithName:(NSString * _Nonnull)name SWIFT_WARN_UNUSED_RESULT;
 @property (nonatomic, readonly) NSInteger count;
-@property (nonatomic) enum ProjectCollectionSorting sortOrder;
 @property (nonatomic, readonly, copy) NSArray<Project *> * _Nonnull sortedProjects;
 - (nonnull instancetype)initWithUrl:(NSURL * _Nullable)url monitorForUpdates:(BOOL)monitorForUpdates skipHiddenFiles:(BOOL)skipHiddenFiles initializeCache:(BOOL)initializeCache SWIFT_UNAVAILABLE;
 @end
@@ -526,12 +524,6 @@ SWIFT_PROTOCOL("_TtP10RuntimeKit35ProjectCollectionRepositoryDelegate_")
 - (void)repository:(ProjectRepository * _Nonnull)repository reloadedCollectionAtIndex:(NSInteger)index;
 - (void)repositoryDidReload:(ProjectRepository * _Nonnull)repository;
 @end
-
-typedef SWIFT_ENUM(NSInteger, ProjectCollectionSorting, open) {
-  ProjectCollectionSortingDate = 0,
-  ProjectCollectionSortingName = 1,
-  ProjectCollectionSortingOrdered = 2,
-};
 
 SWIFT_CLASS("_TtC10RuntimeKit14ProjectManager")
 @interface ProjectManager : NSObject

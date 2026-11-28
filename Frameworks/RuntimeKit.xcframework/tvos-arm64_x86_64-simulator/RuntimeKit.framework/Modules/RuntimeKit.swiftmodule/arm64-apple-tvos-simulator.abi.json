@@ -2019,93 +2019,6 @@
             ]
           },
           {
-            "kind": "Var",
-            "name": "sortOrder",
-            "printedName": "sortOrder",
-            "children": [
-              {
-                "kind": "TypeNominal",
-                "name": "ProjectCollectionSorting",
-                "printedName": "RuntimeKit.ProjectCollectionSorting",
-                "usr": "c:@M@RuntimeKit@E@ProjectCollectionSorting"
-              }
-            ],
-            "declKind": "Var",
-            "usr": "s:10RuntimeKit14ProjectManagerC9sortOrderAA0C17CollectionSortingOvp",
-            "mangledName": "$s10RuntimeKit14ProjectManagerC9sortOrderAA0C17CollectionSortingOvp",
-            "moduleName": "RuntimeKit",
-            "declAttributes": [
-              "HasInitialValue",
-              "HasStorage",
-              "AccessControl",
-              "RawDocComment"
-            ],
-            "hasStorage": true,
-            "accessors": [
-              {
-                "kind": "Accessor",
-                "name": "Get",
-                "printedName": "Get()",
-                "children": [
-                  {
-                    "kind": "TypeNominal",
-                    "name": "ProjectCollectionSorting",
-                    "printedName": "RuntimeKit.ProjectCollectionSorting",
-                    "usr": "c:@M@RuntimeKit@E@ProjectCollectionSorting"
-                  }
-                ],
-                "declKind": "Accessor",
-                "usr": "s:10RuntimeKit14ProjectManagerC9sortOrderAA0C17CollectionSortingOvg",
-                "mangledName": "$s10RuntimeKit14ProjectManagerC9sortOrderAA0C17CollectionSortingOvg",
-                "moduleName": "RuntimeKit",
-                "implicit": true,
-                "accessorKind": "get"
-              },
-              {
-                "kind": "Accessor",
-                "name": "Set",
-                "printedName": "Set()",
-                "children": [
-                  {
-                    "kind": "TypeNominal",
-                    "name": "Void",
-                    "printedName": "()"
-                  },
-                  {
-                    "kind": "TypeNominal",
-                    "name": "ProjectCollectionSorting",
-                    "printedName": "RuntimeKit.ProjectCollectionSorting",
-                    "usr": "c:@M@RuntimeKit@E@ProjectCollectionSorting"
-                  }
-                ],
-                "declKind": "Accessor",
-                "usr": "s:10RuntimeKit14ProjectManagerC9sortOrderAA0C17CollectionSortingOvs",
-                "mangledName": "$s10RuntimeKit14ProjectManagerC9sortOrderAA0C17CollectionSortingOvs",
-                "moduleName": "RuntimeKit",
-                "implicit": true,
-                "accessorKind": "set"
-              },
-              {
-                "kind": "Accessor",
-                "name": "Modify",
-                "printedName": "Modify()",
-                "children": [
-                  {
-                    "kind": "TypeNominal",
-                    "name": "Void",
-                    "printedName": "()"
-                  }
-                ],
-                "declKind": "Accessor",
-                "usr": "s:10RuntimeKit14ProjectManagerC9sortOrderAA0C17CollectionSortingOvM",
-                "mangledName": "$s10RuntimeKit14ProjectManagerC9sortOrderAA0C17CollectionSortingOvM",
-                "moduleName": "RuntimeKit",
-                "implicit": true,
-                "accessorKind": "_modify"
-              }
-            ]
-          },
-          {
             "kind": "Function",
             "name": "isProjectStringValid",
             "printedName": "isProjectStringValid(_:)",
@@ -4036,87 +3949,6 @@
           },
           {
             "kind": "Function",
-            "name": "visibility",
-            "printedName": "visibility(forCollection:)",
-            "children": [
-              {
-                "kind": "TypeNominal",
-                "name": "CollectionVisibility",
-                "printedName": "RuntimeKit.ProjectRepositoryMetadata.CollectionVisibility",
-                "usr": "s:10RuntimeKit25ProjectRepositoryMetadataV20CollectionVisibilityO"
-              },
-              {
-                "kind": "TypeNominal",
-                "name": "ProjectCollection",
-                "printedName": "RuntimeKit.ProjectCollection",
-                "usr": "c:@M@RuntimeKit@objc(cs)ProjectCollection"
-              }
-            ],
-            "declKind": "Func",
-            "usr": "s:10RuntimeKit25ProjectRepositoryMetadataV10visibility13forCollectionAC0H10VisibilityOAA0cH0C_tF",
-            "mangledName": "$s10RuntimeKit25ProjectRepositoryMetadataV10visibility13forCollectionAC0H10VisibilityOAA0cH0C_tF",
-            "moduleName": "RuntimeKit",
-            "declAttributes": [
-              "AccessControl"
-            ],
-            "funcSelfKind": "NonMutating"
-          },
-          {
-            "kind": "Function",
-            "name": "type",
-            "printedName": "type(forCollection:)",
-            "children": [
-              {
-                "kind": "TypeNominal",
-                "name": "CollectionType",
-                "printedName": "RuntimeKit.ProjectRepositoryMetadata.CollectionType",
-                "usr": "s:10RuntimeKit25ProjectRepositoryMetadataV14CollectionTypeO"
-              },
-              {
-                "kind": "TypeNominal",
-                "name": "ProjectCollection",
-                "printedName": "RuntimeKit.ProjectCollection",
-                "usr": "c:@M@RuntimeKit@objc(cs)ProjectCollection"
-              }
-            ],
-            "declKind": "Func",
-            "usr": "s:10RuntimeKit25ProjectRepositoryMetadataV4type13forCollectionAC0H4TypeOAA0cH0C_tF",
-            "mangledName": "$s10RuntimeKit25ProjectRepositoryMetadataV4type13forCollectionAC0H4TypeOAA0cH0C_tF",
-            "moduleName": "RuntimeKit",
-            "declAttributes": [
-              "AccessControl"
-            ],
-            "funcSelfKind": "NonMutating"
-          },
-          {
-            "kind": "Function",
-            "name": "order",
-            "printedName": "order(for:)",
-            "children": [
-              {
-                "kind": "TypeNominal",
-                "name": "Int",
-                "printedName": "Swift.Int",
-                "usr": "s:Si"
-              },
-              {
-                "kind": "TypeNominal",
-                "name": "String",
-                "printedName": "Swift.String",
-                "usr": "s:SS"
-              }
-            ],
-            "declKind": "Func",
-            "usr": "s:10RuntimeKit25ProjectRepositoryMetadataV5order3forSiSS_tF",
-            "mangledName": "$s10RuntimeKit25ProjectRepositoryMetadataV5order3forSiSS_tF",
-            "moduleName": "RuntimeKit",
-            "declAttributes": [
-              "AccessControl"
-            ],
-            "funcSelfKind": "NonMutating"
-          },
-          {
-            "kind": "Function",
             "name": "order",
             "printedName": "order(forCollection:)",
             "children": [
@@ -4257,134 +4089,6 @@
             "declKind": "Func",
             "usr": "s:10RuntimeKit25ProjectRepositoryMetadataV17updateCollectionsyACSayAA0C10CollectionCGF",
             "mangledName": "$s10RuntimeKit25ProjectRepositoryMetadataV17updateCollectionsyACSayAA0C10CollectionCGF",
-            "moduleName": "RuntimeKit",
-            "declAttributes": [
-              "AccessControl",
-              "RawDocComment"
-            ],
-            "isFromExtension": true,
-            "funcSelfKind": "NonMutating"
-          },
-          {
-            "kind": "Function",
-            "name": "updateCollections",
-            "printedName": "updateCollections(names:)",
-            "children": [
-              {
-                "kind": "TypeNominal",
-                "name": "ProjectRepositoryMetadata",
-                "printedName": "RuntimeKit.ProjectRepositoryMetadata",
-                "usr": "s:10RuntimeKit25ProjectRepositoryMetadataV"
-              },
-              {
-                "kind": "TypeNominal",
-                "name": "Array",
-                "printedName": "[Swift.String]",
-                "children": [
-                  {
-                    "kind": "TypeNominal",
-                    "name": "String",
-                    "printedName": "Swift.String",
-                    "usr": "s:SS"
-                  }
-                ],
-                "usr": "s:Sa"
-              }
-            ],
-            "declKind": "Func",
-            "usr": "s:10RuntimeKit25ProjectRepositoryMetadataV17updateCollections5namesACSaySSG_tF",
-            "mangledName": "$s10RuntimeKit25ProjectRepositoryMetadataV17updateCollections5namesACSaySSG_tF",
-            "moduleName": "RuntimeKit",
-            "declAttributes": [
-              "AccessControl"
-            ],
-            "isFromExtension": true,
-            "funcSelfKind": "NonMutating"
-          },
-          {
-            "kind": "Function",
-            "name": "updateOrders",
-            "printedName": "updateOrders(_:)",
-            "children": [
-              {
-                "kind": "TypeNominal",
-                "name": "ProjectRepositoryMetadata",
-                "printedName": "RuntimeKit.ProjectRepositoryMetadata",
-                "usr": "s:10RuntimeKit25ProjectRepositoryMetadataV"
-              },
-              {
-                "kind": "TypeNominal",
-                "name": "Array",
-                "printedName": "[(Swift.Int, Swift.String)]",
-                "children": [
-                  {
-                    "kind": "TypeNominal",
-                    "name": "Tuple",
-                    "printedName": "(Swift.Int, Swift.String)",
-                    "children": [
-                      {
-                        "kind": "TypeNominal",
-                        "name": "Int",
-                        "printedName": "Swift.Int",
-                        "usr": "s:Si"
-                      },
-                      {
-                        "kind": "TypeNominal",
-                        "name": "String",
-                        "printedName": "Swift.String",
-                        "usr": "s:SS"
-                      }
-                    ]
-                  }
-                ],
-                "usr": "s:Sa"
-              }
-            ],
-            "declKind": "Func",
-            "usr": "s:10RuntimeKit25ProjectRepositoryMetadataV12updateOrdersyACSaySi_SStGF",
-            "mangledName": "$s10RuntimeKit25ProjectRepositoryMetadataV12updateOrdersyACSaySi_SStGF",
-            "moduleName": "RuntimeKit",
-            "declAttributes": [
-              "AccessControl"
-            ],
-            "isFromExtension": true,
-            "funcSelfKind": "NonMutating"
-          },
-          {
-            "kind": "Function",
-            "name": "updateVisibility",
-            "printedName": "updateVisibility(_:forCollection:)",
-            "children": [
-              {
-                "kind": "TypeNominal",
-                "name": "Optional",
-                "printedName": "RuntimeKit.ProjectRepositoryMetadata?",
-                "children": [
-                  {
-                    "kind": "TypeNominal",
-                    "name": "ProjectRepositoryMetadata",
-                    "printedName": "RuntimeKit.ProjectRepositoryMetadata",
-                    "usr": "s:10RuntimeKit25ProjectRepositoryMetadataV"
-                  }
-                ],
-                "usr": "s:Sq"
-              },
-              {
-                "kind": "TypeNominal",
-                "name": "CollectionVisibility",
-                "printedName": "RuntimeKit.ProjectRepositoryMetadata.CollectionVisibility",
-                "usr": "s:10RuntimeKit25ProjectRepositoryMetadataV20CollectionVisibilityO"
-              },
-              {
-                "kind": "TypeNominal",
-                "name": "ProjectCollection",
-                "printedName": "RuntimeKit.ProjectCollection",
-                "usr": "c:@M@RuntimeKit@objc(cs)ProjectCollection"
-              }
-            ],
-            "declKind": "Func",
-            "usr": "s:10RuntimeKit25ProjectRepositoryMetadataV16updateVisibility_13forCollectionACSgAC0iG0O_AA0cI0CtF",
-            "mangledName": "$s10RuntimeKit25ProjectRepositoryMetadataV16updateVisibility_13forCollectionACSgAC0iG0O_AA0cI0CtF",
             "moduleName": "RuntimeKit",
             "declAttributes": [
               "AccessControl",
@@ -5435,6 +5139,103 @@
         "children": [
           {
             "kind": "Var",
+            "name": "projectListDidChange",
+            "printedName": "projectListDidChange",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Name",
+                "printedName": "Foundation.NSNotification.Name",
+                "usr": "c:@T@NSNotificationName"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:10RuntimeKit17ProjectRepositoryC20projectListDidChangeSo18NSNotificationNameavpZ",
+            "mangledName": "$s10RuntimeKit17ProjectRepositoryC20projectListDidChangeSo18NSNotificationNameavpZ",
+            "moduleName": "RuntimeKit",
+            "static": true,
+            "declAttributes": [
+              "HasInitialValue",
+              "Final",
+              "HasStorage",
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "isLet": true,
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Name",
+                    "printedName": "Foundation.NSNotification.Name",
+                    "usr": "c:@T@NSNotificationName"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:10RuntimeKit17ProjectRepositoryC20projectListDidChangeSo18NSNotificationNameavgZ",
+                "mangledName": "$s10RuntimeKit17ProjectRepositoryC20projectListDidChangeSo18NSNotificationNameavgZ",
+                "moduleName": "RuntimeKit",
+                "static": true,
+                "implicit": true,
+                "declAttributes": [
+                  "Final"
+                ],
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "initialScanCompleted",
+            "printedName": "initialScanCompleted",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Bool",
+                "printedName": "Swift.Bool",
+                "usr": "s:Sb"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:10RuntimeKit17ProjectRepositoryC20initialScanCompletedSbvp",
+            "mangledName": "$s10RuntimeKit17ProjectRepositoryC20initialScanCompletedSbvp",
+            "moduleName": "RuntimeKit",
+            "declAttributes": [
+              "HasInitialValue",
+              "HasStorage",
+              "SetterAccess",
+              "AccessControl"
+            ],
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Bool",
+                    "printedName": "Swift.Bool",
+                    "usr": "s:Sb"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:10RuntimeKit17ProjectRepositoryC20initialScanCompletedSbvg",
+                "mangledName": "$s10RuntimeKit17ProjectRepositoryC20initialScanCompletedSbvg",
+                "moduleName": "RuntimeKit",
+                "implicit": true,
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
             "name": "delegate",
             "printedName": "delegate",
             "children": [
@@ -5773,125 +5574,6 @@
           },
           {
             "kind": "Function",
-            "name": "isCollectionVisible",
-            "printedName": "isCollectionVisible(_:)",
-            "children": [
-              {
-                "kind": "TypeNominal",
-                "name": "Bool",
-                "printedName": "Swift.Bool",
-                "usr": "s:Sb"
-              },
-              {
-                "kind": "TypeNominal",
-                "name": "ProjectCollection",
-                "printedName": "RuntimeKit.ProjectCollection",
-                "usr": "c:@M@RuntimeKit@objc(cs)ProjectCollection"
-              }
-            ],
-            "declKind": "Func",
-            "usr": "s:10RuntimeKit17ProjectRepositoryC19isCollectionVisibleySbAA0cF0CF",
-            "mangledName": "$s10RuntimeKit17ProjectRepositoryC19isCollectionVisibleySbAA0cF0CF",
-            "moduleName": "RuntimeKit",
-            "declAttributes": [
-              "AccessControl",
-              "RawDocComment"
-            ],
-            "funcSelfKind": "NonMutating"
-          },
-          {
-            "kind": "Function",
-            "name": "setCollectionVisible",
-            "printedName": "setCollectionVisible(_:visible:)",
-            "children": [
-              {
-                "kind": "TypeNominal",
-                "name": "Void",
-                "printedName": "()"
-              },
-              {
-                "kind": "TypeNominal",
-                "name": "ProjectCollection",
-                "printedName": "RuntimeKit.ProjectCollection",
-                "usr": "c:@M@RuntimeKit@objc(cs)ProjectCollection"
-              },
-              {
-                "kind": "TypeNominal",
-                "name": "Bool",
-                "printedName": "Swift.Bool",
-                "usr": "s:Sb"
-              }
-            ],
-            "declKind": "Func",
-            "usr": "s:10RuntimeKit17ProjectRepositoryC20setCollectionVisible_7visibleyAA0cF0C_SbtF",
-            "mangledName": "$s10RuntimeKit17ProjectRepositoryC20setCollectionVisible_7visibleyAA0cF0C_SbtF",
-            "moduleName": "RuntimeKit",
-            "declAttributes": [
-              "AccessControl"
-            ],
-            "funcSelfKind": "NonMutating"
-          },
-          {
-            "kind": "Function",
-            "name": "isCollectionVisibleAtIndex",
-            "printedName": "isCollectionVisibleAtIndex(_:)",
-            "children": [
-              {
-                "kind": "TypeNominal",
-                "name": "Bool",
-                "printedName": "Swift.Bool",
-                "usr": "s:Sb"
-              },
-              {
-                "kind": "TypeNominal",
-                "name": "Int",
-                "printedName": "Swift.Int",
-                "usr": "s:Si"
-              }
-            ],
-            "declKind": "Func",
-            "usr": "s:10RuntimeKit17ProjectRepositoryC26isCollectionVisibleAtIndexySbSiF",
-            "mangledName": "$s10RuntimeKit17ProjectRepositoryC26isCollectionVisibleAtIndexySbSiF",
-            "moduleName": "RuntimeKit",
-            "declAttributes": [
-              "AccessControl"
-            ],
-            "funcSelfKind": "NonMutating"
-          },
-          {
-            "kind": "Function",
-            "name": "setCollectionVisible",
-            "printedName": "setCollectionVisible(atIndex:visible:)",
-            "children": [
-              {
-                "kind": "TypeNominal",
-                "name": "Void",
-                "printedName": "()"
-              },
-              {
-                "kind": "TypeNominal",
-                "name": "Int",
-                "printedName": "Swift.Int",
-                "usr": "s:Si"
-              },
-              {
-                "kind": "TypeNominal",
-                "name": "Bool",
-                "printedName": "Swift.Bool",
-                "usr": "s:Sb"
-              }
-            ],
-            "declKind": "Func",
-            "usr": "s:10RuntimeKit17ProjectRepositoryC20setCollectionVisible7atIndex7visibleySi_SbtF",
-            "mangledName": "$s10RuntimeKit17ProjectRepositoryC20setCollectionVisible7atIndex7visibleySi_SbtF",
-            "moduleName": "RuntimeKit",
-            "declAttributes": [
-              "AccessControl"
-            ],
-            "funcSelfKind": "NonMutating"
-          },
-          {
-            "kind": "Function",
             "name": "localizedName",
             "printedName": "localizedName(_:)",
             "children": [
@@ -6014,34 +5696,6 @@
               },
               {
                 "kind": "TypeNominal",
-                "name": "String",
-                "printedName": "Swift.String",
-                "usr": "s:SS"
-              }
-            ],
-            "declKind": "Func",
-            "usr": "s:10RuntimeKit17ProjectRepositoryC5order3forSiSS_tF",
-            "mangledName": "$s10RuntimeKit17ProjectRepositoryC5order3forSiSS_tF",
-            "moduleName": "RuntimeKit",
-            "declAttributes": [
-              "AccessControl",
-              "RawDocComment"
-            ],
-            "funcSelfKind": "NonMutating"
-          },
-          {
-            "kind": "Function",
-            "name": "order",
-            "printedName": "order(for:)",
-            "children": [
-              {
-                "kind": "TypeNominal",
-                "name": "Int",
-                "printedName": "Swift.Int",
-                "usr": "s:Si"
-              },
-              {
-                "kind": "TypeNominal",
                 "name": "ProjectCollection",
                 "printedName": "RuntimeKit.ProjectCollection",
                 "usr": "c:@M@RuntimeKit@objc(cs)ProjectCollection"
@@ -6052,54 +5706,8 @@
             "mangledName": "$s10RuntimeKit17ProjectRepositoryC5order3forSiAA0C10CollectionC_tF",
             "moduleName": "RuntimeKit",
             "declAttributes": [
-              "AccessControl"
-            ],
-            "funcSelfKind": "NonMutating"
-          },
-          {
-            "kind": "Function",
-            "name": "updateOrders",
-            "printedName": "updateOrders(_:)",
-            "children": [
-              {
-                "kind": "TypeNominal",
-                "name": "Void",
-                "printedName": "()"
-              },
-              {
-                "kind": "TypeNominal",
-                "name": "Array",
-                "printedName": "[(Swift.Int, Swift.String)]",
-                "children": [
-                  {
-                    "kind": "TypeNominal",
-                    "name": "Tuple",
-                    "printedName": "(Swift.Int, Swift.String)",
-                    "children": [
-                      {
-                        "kind": "TypeNominal",
-                        "name": "Int",
-                        "printedName": "Swift.Int",
-                        "usr": "s:Si"
-                      },
-                      {
-                        "kind": "TypeNominal",
-                        "name": "String",
-                        "printedName": "Swift.String",
-                        "usr": "s:SS"
-                      }
-                    ]
-                  }
-                ],
-                "usr": "s:Sa"
-              }
-            ],
-            "declKind": "Func",
-            "usr": "s:10RuntimeKit17ProjectRepositoryC12updateOrdersyySaySi_SStGF",
-            "mangledName": "$s10RuntimeKit17ProjectRepositoryC12updateOrdersyySaySi_SStGF",
-            "moduleName": "RuntimeKit",
-            "declAttributes": [
-              "AccessControl"
+              "AccessControl",
+              "RawDocComment"
             ],
             "funcSelfKind": "NonMutating"
           },
@@ -9206,269 +8814,6 @@
       },
       {
         "kind": "TypeDecl",
-        "name": "ProjectCollectionSorting",
-        "printedName": "ProjectCollectionSorting",
-        "children": [
-          {
-            "kind": "Var",
-            "name": "date",
-            "printedName": "date",
-            "children": [
-              {
-                "kind": "TypeFunc",
-                "name": "Function",
-                "printedName": "(RuntimeKit.ProjectCollectionSorting.Type) -> RuntimeKit.ProjectCollectionSorting",
-                "children": [
-                  {
-                    "kind": "TypeNominal",
-                    "name": "ProjectCollectionSorting",
-                    "printedName": "RuntimeKit.ProjectCollectionSorting",
-                    "usr": "c:@M@RuntimeKit@E@ProjectCollectionSorting"
-                  },
-                  {
-                    "kind": "TypeNominal",
-                    "name": "Metatype",
-                    "printedName": "RuntimeKit.ProjectCollectionSorting.Type",
-                    "children": [
-                      {
-                        "kind": "TypeNominal",
-                        "name": "ProjectCollectionSorting",
-                        "printedName": "RuntimeKit.ProjectCollectionSorting",
-                        "usr": "c:@M@RuntimeKit@E@ProjectCollectionSorting"
-                      }
-                    ]
-                  }
-                ]
-              }
-            ],
-            "declKind": "EnumElement",
-            "usr": "c:@M@RuntimeKit@E@ProjectCollectionSorting@ProjectCollectionSortingDate",
-            "mangledName": "$s10RuntimeKit24ProjectCollectionSortingO4dateyA2CmF",
-            "moduleName": "RuntimeKit",
-            "declAttributes": [
-              "ObjC"
-            ],
-            "fixedbinaryorder": 0
-          },
-          {
-            "kind": "Var",
-            "name": "name",
-            "printedName": "name",
-            "children": [
-              {
-                "kind": "TypeFunc",
-                "name": "Function",
-                "printedName": "(RuntimeKit.ProjectCollectionSorting.Type) -> RuntimeKit.ProjectCollectionSorting",
-                "children": [
-                  {
-                    "kind": "TypeNominal",
-                    "name": "ProjectCollectionSorting",
-                    "printedName": "RuntimeKit.ProjectCollectionSorting",
-                    "usr": "c:@M@RuntimeKit@E@ProjectCollectionSorting"
-                  },
-                  {
-                    "kind": "TypeNominal",
-                    "name": "Metatype",
-                    "printedName": "RuntimeKit.ProjectCollectionSorting.Type",
-                    "children": [
-                      {
-                        "kind": "TypeNominal",
-                        "name": "ProjectCollectionSorting",
-                        "printedName": "RuntimeKit.ProjectCollectionSorting",
-                        "usr": "c:@M@RuntimeKit@E@ProjectCollectionSorting"
-                      }
-                    ]
-                  }
-                ]
-              }
-            ],
-            "declKind": "EnumElement",
-            "usr": "c:@M@RuntimeKit@E@ProjectCollectionSorting@ProjectCollectionSortingName",
-            "mangledName": "$s10RuntimeKit24ProjectCollectionSortingO4nameyA2CmF",
-            "moduleName": "RuntimeKit",
-            "declAttributes": [
-              "ObjC"
-            ],
-            "fixedbinaryorder": 1
-          },
-          {
-            "kind": "Var",
-            "name": "ordered",
-            "printedName": "ordered",
-            "children": [
-              {
-                "kind": "TypeFunc",
-                "name": "Function",
-                "printedName": "(RuntimeKit.ProjectCollectionSorting.Type) -> RuntimeKit.ProjectCollectionSorting",
-                "children": [
-                  {
-                    "kind": "TypeNominal",
-                    "name": "ProjectCollectionSorting",
-                    "printedName": "RuntimeKit.ProjectCollectionSorting",
-                    "usr": "c:@M@RuntimeKit@E@ProjectCollectionSorting"
-                  },
-                  {
-                    "kind": "TypeNominal",
-                    "name": "Metatype",
-                    "printedName": "RuntimeKit.ProjectCollectionSorting.Type",
-                    "children": [
-                      {
-                        "kind": "TypeNominal",
-                        "name": "ProjectCollectionSorting",
-                        "printedName": "RuntimeKit.ProjectCollectionSorting",
-                        "usr": "c:@M@RuntimeKit@E@ProjectCollectionSorting"
-                      }
-                    ]
-                  }
-                ]
-              }
-            ],
-            "declKind": "EnumElement",
-            "usr": "c:@M@RuntimeKit@E@ProjectCollectionSorting@ProjectCollectionSortingOrdered",
-            "mangledName": "$s10RuntimeKit24ProjectCollectionSortingO7orderedyA2CmF",
-            "moduleName": "RuntimeKit",
-            "declAttributes": [
-              "ObjC"
-            ],
-            "fixedbinaryorder": 2
-          },
-          {
-            "kind": "Constructor",
-            "name": "init",
-            "printedName": "init(rawValue:)",
-            "children": [
-              {
-                "kind": "TypeNominal",
-                "name": "Optional",
-                "printedName": "RuntimeKit.ProjectCollectionSorting?",
-                "children": [
-                  {
-                    "kind": "TypeNominal",
-                    "name": "ProjectCollectionSorting",
-                    "printedName": "RuntimeKit.ProjectCollectionSorting",
-                    "usr": "c:@M@RuntimeKit@E@ProjectCollectionSorting"
-                  }
-                ],
-                "usr": "s:Sq"
-              },
-              {
-                "kind": "TypeNominal",
-                "name": "Int",
-                "printedName": "Swift.Int",
-                "usr": "s:Si"
-              }
-            ],
-            "declKind": "Constructor",
-            "usr": "s:10RuntimeKit24ProjectCollectionSortingO8rawValueACSgSi_tcfc",
-            "mangledName": "$s10RuntimeKit24ProjectCollectionSortingO8rawValueACSgSi_tcfc",
-            "moduleName": "RuntimeKit",
-            "implicit": true,
-            "init_kind": "Designated"
-          },
-          {
-            "kind": "Var",
-            "name": "rawValue",
-            "printedName": "rawValue",
-            "children": [
-              {
-                "kind": "TypeNominal",
-                "name": "Int",
-                "printedName": "Swift.Int",
-                "usr": "s:Si"
-              }
-            ],
-            "declKind": "Var",
-            "usr": "s:10RuntimeKit24ProjectCollectionSortingO8rawValueSivp",
-            "mangledName": "$s10RuntimeKit24ProjectCollectionSortingO8rawValueSivp",
-            "moduleName": "RuntimeKit",
-            "implicit": true,
-            "accessors": [
-              {
-                "kind": "Accessor",
-                "name": "Get",
-                "printedName": "Get()",
-                "children": [
-                  {
-                    "kind": "TypeNominal",
-                    "name": "Int",
-                    "printedName": "Swift.Int",
-                    "usr": "s:Si"
-                  }
-                ],
-                "declKind": "Accessor",
-                "usr": "s:10RuntimeKit24ProjectCollectionSortingO8rawValueSivg",
-                "mangledName": "$s10RuntimeKit24ProjectCollectionSortingO8rawValueSivg",
-                "moduleName": "RuntimeKit",
-                "implicit": true,
-                "accessorKind": "get"
-              }
-            ]
-          }
-        ],
-        "declKind": "Enum",
-        "usr": "c:@M@RuntimeKit@E@ProjectCollectionSorting",
-        "mangledName": "$s10RuntimeKit24ProjectCollectionSortingO",
-        "moduleName": "RuntimeKit",
-        "declAttributes": [
-          "AccessControl",
-          "ObjC"
-        ],
-        "enumRawTypeName": "Int",
-        "conformances": [
-          {
-            "kind": "Conformance",
-            "name": "Copyable",
-            "printedName": "Copyable",
-            "usr": "s:s8CopyableP",
-            "mangledName": "$ss8CopyableP"
-          },
-          {
-            "kind": "Conformance",
-            "name": "Equatable",
-            "printedName": "Equatable",
-            "usr": "s:SQ",
-            "mangledName": "$sSQ"
-          },
-          {
-            "kind": "Conformance",
-            "name": "Escapable",
-            "printedName": "Escapable",
-            "usr": "s:s9EscapableP",
-            "mangledName": "$ss9EscapableP"
-          },
-          {
-            "kind": "Conformance",
-            "name": "Hashable",
-            "printedName": "Hashable",
-            "usr": "s:SH",
-            "mangledName": "$sSH"
-          },
-          {
-            "kind": "Conformance",
-            "name": "RawRepresentable",
-            "printedName": "RawRepresentable",
-            "children": [
-              {
-                "kind": "TypeWitness",
-                "name": "RawValue",
-                "printedName": "RawValue",
-                "children": [
-                  {
-                    "kind": "TypeNominal",
-                    "name": "Int",
-                    "printedName": "Swift.Int",
-                    "usr": "s:Si"
-                  }
-                ]
-              }
-            ],
-            "usr": "s:SY",
-            "mangledName": "$sSY"
-          }
-        ]
-      },
-      {
-        "kind": "TypeDecl",
         "name": "ProjectCollectionDelegate",
         "printedName": "ProjectCollectionDelegate",
         "children": [
@@ -10233,98 +9578,6 @@
           },
           {
             "kind": "Var",
-            "name": "sortOrder",
-            "printedName": "sortOrder",
-            "children": [
-              {
-                "kind": "TypeNominal",
-                "name": "ProjectCollectionSorting",
-                "printedName": "RuntimeKit.ProjectCollectionSorting",
-                "usr": "c:@M@RuntimeKit@E@ProjectCollectionSorting"
-              }
-            ],
-            "declKind": "Var",
-            "usr": "c:@M@RuntimeKit@objc(cs)ProjectCollection(py)sortOrder",
-            "mangledName": "$s10RuntimeKit17ProjectCollectionC9sortOrderAA0cD7SortingOvp",
-            "moduleName": "RuntimeKit",
-            "declAttributes": [
-              "HasStorage",
-              "AccessControl",
-              "ObjC"
-            ],
-            "hasStorage": true,
-            "accessors": [
-              {
-                "kind": "Accessor",
-                "name": "Get",
-                "printedName": "Get()",
-                "children": [
-                  {
-                    "kind": "TypeNominal",
-                    "name": "ProjectCollectionSorting",
-                    "printedName": "RuntimeKit.ProjectCollectionSorting",
-                    "usr": "c:@M@RuntimeKit@E@ProjectCollectionSorting"
-                  }
-                ],
-                "declKind": "Accessor",
-                "usr": "c:@M@RuntimeKit@objc(cs)ProjectCollection(im)sortOrder",
-                "mangledName": "$s10RuntimeKit17ProjectCollectionC9sortOrderAA0cD7SortingOvg",
-                "moduleName": "RuntimeKit",
-                "implicit": true,
-                "declAttributes": [
-                  "ObjC"
-                ],
-                "accessorKind": "get"
-              },
-              {
-                "kind": "Accessor",
-                "name": "Set",
-                "printedName": "Set()",
-                "children": [
-                  {
-                    "kind": "TypeNominal",
-                    "name": "Void",
-                    "printedName": "()"
-                  },
-                  {
-                    "kind": "TypeNominal",
-                    "name": "ProjectCollectionSorting",
-                    "printedName": "RuntimeKit.ProjectCollectionSorting",
-                    "usr": "c:@M@RuntimeKit@E@ProjectCollectionSorting"
-                  }
-                ],
-                "declKind": "Accessor",
-                "usr": "c:@M@RuntimeKit@objc(cs)ProjectCollection(im)setSortOrder:",
-                "mangledName": "$s10RuntimeKit17ProjectCollectionC9sortOrderAA0cD7SortingOvs",
-                "moduleName": "RuntimeKit",
-                "implicit": true,
-                "declAttributes": [
-                  "ObjC"
-                ],
-                "accessorKind": "set"
-              },
-              {
-                "kind": "Accessor",
-                "name": "Modify",
-                "printedName": "Modify()",
-                "children": [
-                  {
-                    "kind": "TypeNominal",
-                    "name": "Void",
-                    "printedName": "()"
-                  }
-                ],
-                "declKind": "Accessor",
-                "usr": "s:10RuntimeKit17ProjectCollectionC9sortOrderAA0cD7SortingOvM",
-                "mangledName": "$s10RuntimeKit17ProjectCollectionC9sortOrderAA0cD7SortingOvM",
-                "moduleName": "RuntimeKit",
-                "implicit": true,
-                "accessorKind": "_modify"
-              }
-            ]
-          },
-          {
-            "kind": "Var",
             "name": "sortedProjects",
             "printedName": "sortedProjects",
             "children": [
@@ -10382,63 +9635,6 @@
                 "accessorKind": "get"
               }
             ]
-          },
-          {
-            "kind": "Function",
-            "name": "projects",
-            "printedName": "projects(_:sortedBy:isBuiltIn:)",
-            "children": [
-              {
-                "kind": "TypeNominal",
-                "name": "Array",
-                "printedName": "[RuntimeKit.Project]",
-                "children": [
-                  {
-                    "kind": "TypeNominal",
-                    "name": "Project",
-                    "printedName": "RuntimeKit.Project",
-                    "usr": "c:objc(cs)Project"
-                  }
-                ],
-                "usr": "s:Sa"
-              },
-              {
-                "kind": "TypeNominal",
-                "name": "Array",
-                "printedName": "[RuntimeKit.Project]",
-                "children": [
-                  {
-                    "kind": "TypeNominal",
-                    "name": "Project",
-                    "printedName": "RuntimeKit.Project",
-                    "usr": "c:objc(cs)Project"
-                  }
-                ],
-                "usr": "s:Sa"
-              },
-              {
-                "kind": "TypeNominal",
-                "name": "ProjectCollectionSorting",
-                "printedName": "RuntimeKit.ProjectCollectionSorting",
-                "usr": "c:@M@RuntimeKit@E@ProjectCollectionSorting"
-              },
-              {
-                "kind": "TypeNominal",
-                "name": "Bool",
-                "printedName": "Swift.Bool",
-                "usr": "s:Sb"
-              }
-            ],
-            "declKind": "Func",
-            "usr": "s:10RuntimeKit17ProjectCollectionC8projects_8sortedBy9isBuiltInSaySo0C0CGAI_AA0cD7SortingOSbtFZ",
-            "mangledName": "$s10RuntimeKit17ProjectCollectionC8projects_8sortedBy9isBuiltInSaySo0C0CGAI_AA0cD7SortingOSbtFZ",
-            "moduleName": "RuntimeKit",
-            "static": true,
-            "declAttributes": [
-              "Final",
-              "AccessControl"
-            ],
-            "funcSelfKind": "NonMutating"
           },
           {
             "kind": "Function",
@@ -11716,6 +10912,253 @@
             "mangledName": "$sSH"
           }
         ]
+      },
+      {
+        "kind": "TypeDecl",
+        "name": "URL",
+        "printedName": "URL",
+        "children": [
+          {
+            "kind": "Var",
+            "name": "iCloudProjectPlaceholderFilename",
+            "printedName": "iCloudProjectPlaceholderFilename",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "Swift.String?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:10Foundation3URLV10RuntimeKitE32iCloudProjectPlaceholderFilenameSSSgvp",
+            "mangledName": "$s10Foundation3URLV10RuntimeKitE32iCloudProjectPlaceholderFilenameSSSgvp",
+            "moduleName": "RuntimeKit",
+            "declAttributes": [
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "isFromExtension": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "Swift.String?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "String",
+                        "printedName": "Swift.String",
+                        "usr": "s:SS"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:10Foundation3URLV10RuntimeKitE32iCloudProjectPlaceholderFilenameSSSgvg",
+                "mangledName": "$s10Foundation3URLV10RuntimeKitE32iCloudProjectPlaceholderFilenameSSSgvg",
+                "moduleName": "RuntimeKit",
+                "isFromExtension": true,
+                "accessorKind": "get"
+              }
+            ]
+          }
+        ],
+        "declKind": "Struct",
+        "usr": "s:10Foundation3URLV",
+        "mangledName": "$s10Foundation3URLV",
+        "moduleName": "Foundation",
+        "intro_Macosx": "10.10",
+        "intro_iOS": "8.0",
+        "intro_tvOS": "9.0",
+        "intro_watchOS": "2.0",
+        "declAttributes": [
+          "Available",
+          "Available",
+          "Available",
+          "Available"
+        ],
+        "isExternal": true,
+        "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "Transferable",
+            "printedName": "Transferable",
+            "children": [
+              {
+                "kind": "TypeWitness",
+                "name": "Representation",
+                "printedName": "Representation",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "OpaqueTypeArchetype",
+                    "printedName": "some CoreTransferable.TransferRepresentation",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "TransferRepresentation",
+                        "printedName": "CoreTransferable.TransferRepresentation",
+                        "usr": "s:16CoreTransferable22TransferRepresentationP"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "usr": "s:16CoreTransferable0B0P",
+            "mangledName": "$s16CoreTransferable0B0P"
+          },
+          {
+            "kind": "Conformance",
+            "name": "CVAttachmentValueRepresentable",
+            "printedName": "CVAttachmentValueRepresentable",
+            "usr": "s:9CoreVideo30CVAttachmentValueRepresentableP",
+            "mangledName": "$s9CoreVideo30CVAttachmentValueRepresentableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "ReferenceConvertible",
+            "printedName": "ReferenceConvertible",
+            "children": [
+              {
+                "kind": "TypeWitness",
+                "name": "ReferenceType",
+                "printedName": "ReferenceType",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "NSURL",
+                    "printedName": "Foundation.NSURL",
+                    "usr": "c:objc(cs)NSURL"
+                  }
+                ]
+              }
+            ],
+            "usr": "s:10Foundation20ReferenceConvertibleP",
+            "mangledName": "$s10Foundation20ReferenceConvertibleP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "CustomDebugStringConvertible",
+            "printedName": "CustomDebugStringConvertible",
+            "usr": "s:s28CustomDebugStringConvertibleP",
+            "mangledName": "$ss28CustomDebugStringConvertibleP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "CustomStringConvertible",
+            "printedName": "CustomStringConvertible",
+            "usr": "s:s23CustomStringConvertibleP",
+            "mangledName": "$ss23CustomStringConvertibleP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Decodable",
+            "printedName": "Decodable",
+            "usr": "s:Se",
+            "mangledName": "$sSe"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Encodable",
+            "printedName": "Encodable",
+            "usr": "s:SE",
+            "mangledName": "$sSE"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Equatable",
+            "printedName": "Equatable",
+            "usr": "s:SQ",
+            "mangledName": "$sSQ"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Hashable",
+            "printedName": "Hashable",
+            "usr": "s:SH",
+            "mangledName": "$sSH"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Sendable",
+            "printedName": "Sendable",
+            "usr": "s:s8SendableP",
+            "mangledName": "$ss8SendableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "SendableMetatype",
+            "printedName": "SendableMetatype",
+            "usr": "s:s16SendableMetatypeP",
+            "mangledName": "$ss16SendableMetatypeP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "_CustomPlaygroundQuickLookable",
+            "printedName": "_CustomPlaygroundQuickLookable",
+            "usr": "s:s30_CustomPlaygroundQuickLookableP",
+            "mangledName": "$ss30_CustomPlaygroundQuickLookableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "_ExpressibleByFileReferenceLiteral",
+            "printedName": "_ExpressibleByFileReferenceLiteral",
+            "usr": "s:s34_ExpressibleByFileReferenceLiteralP",
+            "mangledName": "$ss34_ExpressibleByFileReferenceLiteralP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "_ObjectiveCBridgeable",
+            "printedName": "_ObjectiveCBridgeable",
+            "children": [
+              {
+                "kind": "TypeWitness",
+                "name": "_ObjectiveCType",
+                "printedName": "_ObjectiveCType",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "NSURL",
+                    "printedName": "Foundation.NSURL",
+                    "usr": "c:objc(cs)NSURL"
+                  }
+                ]
+              }
+            ],
+            "usr": "s:s21_ObjectiveCBridgeableP",
+            "mangledName": "$ss21_ObjectiveCBridgeableP"
+          }
+        ]
       }
     ],
     "json_format_version": 8
@@ -11877,15 +11320,29 @@
     },
     {
       "filePath": "\/Users\/sim\/Developer\/Codea\/Runtime\/Runtime\/Data\/ProjectRepository.swift",
+      "kind": "StringLiteral",
+      "offset": 1399,
+      "length": 39,
+      "value": "\"ProjectRepositoryProjectListDidChange\""
+    },
+    {
+      "filePath": "\/Users\/sim\/Developer\/Codea\/Runtime\/Runtime\/Data\/ProjectRepository.swift",
+      "kind": "BooleanLiteral",
+      "offset": 1492,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/sim\/Developer\/Codea\/Runtime\/Runtime\/Data\/ProjectRepository.swift",
       "kind": "Array",
-      "offset": 3026,
+      "offset": 3292,
       "length": 2,
       "value": "[]"
     },
     {
       "filePath": "\/Users\/sim\/Developer\/Codea\/Runtime\/Runtime\/Data\/ProjectRepository.swift",
       "kind": "BooleanLiteral",
-      "offset": 14310,
+      "offset": 13672,
       "length": 5,
       "value": "false"
     },
@@ -11940,43 +11397,29 @@
     },
     {
       "filePath": "\/Users\/sim\/Developer\/Codea\/Runtime\/Runtime\/Data\/ProjectCollection.swift",
-      "kind": "IntegerLiteral",
-      "offset": 290,
-      "length": 4,
-      "value": "1"
-    },
-    {
-      "filePath": "\/Users\/sim\/Developer\/Codea\/Runtime\/Runtime\/Data\/ProjectCollection.swift",
-      "kind": "IntegerLiteral",
-      "offset": 304,
-      "length": 7,
-      "value": "2"
-    },
-    {
-      "filePath": "\/Users\/sim\/Developer\/Codea\/Runtime\/Runtime\/Data\/ProjectCollection.swift",
       "kind": "Dictionary",
-      "offset": 1005,
+      "offset": 907,
       "length": 3,
       "value": "[]"
     },
     {
       "filePath": "\/Users\/sim\/Developer\/Codea\/Runtime\/Runtime\/Data\/ProjectCollection.swift",
       "kind": "BooleanLiteral",
-      "offset": 1378,
+      "offset": 1280,
       "length": 4,
       "value": "true"
     },
     {
       "filePath": "\/Users\/sim\/Developer\/Codea\/Runtime\/Runtime\/Data\/ProjectCollection.swift",
       "kind": "Array",
-      "offset": 2386,
+      "offset": 2261,
       "length": 2,
       "value": "[]"
     },
     {
       "filePath": "\/Users\/sim\/Developer\/Codea\/Runtime\/Runtime\/Data\/ProjectCollection.swift",
       "kind": "StringLiteral",
-      "offset": 3064,
+      "offset": 2918,
       "length": 9,
       "value": "\"Unknown\""
     }

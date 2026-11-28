@@ -76,21 +76,13 @@
             #define LOCATION_UV0 TEXCOORD0
             #define LOCATION_UV1 TEXCOORD1
 
-            #define mesh_position a_position
-            #define mesh_tangents a_tangent
-            #define mesh_normal a_normal
-            #define mesh_uv0 a_texcoord0
-            #define mesh_uv1 a_texcoord1
-
             #if defined(HAS_VOXELS)
             #define HAS_ATTRIBUTE_CUSTOM0
             #define LOCATION_CUSTOM0 TEXCOORD2
-            #define mesh_custom0 a_texcoord2
             #endif
 
             #if defined(HAS_ATTRIBUTE_COLOR) || defined(HAS_VOXELS)
             #define LOCATION_COLOR COLOR0
-            #define mesh_color a_color0
             #endif
 
             #if defined(HAS_SKINNING_OR_MORPHING)
@@ -98,8 +90,6 @@
             #define HAS_ATTRIBUTE_BONE_WEIGHTS
             #define LOCATION_BONE_INDICES INDICES
             #define LOCATION_BONE_WEIGHTS WEIGHT
-            #define mesh_bone_indices a_indices
-            #define mesh_bone_weights a_weight
             #endif
             
             #undef saturate
@@ -367,11 +357,11 @@
                 };
                 #endif
 
-                layout (location = POSITION) in vec3 a_position;
+                layout (location = POSITION) in vec3 position;
 
                 void main()
                 {
-                    gl_Position = u_modelViewProj * vec4(a_position, 1.0);
+                    gl_Position = u_modelViewProj * vec4(position, 1.0);
                 }
             ]],
 

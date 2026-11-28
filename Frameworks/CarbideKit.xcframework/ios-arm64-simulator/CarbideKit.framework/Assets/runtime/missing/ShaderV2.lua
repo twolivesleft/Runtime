@@ -22,11 +22,11 @@
                 };
                 #endif
 
-                layout (location = POSITION) in vec3 a_position;
+                layout (location = POSITION) in vec3 position;
 
                 void main()
                 {
-                    gl_Position = u_modelViewProj * vec4(a_position, 1.0);
+                    gl_Position = u_modelViewProj * vec4(position, 1.0);
                 }
             ]],
 

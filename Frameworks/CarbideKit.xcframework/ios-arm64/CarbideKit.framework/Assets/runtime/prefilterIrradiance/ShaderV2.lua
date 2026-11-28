@@ -33,16 +33,16 @@
             };
             #endif
 
-            layout (location = POSITION) in vec3 a_position;
+            layout (location = POSITION) in vec3 position;
 
             layout (location = 0) out vec3 v_eyeDirection;
 
             void main()
             {
-                vec3 unprojected = (u_invProj * vec4(a_position, 1)).xyz;
+                vec3 unprojected = (u_invProj * vec4(position, 1)).xyz;
                 v_eyeDirection = mat3(u_invView) * unprojected;
 
-                gl_Position = vec4(a_position.xy, 1, 1);
+                gl_Position = vec4(position.xy, 1, 1);
             }
         ]],
 

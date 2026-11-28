@@ -28,6 +28,7 @@ import _SwiftConcurrencyShims
     public var status: AssetKit::MetadataMonitor.AssetKit::MetadataItem.AssetKit::Status {
       get
     }
+    public init(url: Foundation::URL, downloadingStatus: Foundation::URLUbiquitousItemDownloadingStatus, isDownloading: Swift::Bool = false, isShared: Swift::Bool = false)
     public static func == (a: AssetKit::MetadataMonitor.AssetKit::MetadataItem, b: AssetKit::MetadataMonitor.AssetKit::MetadataItem) -> Swift::Bool
     public func hash(into hasher: inout Swift::Hasher)
     public var hashValue: Swift::Int {
@@ -81,6 +82,7 @@ import _SwiftConcurrencyShims
   open func updateUrlCache(completion: @escaping () -> Swift::Void = {})
   open func createItem(at url: Foundation::URL, writer: (Foundation::URL) throws -> (), completion: @escaping ((any Swift::Error)?) -> ())
   open func renameItem(at url: Foundation::URL, name: Swift::String) -> Foundation::URL?
+  public func moveItem(at url: Foundation::URL, to destinationURL: Foundation::URL, in destination: AssetKit::DirectoryMonitor) throws
   open func deleteItem(at url: Foundation::URL) -> Swift::Bool
   @objc open func presentedSubitem(at oldURL: Foundation::URL, didMoveTo newURL: Foundation::URL)
   @objc open func presentedSubitemDidChange(at url: Foundation::URL)

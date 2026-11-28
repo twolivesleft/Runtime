@@ -34,25 +34,25 @@
                 };
                 #endif
 
-                layout (location = POSITION) in vec3 a_position;
+                layout (location = POSITION) in vec3 position;
                 #if defined(HAS_SKINNING_OR_MORPHING)
-                layout (location = INDICES) in uvec4 a_indices;
-                layout (location = WEIGHT) in vec4 a_weight;
+                layout (location = INDICES) in uvec4 joints;
+                layout (location = WEIGHT) in vec4 weights;
                 #endif
 
                 void main()
                 {
-                    vec3 position = a_position;
+                    vec3 skinned = position;
                     #if defined(HAS_SKINNING_OR_MORPHING)
                     // Match surface/getters.vs: slot zero is the model transform,
                     // and each bone's world * inverse-bind matrix starts at one.
-                    vec4 vertex = vec4(position, 1.0);
-                    position = (u_model[a_indices.x + 1u] * vertex).xyz * a_weight.x
-                             + (u_model[a_indices.y + 1u] * vertex).xyz * a_weight.y
-                             + (u_model[a_indices.z + 1u] * vertex).xyz * a_weight.z
-                             + (u_model[a_indices.w + 1u] * vertex).xyz * a_weight.w;
+                    vec4 vertex = vec4(skinned, 1.0);
+                    skinned = (u_model[joints.x + 1u] * vertex).xyz * weights.x
+                             + (u_model[joints.y + 1u] * vertex).xyz * weights.y
+                             + (u_model[joints.z + 1u] * vertex).xyz * weights.z
+                             + (u_model[joints.w + 1u] * vertex).xyz * weights.w;
                     #endif
-                    gl_Position = u_modelViewProj * vec4(position, 1.0);
+                    gl_Position = u_modelViewProj * vec4(skinned, 1.0);
                 }
             ]],
 
