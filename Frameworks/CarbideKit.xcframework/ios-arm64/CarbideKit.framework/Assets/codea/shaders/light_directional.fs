@@ -38,8 +38,6 @@ void evaluateDirectionalLight(const MaterialInputs material,
     float visibility = 1.0;
 #if defined(HAS_SHADOWING)
     if (light.NoL > 0.0) {
-        float ssContactShadowOcclusion = 0.0;
-
         uint cascade = getShadowCascade();
         bool cascadeHasVisibleShadows = bool(frameUniforms.cascades & (1u << cascade << 8u));
         bool hasDirectionalShadows = bool(frameUniforms.directionalShadows & 1u);
@@ -47,14 +45,6 @@ void evaluateDirectionalLight(const MaterialInputs material,
             uint layer = cascade;
             visibility = shadow(light_shadowMap, layer, getCascadeLightSpacePosition(cascade));
         }
-        if ((frameUniforms.directionalShadows & 0x2u) != 0u && visibility > 0.0) {
-            if (objectUniforms.screenSpaceContactShadows != 0u) {
-                ssContactShadowOcclusion = screenSpaceContactShadow(light.l);
-            }
-        }
-
-        visibility *= 1.0 - ssContactShadowOcclusion;
-
         #if defined(MATERIAL_HAS_AMBIENT_OCCLUSION)
         visibility *= computeMicroShadowing(light.NoL, material.ambientOcclusion);
         #endif
@@ -66,6 +56,14 @@ void evaluateDirectionalLight(const MaterialInputs material,
     }
 #elif defined(MATERIAL_CAN_SKIP_LIGHTING)
     if (light.NoL <= 0.0) return;
+#endif
+
+#if defined(HAS_CONTACT_SHADOWS)
+    if (light_contactShadows.w > 0.5 && light.NoL > 0.0 && contactShadowWanted(visibility)) {
+        float contact = contactShadow(frameUniforms_lightDirection, light_contactShadows.x);
+        visibility *= contact;
+        contact_ambientVisibility = min(contact_ambientVisibility, contact);
+    }
 #endif
 
 #if defined(MATERIAL_HAS_CUSTOM_SURFACE_SHADING)

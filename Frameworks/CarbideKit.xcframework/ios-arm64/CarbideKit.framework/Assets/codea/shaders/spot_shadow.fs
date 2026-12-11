@@ -16,7 +16,9 @@ float spotShadowVisibility(const Light light) {
     if (projected.w <= 0.0) return 1.0;
     highp vec3 coord = projected.xyz / projected.w;
     if (any(lessThan(coord, vec3(0.0))) || any(greaterThan(coord, vec3(1.0)))) return 1.0;
-    highp float depth = max(0.0, coord.z - params.x);
+    // Depth is a + b / distance along the light (params.zw); bias the distance, not the depth
+    highp float lightDepth = params.w / min(coord.z - params.z, -1e-6);
+    highp float depth = params.z + params.w / max(lightDepth - params.x, 1e-4);
 
     // Compare four texels, then interpolate visibility. This also works on backends
     // without comparison samplers and clamps the kernel at the cone's map boundary.

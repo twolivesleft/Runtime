@@ -256,12 +256,22 @@ vec4 evaluateLights(const MaterialInputs material) {
     evaluateIBL(material, pixel, color);
 #endif
 
+    // Contact shadows can darken ambient light, which is only known once the lights are done
+#if defined(HAS_CONTACT_SHADOWS)
+    vec3 ambient = color;
+    color = vec3(0.0);
+#endif
+
 #if defined(HAS_DIRECTIONAL_LIGHTING)
     evaluateDirectionalLight(material, pixel, color);
 #endif
 
 #if defined(HAS_DYNAMIC_LIGHTING)
     evaluatePunctualLights(material, pixel, color);
+#endif
+
+#if defined(HAS_CONTACT_SHADOWS)
+    color += contactShadowAmbient(ambient);
 #endif
 
 #if defined(BLEND_MODE_FADE) && !defined(SHADING_MODEL_UNLIT)

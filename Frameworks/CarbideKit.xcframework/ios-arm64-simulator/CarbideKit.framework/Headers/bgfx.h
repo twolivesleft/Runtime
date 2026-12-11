@@ -343,6 +343,27 @@ namespace bgfx
 		};
 	};
 
+	/// Swap chain color space: the primaries and the transfer function the color
+	/// buffer's values are presented as. The compositor takes them from there to the
+	/// display. See: `SwapChain::colorSpace`, `Caps::colorSpace`.
+	///
+	/// @attention C99's equivalent binding is `bgfx_color_space_t`.
+	///
+	struct ColorSpace
+	{
+		/// Color spaces:
+		enum Enum
+		{
+			Srgb,      //!< sRGB: BT.709 primaries, sRGB transfer function.
+			DisplayP3, //!< Display P3: P3 primaries, D65 white point, sRGB transfer function.
+			ScRgb,     //!< scRGB: BT.709 primaries, linear. 1.0 is SDR white, values above it are brighter (HDR), values below 0.0 are colors outside of BT.709 gamut. Needs floating point color format (`TextureFormat::RGBA16F`).
+			Bt2100Pq,  //!< HDR10: BT.2020 primaries, SMPTE ST 2084 (PQ) transfer function. 1.0 is 10000 cd/m^2. Needs at least 10-bit color format (`TextureFormat::RGB10A2`).
+			Bt2100Hlg, //!< HLG: BT.2020 primaries, ARIB STD-B67 (HLG) transfer function. Needs at least 10-bit color format (`TextureFormat::RGB10A2`).
+
+			Count
+		};
+	};
+
 	/// Backbuffer ratio enum.
 	///
 	/// The ratio is always relative to the window bgfx was initialized with, and is
@@ -480,6 +501,23 @@ namespace bgfx
 			Sequential,      //!< Sort in the same order in which submit calls were called.
 			DepthAscending,  //!< Sort draw call depth in ascending order.
 			DepthDescending, //!< Sort draw call depth in descending order.
+
+			Count
+		};
+	};
+
+	/// View stats type.
+	///
+	/// @attention C99's equivalent binding is `bgfx_view_stats_type_t`.
+	///
+	struct ViewStatsType
+	{
+		/// View stats types:
+		enum Enum
+		{
+			Blit,    //!< Blits submitted to the view.
+			Compute, //!< Compute dispatches submitted to the view.
+			Draw,    //!< Draw calls submitted to the view.
 
 			Count
 		};
@@ -650,8 +688,8 @@ namespace bgfx
 			uint32_t maxOcclusionQueries;     //!< Maximum number of occlusion query handles.
 			uint32_t maxEncoders;             //!< Maximum number of encoder threads.
 			uint32_t minResourceCbSize;       //!< Minimum resource command buffer size.
-			uint32_t maxTransientVbSize;      //!< Maximum transient vertex buffer size.
-			uint32_t maxTransientIbSize;      //!< Maximum transient index buffer size.
+			uint32_t minTransientVbSize;      //!< Minimum transient vertex buffer size, it grows on demand.
+			uint32_t minTransientIbSize;      //!< Minimum transient index buffer size, it grows on demand.
 			uint32_t minUniformBufferSize;    //!< Mimimum uniform buffer size.
 			uint32_t minUniformCacheSize;     //!< Minimum view and frame uniform cache size.
 			uint32_t blitRowPitchAlign;       //!< Row pitch alignment, in bytes, that buffer to texture blit copies
@@ -670,6 +708,9 @@ namespace bgfx
 		uint8_t numGPUs;                        //!< Number of enumerated GPUs.
 		GPU gpu[4];                             //!< Enumerated GPUs.
 		Limits limits;                          //!< Renderer runtime limits.
+		bool colorSpace[ColorSpace::Count];     //!< Swap chain color spaces the window bgfx was initialized with can be
+		                                        ///  presented in: true for each `ColorSpace::Enum` it can. `ColorSpace::Srgb`
+		                                        ///  always is. See: `SwapChain::colorSpace`.
 		uint32_t formats[TextureFormat::Count]; //!< Supported texture format capabilities flags:
 		                                        ///    - `BGFX_CAPS_FORMAT_TEXTURE_NONE` - Texture format is not supported.
 		                                        ///    - `BGFX_CAPS_FORMAT_TEXTURE_2D` - Texture format is supported.
@@ -718,6 +759,7 @@ namespace bgfx
 	{
 		const Caps* caps; //!< Renderer capabilities.
 		void* context;    //!< GL context, or D3D device.
+		void* queue;      //!< D3D12 or Metal command queue.
 	};
 
 	/// Platform data.
@@ -730,7 +772,7 @@ namespace bgfx
 
 		void* context;                     //!< GL context, D3D device, or Vulkan device. If `NULL`, bgfx
 		                                   ///  will create context/device.
-		void* queue;                       //!< D3D12 Queue. If `NULL` bgfx will create queue.
+		void* queue;                       //!< D3D12 or Metal command queue. If `NULL` bgfx will create queue.
 		NativeWindowHandleType::Enum type; //!< Handle type. Needed for platforms having more than one option.
 	};
 
@@ -750,6 +792,13 @@ namespace bgfx
 		uint32_t height;                        //!< Swap chain height.
 		uint32_t flags;                         //!< See: `BGFX_SWAP_CHAIN_*`.
 		TextureFormat::Enum formatColor;        //!< Color format.
+		ColorSpace::Enum colorSpace;            //!< Color space the color buffer's values are in. `ColorSpace::Count` leaves it
+		                                        ///  to `BGFX_SWAP_CHAIN_HDR10` and `formatColor`: with the flag set
+		                                        ///  `TextureFormat::RGBA16F` is `ColorSpace::ScRgb` and `TextureFormat::RGB10A2`
+		                                        ///  is `ColorSpace::Bt2100Pq`, otherwise it is the platform's default (sRGB; on
+		                                        ///  macOS and iOS the display's own, not color managed). A color space
+		                                        ///  `Caps::colorSpace` doesn't have, or the window's surface has no `formatColor`
+		                                        ///  for, is ignored.
 		TextureFormat::Enum formatDepthStencil; //!< Depth/stencil format, or `TextureFormat::Count` for no depth. Ignored
 		                                        ///  when `depth` is valid.
 		TextureHandle depth;                    //!< Depth attachment. Must be created with `BGFX_TEXTURE_RT`, and match the
@@ -798,44 +847,47 @@ namespace bgfx
 			                                ///  `BGFX_CONFIG_DYNAMIC_FRAME_STORAGE` disabled storage for all views
 			                                ///  is allocated up front.
 			uint32_t minResourceCbSize;     //!< Minimum resource command buffer size.
-			uint32_t maxTransientVbSize;    //!< Maximum transient vertex buffer size.
-			uint32_t maxTransientIbSize;    //!< Maximum transient index buffer size.
+			uint32_t minTransientVbSize;    //!< Minimum transient vertex buffer size, it grows on demand.
+			uint32_t minTransientIbSize;    //!< Minimum transient index buffer size, it grows on demand.
 			uint32_t minUniformBufferSize;  //!< Mimimum uniform buffer size.
 			uint32_t minUniformCacheSize;   //!< Minimum view and frame uniform cache size. This is a reservation,
 			                                ///  the cache grows on demand.
 		};
 
-		RendererType::Enum type;   //!< Select rendering backend. When set to RendererType::Count
-		                           ///  a default rendering backend will be selected appropriate to the platform.
-		                           ///  See: `bgfx::RendererType`
-		uint16_t vendorId;         //!< Vendor PCI ID. If set to `BGFX_PCI_ID_NONE`, discrete and integrated
-		                           ///  GPUs will be prioritised.
-		                           ///    - `BGFX_PCI_ID_NONE` - Autoselect adapter.
-		                           ///    - `BGFX_PCI_ID_SOFTWARE_RASTERIZER` - Software rasterizer.
-		                           ///    - `BGFX_PCI_ID_AMD` - AMD adapter.
-		                           ///    - `BGFX_PCI_ID_APPLE` - Apple adapter.
-		                           ///    - `BGFX_PCI_ID_INTEL` - Intel adapter.
-		                           ///    - `BGFX_PCI_ID_NVIDIA` - NVIDIA adapter.
-		                           ///    - `BGFX_PCI_ID_MICROSOFT` - Microsoft adapter.
-		uint16_t deviceId;         //!< Device ID. If set to 0 it will select first device, or device with
-		                           ///  matching ID.
-		uint64_t capabilities;     //!< Capabilities initialization mask (default: UINT64_MAX).
-		bool debug;                //!< Enable device for debugging.
-		bool profile;              //!< Enable device for profiling.
-		bool fallback;             //!< Enable fallback to next available renderer.
-		bool videoDecode;          //!< Enable video decoding.
-		PlatformData platformData; //!< Platform data.
-		SwapChain swapChain;       //!< Swap chain for the window bgfx creates its device on.
-		                           ///  See: `bgfx::SwapChain`.
-		uint32_t reset;            //!< Device and frame global settings. Anything that is a
-		                           ///  property of one surface belongs in `swapChain` instead.
-		                           ///  See: `BGFX_RESET_*`.
-		Limits limits;             //!< Configurable runtime limits parameters.
-		CallbackI* callback;       //!< Provide application specific callback interface.
-		                           ///  See: `bgfx::CallbackI`
-		bx::AllocatorI* allocator; //!< Custom allocator. When a custom allocator is not
-		                           ///  specified, bgfx uses the CRT allocator. Bgfx assumes
-		                           ///  custom allocator is thread safe.
+		RendererType::Enum type;        //!< Select rendering backend. When set to RendererType::Count
+		                                ///  a default rendering backend will be selected appropriate to the platform.
+		                                ///  See: `bgfx::RendererType`
+		RendererType::Enum backendType; //!< Select native API a layered rendering backend (WebGPU) runs on. When
+		                                ///  set to RendererType::Count implementation's default will be selected.
+		uint16_t vendorId;              //!< Vendor PCI ID. If set to `BGFX_PCI_ID_NONE`, discrete and integrated
+		                                ///  GPUs will be prioritised.
+		                                ///    - `BGFX_PCI_ID_NONE` - Autoselect adapter.
+		                                ///    - `BGFX_PCI_ID_SOFTWARE_RASTERIZER` - Software rasterizer.
+		                                ///    - `BGFX_PCI_ID_AMD` - AMD adapter.
+		                                ///    - `BGFX_PCI_ID_APPLE` - Apple adapter.
+		                                ///    - `BGFX_PCI_ID_INTEL` - Intel adapter.
+		                                ///    - `BGFX_PCI_ID_NVIDIA` - NVIDIA adapter.
+		                                ///    - `BGFX_PCI_ID_MICROSOFT` - Microsoft adapter.
+		uint16_t deviceId;              //!< Device ID. If set to 0 it will select first device, or device with
+		                                ///  matching ID.
+		uint64_t capabilities;          //!< Capabilities initialization mask (default: UINT64_MAX).
+		bool debug;                     //!< Enable device for debugging.
+		uint32_t diagnostics;           //!< Diagnostic flags. See: `BGFX_DIAGNOSTIC_*`.
+		bool profile;                   //!< Enable device for profiling.
+		bool fallback;                  //!< Enable fallback to next available renderer.
+		bool videoDecode;               //!< Enable video decoding.
+		PlatformData platformData;      //!< Platform data.
+		SwapChain swapChain;            //!< Swap chain for the window bgfx creates its device on.
+		                                ///  See: `bgfx::SwapChain`.
+		uint32_t reset;                 //!< Device and frame global settings. Anything that is a
+		                                ///  property of one surface belongs in `swapChain` instead.
+		                                ///  See: `BGFX_RESET_*`.
+		Limits limits;                  //!< Configurable runtime limits parameters.
+		CallbackI* callback;            //!< Provide application specific callback interface.
+		                                ///  See: `bgfx::CallbackI`
+		bx::AllocatorI* allocator;      //!< Custom allocator. When a custom allocator is not
+		                                ///  specified, bgfx uses the CRT allocator. Bgfx assumes
+		                                ///  custom allocator is thread safe.
 	};
 
 	/// Memory must be obtained by calling `bgfx::alloc`, `bgfx::copy`, or `bgfx::makeRef`.
@@ -1130,13 +1182,14 @@ namespace bgfx
 	///
 	struct ViewStats
 	{
-		char name[256];       //!< View name.
-		ViewId view;          //!< View id.
-		int64_t cpuTimeBegin; //!< CPU (submit) begin time.
-		int64_t cpuTimeEnd;   //!< CPU (submit) end time.
-		int64_t gpuTimeBegin; //!< GPU begin time.
-		int64_t gpuTimeEnd;   //!< GPU end time.
-		uint32_t gpuFrameNum; //!< Frame which generated gpuTimeBegin, gpuTimeEnd.
+		char name[256];           //!< View name.
+		ViewId view;              //!< View id.
+		ViewStatsType::Enum type; //!< View stats type.
+		int64_t cpuTimeBegin;     //!< CPU (submit) begin time.
+		int64_t cpuTimeEnd;       //!< CPU (submit) end time.
+		int64_t gpuTimeBegin;     //!< GPU begin time.
+		int64_t gpuTimeEnd;       //!< GPU end time.
+		uint32_t gpuFrameNum;     //!< Frame which generated gpuTimeBegin, gpuTimeEnd.
 	};
 
 	/// Encoder stats.
@@ -1207,7 +1260,8 @@ namespace bgfx
 		uint16_t height;                    //!< Backbuffer height in pixels.
 		uint16_t textWidth;                 //!< Debug text width in characters.
 		uint16_t textHeight;                //!< Debug text height in characters.
-		uint16_t numViews;                  //!< Number of view stats.
+		uint16_t numViewStats;              //!< Number of view stats. View has one for each type of work
+		                                    ///  submitted to it. See: `bgfx::ViewStatsType`
 		ViewStats* viewStats;               //!< Array of View stats.
 		uint8_t numEncoders;                //!< Number of encoders used during frame.
 		EncoderStats* encoderStats;         //!< Array of encoder stats.
@@ -2124,6 +2178,10 @@ namespace bgfx
 		///
 		/// @attention Destination texture must be created with `BGFX_TEXTURE_BLIT_DST` flag.
 		///
+		/// @attention A depth texture, or one created with `BGFX_TEXTURE_MSAA_SAMPLE`, can only
+		///   be blitted whole: both sides start at the origin of mips of the same size, and
+		///   the copy covers the whole mip.
+		///
 		/// @attention C99's equivalent binding is `bgfx_encoder_blit`.
 		///
 		void blit(
@@ -2218,6 +2276,20 @@ namespace bgfx
 			);
 	};
 
+	/// Job function. Processes elements in range [_begin, _end).
+	///
+	/// @param[in] _begin First element of range.
+	/// @param[in] _end One past last element of range.
+	/// @param[in] _userData User data passed to `bgfx::CallbackI::parallelFor`.
+	///
+	/// @attention C99's equivalent binding is `bgfx_job_fn_t`.
+	///
+	typedef void (*JobFn)(
+		  uint32_t _begin
+		, uint32_t _end
+		, void* _userData
+		);
+
 	/// Callback interface to implement application specific behavior.
 	/// Cached items are currently used for OpenGL and Direct3D 12 binary
 	/// shaders.
@@ -2225,6 +2297,11 @@ namespace bgfx
 	/// @remarks
 	///   'fatal' and 'trace' callbacks can be called from any thread. Other
 	///   callbacks are called from the render thread.
+	///
+	///   `fatal`, `traceVargs`, and `screenShot` must be implemented. Other
+	///   callbacks have default implementation: profiler, and capture callbacks
+	///   do nothing, nothing is cached, and `parallelFor` processes all elements
+	///   on calling thread.
 	///
 	/// @attention C99's equivalent binding is `bgfx_callback_interface_t`.
 	///
@@ -2286,11 +2363,13 @@ namespace bgfx
 		/// @attention C99's equivalent binding is `bgfx_callback_vtbl.profiler_begin`.
 		///
 		virtual void profilerBegin(
-			  const char* _name
-			, uint32_t _abgr
-			, const char* _filePath
-			, uint16_t _line
-			) = 0;
+			  const char* /*_name*/
+			, uint32_t /*_abgr*/
+			, const char* /*_filePath*/
+			, uint16_t /*_line*/
+			)
+		{
+		}
 
 		/// Profiler region begin with string literal name.
 		///
@@ -2305,11 +2384,13 @@ namespace bgfx
 		/// @attention C99's equivalent binding is `bgfx_callback_vtbl.profiler_begin_literal`.
 		///
 		virtual void profilerBeginLiteral(
-			  const char* _name
-			, uint32_t _abgr
-			, const char* _filePath
-			, uint16_t _line
-			) = 0;
+			  const char* /*_name*/
+			, uint32_t /*_abgr*/
+			, const char* /*_filePath*/
+			, uint16_t /*_line*/
+			)
+		{
+		}
 
 		/// Profiler region end.
 		///
@@ -2318,7 +2399,9 @@ namespace bgfx
 		///
 		/// @attention C99's equivalent binding is `bgfx_callback_vtbl.profiler_end`.
 		///
-		virtual void profilerEnd() = 0;
+		virtual void profilerEnd()
+		{
+		}
 
 		/// Returns the size of a cached item. Returns 0 if no cached item was
 		/// found.
@@ -2328,7 +2411,10 @@ namespace bgfx
 		///
 		/// @attention C99's equivalent binding is `bgfx_callback_vtbl.cache_read_size`.
 		///
-		virtual uint32_t cacheReadSize(uint64_t _id) = 0;
+		virtual uint32_t cacheReadSize(uint64_t /*_id*/)
+		{
+			return 0;
+		}
 
 		/// Read cached item.
 		///
@@ -2340,7 +2426,10 @@ namespace bgfx
 		///
 		/// @attention C99's equivalent binding is `bgfx_callback_vtbl.cache_read`.
 		///
-		virtual bool cacheRead(uint64_t _id, void* _data, uint32_t _size) = 0;
+		virtual bool cacheRead(uint64_t /*_id*/, void* /*_data*/, uint32_t /*_size*/)
+		{
+			return false;
+		}
 
 		/// Write cached item.
 		///
@@ -2350,7 +2439,9 @@ namespace bgfx
 		///
 		/// @attention C99's equivalent binding is `bgfx_callback_vtbl.cache_write`.
 		///
-		virtual void cacheWrite(uint64_t _id, const void* _data, uint32_t _size) = 0;
+		virtual void cacheWrite(uint64_t /*_id*/, const void* /*_data*/, uint32_t /*_size*/)
+		{
+		}
 
 		/// Screenshot captured. Screenshot format is always 4-byte BGRA.
 		///
@@ -2389,18 +2480,22 @@ namespace bgfx
 		/// @attention C99's equivalent binding is `bgfx_callback_vtbl.capture_begin`.
 		///
 		virtual void captureBegin(
-			  uint32_t _width
-			, uint32_t _height
-			, uint32_t _pitch
-			, TextureFormat::Enum _format
-			, bool _yflip
-			) = 0;
+			  uint32_t /*_width*/
+			, uint32_t /*_height*/
+			, uint32_t /*_pitch*/
+			, TextureFormat::Enum /*_format*/
+			, bool /*_yflip*/
+			)
+		{
+		}
 
 		/// Called when a video capture ends.
 		///
 		/// @attention C99's equivalent binding is `bgfx_callback_vtbl.capture_end`.
 		///
-		virtual void captureEnd() = 0;
+		virtual void captureEnd()
+		{
+		}
 
 		/// Captured frame.
 		///
@@ -2409,7 +2504,41 @@ namespace bgfx
 		///
 		/// @attention C99's equivalent binding is `bgfx_callback_vtbl.capture_frame`.
 		///
-		virtual void captureFrame(const void* _data, uint32_t _size) = 0;
+		virtual void captureFrame(const void* /*_data*/, uint32_t /*_size*/)
+		{
+		}
+
+		/// Process `_num` elements of work bgfx can do in parallel. Range
+		/// [0, _num) is split into pieces of at most `_grain` elements, and `_fn`
+		/// is called once for each piece, from any thread, in any order. Every
+		/// element must be processed exactly once, and all calls of `_fn` must
+		/// be completed before function returns.
+		///
+		/// bgfx doesn't create threads for this work. Implement this callback to
+		/// run it on application's threads, or job system. Default
+		/// implementation processes all elements on calling thread.
+		///
+		/// @param[in] _num Number of elements.
+		/// @param[in] _grain Maximum number of elements per call of `_fn`.
+		/// @param[in] _fn Job function.
+		/// @param[in] _userData User data passed to `_fn`.
+		///
+		/// @remarks
+		///   `_fn` doesn't call bgfx API. It might call graphics driver to compile
+		///   shaders, and pipelines, which can take long time, and which needs
+		///   stack of regular thread (not small stack of fiber).
+		///
+		/// @attention C99's equivalent binding is `bgfx_callback_vtbl.parallel_for`.
+		///
+		virtual void parallelFor(
+			  uint32_t _num
+			, uint32_t /*_grain*/
+			, JobFn _fn
+			, void* _userData
+			)
+		{
+			_fn(0, _num, _userData);
+		}
 	};
 
 	inline CallbackI::~CallbackI()
@@ -5332,6 +5461,10 @@ namespace bgfx
 	///   draw commands are executed after blit and compute commands.
 	///
 	/// @attention Destination texture must be created with `BGFX_TEXTURE_BLIT_DST` flag.
+	///
+	/// @attention A depth texture, or one created with `BGFX_TEXTURE_MSAA_SAMPLE`, can only
+	///   be blitted whole: both sides start at the origin of mips of the same size, and
+	///   the copy covers the whole mip.
 	///
 	/// @attention C99's equivalent binding is `bgfx_blit`.
 	///

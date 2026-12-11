@@ -28,6 +28,7 @@
 #include "SensorModule.hpp"
 #include "MotionModule.hpp"
 #include "VoxelModule.hpp"
+#include "ProfilerModule.hpp"
 
 #include <fmt/core.h>
 
@@ -52,6 +53,8 @@ namespace Carbide
         bool hasInitialized() { return m_initCalled; }
         void setup();
         bool draw();
+        // Submits the frame to bgfx, waiting for the previous one to render
+        uint32_t frame();
         void shutdown();
         void reset();
         bool isShutdown() const { return m_modules.empty(); }
@@ -66,6 +69,7 @@ namespace Carbide
             }
             
             sol::protected_function_result result;
+            ProfilerModule::PhaseScope phase(m_profiler, ProfilerModule::Phase::Lua);
             
             // Prefix with __ as the trampolineName
             std::string trampolineName = std::string("__") + name;
@@ -189,6 +193,11 @@ namespace Carbide
             return *r;
         }
 
+        ProfilerModule& profiler() {
+            assert(m_profiler && "Profiler module not initialized");
+            return *m_profiler;
+        }
+
         MotionModule& motion() {
             auto* r = getModule<MotionModule>();
             assert(r && "Motion module not initialized");
@@ -204,6 +213,7 @@ namespace Carbide
         void pollDebuggee();
         
         std::vector<std::unique_ptr<Module>> m_modules;
+        ProfilerModule* m_profiler {nullptr};
                 
         bool m_initCalled { false };
         int m_frameCount {0};

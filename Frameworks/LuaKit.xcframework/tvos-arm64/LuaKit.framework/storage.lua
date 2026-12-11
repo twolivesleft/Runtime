@@ -206,9 +206,9 @@ function Storage:_writeNow()
         error("storage: failed to encode JSON (value not JSON-encodable?)", 3)
     end
 
-    string.save(asset, encoded, function(ok, err)
-        self._dirty = false
-    end)
+    -- string.save takes its copy of the text now, so the store is clean as soon as it's called
+    string.save(asset, encoded)
+    self._dirty = false
 end
 
 -- --------- public API ---------
@@ -352,7 +352,19 @@ function Storage:namespace(prefix)
         return parent:namespace(prefix .. sub)
     end
 
-    return view
+    -- Field syntax (view.key, view.key = value) reads and writes the store, as it does on a store
+    return setmetatable(view, {
+        __index = function(_, key)
+            if type(key) ~= "string" then return nil end
+            return parent[prefix .. key]
+        end,
+        __newindex = function(_, key, value)
+            if type(key) ~= "string" then
+                error("storage: key must be a string", 2)
+            end
+            parent:set(prefix .. key, value)
+        end,
+    })
 end
 
 -- --------- factory ---------

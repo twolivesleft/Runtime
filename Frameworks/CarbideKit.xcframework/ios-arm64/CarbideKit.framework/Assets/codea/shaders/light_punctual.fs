@@ -7,7 +7,8 @@
 // texture, light_froxels, LIGHT_GRID_WIDTH texels wide:
 //
 //  * From texel 0, one texel per froxel: the first record (x) and the count (y)
-//  * From LIGHT_GRID_LIGHTS, four texels per light (last texel z selects the spot shadow map)
+//  * From LIGHT_GRID_LIGHTS, four texels per light (third texel w enables contact shadows, last
+//    texel z selects the spot shadow map)
 //  * From LIGHT_GRID_RECORDS, variable-length records: light indices, four to a texel
 //
 // Make sure these match the constants in LightGrid.hpp
@@ -117,7 +118,7 @@ Light getLight(const uint index) {
     light.NoL = saturate(dot(shading_normal, light.l));
     light.worldPosition = positionFalloff.xyz;
     light.castsShadows = scaleOffsetType.z > 0.5;
-    light.contactShadows = false;
+    light.contactShadows = direction.w > 0.5;
     light.shadowIndex = uint(max(scaleOffsetType.z - 1.0, 0.0));
     light.shadowLayer = 0u;
 
@@ -156,6 +157,13 @@ void evaluatePunctualLights(const MaterialInputs material, const PixelParams pix
         float visibility = 1.0;
 #if defined(HAS_SPOT_SHADOW)
         if (light.castsShadows && light.attenuation > 0.0) visibility = spotShadowVisibility(light);
+#endif
+#if defined(HAS_CONTACT_SHADOWS)
+        if (light.contactShadows && light.NoL > 0.0 && light.attenuation > 0.0 && contactShadowWanted(visibility)) {
+            float contact = contactShadow(light.l, distance(light.worldPosition, shading_position));
+            visibility *= contact;
+            contact_ambientVisibility = min(contact_ambientVisibility, contact);
+        }
 #endif
 #if defined(MATERIAL_CAN_SKIP_LIGHTING)
         if (light.NoL <= 0.0) {

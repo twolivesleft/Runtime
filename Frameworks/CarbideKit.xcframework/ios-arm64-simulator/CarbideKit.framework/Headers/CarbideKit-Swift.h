@@ -346,7 +346,6 @@ extern "C" {
 #if __has_warning("-Watimport-in-framework-header")
 #pragma clang diagnostic ignored "-Watimport-in-framework-header"
 #endif
-@import CoreFoundation;
 @import Foundation;
 @import ObjectiveC;
 @import UIKit;
@@ -432,15 +431,6 @@ SWIFT_CLASS_PROPERTY(@property (nonatomic, class, readonly) BOOL available;)
 - (nonnull instancetype)initWithConfiguration:(id _Nonnull)configuration OBJC_DESIGNATED_INITIALIZER;
 - (nonnull instancetype)init SWIFT_UNAVAILABLE;
 + (nonnull instancetype)new SWIFT_UNAVAILABLE_MSG("-init is unavailable");
-@end
-
-@class UIImage;
-@interface NSString (SWIFT_EXTENSION(CarbideKit))
-- (UIImage * _Nullable)asImageWithAttributes:(NSDictionary<NSAttributedStringKey, id> * _Nullable)attributes bounds:(CGRect)bounds SWIFT_WARN_UNUSED_RESULT;
-@end
-
-@interface UIImage (SWIFT_EXTENSION(CarbideKit))
-- (uint8_t * _Nullable)pixelData SWIFT_WARN_UNUSED_RESULT;
 @end
 
 #endif // defined(__OBJC__)

@@ -132,6 +132,10 @@
 		<data>
 		f1mRzSQLvIPxcgK9l1h6VtGS7H4=
 		</data>
+		<key>Assets/codea/shaders/BEVY-LICENSE.txt</key>
+		<data>
+		1uBjTWFoPN5XNBzob7ETPZSjl60=
+		</data>
 		<key>Assets/codea/shaders/GODOT-SHADOW-LICENSE.txt</key>
 		<data>
 		q9ocsEWCQ1BxynEXVPVAvBdwaq8=
@@ -180,6 +184,10 @@
 		<data>
 		HO0aWix1171oqqsTnOijeKCwU9k=
 		</data>
+		<key>Assets/codea/shaders/contact_shadows.fs</key>
+		<data>
+		9mNU93zmKStHfvJC6JUUvUlkaqg=
+		</data>
 		<key>Assets/codea/shaders/depth_main.fs</key>
 		<data>
 		1uN2Qma/FvFMsEH6FMyPfOne8y4=
@@ -218,7 +226,7 @@
 		</data>
 		<key>Assets/codea/shaders/light_directional.fs</key>
 		<data>
-		dAPZxFarubhbPz4O3peYA20xPhA=
+		/U+QlxBWsSvDZlfGvkO495abjps=
 		</data>
 		<key>Assets/codea/shaders/light_indirect.fs</key>
 		<data>
@@ -226,7 +234,7 @@
 		</data>
 		<key>Assets/codea/shaders/light_punctual.fs</key>
 		<data>
-		/6XEPHUpk/D9zeXoZp08JzM2KMU=
+		gA/N20LVNhTZRgR6GdG09KucT/E=
 		</data>
 		<key>Assets/codea/shaders/main.fs</key>
 		<data>
@@ -266,7 +274,7 @@
 		</data>
 		<key>Assets/codea/shaders/shading_lit.fs</key>
 		<data>
-		GkZwR/fhqp3nhlBCcgI0vEiYVjU=
+		3diOcbbXule5FuH9EWmYEF8riA4=
 		</data>
 		<key>Assets/codea/shaders/shading_lit_custom.fs</key>
 		<data>
@@ -290,15 +298,15 @@
 		</data>
 		<key>Assets/codea/shaders/shading_unlit.fs</key>
 		<data>
-		FAjHWNQvTyThCQOKcNdorBdpe+8=
+		EezjZgLygk/lgmsCINedou7lDcc=
 		</data>
 		<key>Assets/codea/shaders/shadowing.fs</key>
 		<data>
-		pWizGUnvEkER0KLjO/0Nn77Wonk=
+		Pns4/X9E5XHZTVdtAQcDgb6nbis=
 		</data>
 		<key>Assets/codea/shaders/spot_shadow.fs</key>
 		<data>
-		pcHt/3YzpX+05VOQIqxMJWo2mWA=
+		ALZUoY+fGl14sj4Tx2ZSk9al3JI=
 		</data>
 		<key>Assets/codea/shaders/vignette.fs</key>
 		<data>
@@ -462,7 +470,7 @@
 		</data>
 		<key>Assets/runtime/surface/ShaderV2.lua</key>
 		<data>
-		PxmCDGAJRME39hUkoDCqYREXQIs=
+		fWm9VBmPtLMIn7iX6Zy1/aPwbNY=
 		</data>
 		<key>Assets/runtime/voxel/ShaderV2.lua</key>
 		<data>
@@ -474,7 +482,7 @@
 		</data>
 		<key>Headers/CarbideKit-Swift.h</key>
 		<data>
-		Vp1enxsDFlRhlEN8wZw4zlBpXFI=
+		NdR23f8EAn8j5To7wR0N0txipJE=
 		</data>
 		<key>Headers/CarbideKit.h</key>
 		<data>
@@ -506,7 +514,7 @@
 		</data>
 		<key>Headers/Runtime.hpp</key>
 		<data>
-		J45C/wZb4th4toEdrCvMaxKLKGU=
+		Vx31671k2VqUI7o7nTwcTJqgfBc=
 		</data>
 		<key>Headers/SceneDataSource.h</key>
 		<data>
@@ -518,11 +526,11 @@
 		</data>
 		<key>Headers/bgfx.h</key>
 		<data>
-		LAUPPa4mmVFaEbj1JJCfFpHOZAY=
+		KHBUW73e+2igKeEFO+6TOMcNrAI=
 		</data>
 		<key>Headers/defines.h</key>
 		<data>
-		XP7qkGXFGT1IZSJvtzihXun/eWU=
+		olgokpmTzd9hjqp9YTVatb2wuAY=
 		</data>
 		<key>Info.plist</key>
 		<data>
@@ -530,15 +538,15 @@
 		</data>
 		<key>Modules/CarbideKit.swiftmodule/Project/arm64-apple-ios-simulator.swiftsourceinfo</key>
 		<data>
-		sE05Ns9gMA3ybBNo0u+TkS0VRtY=
+		hQsD1HU4xf9LMqWrGA7J98k0eoc=
 		</data>
 		<key>Modules/CarbideKit.swiftmodule/arm64-apple-ios-simulator.abi.json</key>
 		<data>
-		4swtlxPmR02J2yO0fWVzJAKStjU=
+		9aNilHEJeCSQpGTtugl6qG5rSaY=
 		</data>
 		<key>Modules/CarbideKit.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
-		RfqBBfLkAcmTF9xvs8Ae7i0OM9Y=
+		q9jJGLLljD0g3Xh5O05lzjHn1u4=
 		</data>
 		<key>Modules/CarbideKit.swiftmodule/arm64-apple-ios-simulator.swiftdoc</key>
 		<data>
@@ -546,11 +554,11 @@
 		</data>
 		<key>Modules/CarbideKit.swiftmodule/arm64-apple-ios-simulator.swiftinterface</key>
 		<data>
-		RfqBBfLkAcmTF9xvs8Ae7i0OM9Y=
+		q9jJGLLljD0g3Xh5O05lzjHn1u4=
 		</data>
 		<key>Modules/CarbideKit.swiftmodule/arm64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		mZzJzJ9oJYOWqhz2Xhgxg+yt9P0=
+		M1LXgXQwWn0p4Ow2SKO8dx8Rwnw=
 		</data>
 		<key>Modules/module.modulemap</key>
 		<data>
@@ -1074,6 +1082,13 @@
 			T392JJbVjE5Ndg7nYGpBKQ5DyhXQKi5Lh7XWEP1eiC4=
 			</data>
 		</dict>
+		<key>Assets/codea/shaders/BEVY-LICENSE.txt</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			Fr7YB3fDvMsRalckyC9YDR+iz9gFNwUqnYvMZ9H/w4M=
+			</data>
+		</dict>
 		<key>Assets/codea/shaders/GODOT-SHADOW-LICENSE.txt</key>
 		<dict>
 			<key>hash2</key>
@@ -1158,6 +1173,13 @@
 			YO7cuQNOcP0fHNbzxi/yuOLCwZfU7em8+/pUfSfGgmc=
 			</data>
 		</dict>
+		<key>Assets/codea/shaders/contact_shadows.fs</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			6bLHonGT1hNQOgOMhFhHRjxHsswG7dyJJoWvn9G/GcM=
+			</data>
+		</dict>
 		<key>Assets/codea/shaders/depth_main.fs</key>
 		<dict>
 			<key>hash2</key>
@@ -1225,7 +1247,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			eDt2ggibZGBohk7svt5IU7QTnZsf44D+zcSzBeH+65M=
+			ObxeD1BWaB22cbVEC3ApH0QEFG4kqKZu0Rk0KCbpV1Q=
 			</data>
 		</dict>
 		<key>Assets/codea/shaders/light_indirect.fs</key>
@@ -1239,7 +1261,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			fk8YfBa6Y7w6G9MBeFCAeuSkTFMvniamHGNKZy7y/oU=
+			IP4QZVRnfxmLTpmQsbmduC2DQBc33vQeNmYwye88uHE=
 			</data>
 		</dict>
 		<key>Assets/codea/shaders/main.fs</key>
@@ -1309,7 +1331,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			VqHqeMdVaNvZoYwUM4YUvXY8zvdTrArVG4T6voN+XqA=
+			2mdVuVu7akH+evWe0s+bVuKwLPz6bChWDHIDS+qnUtc=
 			</data>
 		</dict>
 		<key>Assets/codea/shaders/shading_lit_custom.fs</key>
@@ -1351,21 +1373,21 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			4/Y88Fl8D5FrFp9C8B38ARmvbPMVBDDu/yWs2Yocklc=
+			9KIDz0F2LvMnqQO1PsFSmIcw66kxLQZWFJbGoLSiQm0=
 			</data>
 		</dict>
 		<key>Assets/codea/shaders/shadowing.fs</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			Zpy1DsH3Z2dMxxcId8GUBoVFIC7fwFbnMz/sw3qzaLs=
+			aKdyeVc80RrFau9ApCpQ6zVgOluOjebQwyf8AlDoMbg=
 			</data>
 		</dict>
 		<key>Assets/codea/shaders/spot_shadow.fs</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			caTnWbyI0H+CU4IQHM8mIRL5eRINql4WNBfFRQmpl+I=
+			A2/+mVyj/rJRMbNelsYzwsYM2RiEkP8hxrme8E3mddo=
 			</data>
 		</dict>
 		<key>Assets/codea/shaders/vignette.fs</key>
@@ -1652,7 +1674,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			gUI/q3/JdWBoAL2Tg3RkWVMGe0qmu40t5f7y0EA3Czc=
+			heNgLs1vKULPuruHa5sHKk/bXEdFDd9fvdO2U3/WCdg=
 			</data>
 		</dict>
 		<key>Assets/runtime/voxel/ShaderV2.lua</key>
@@ -1673,7 +1695,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			xNVuHqzsB+UXh8XbzFNat+fZ390KIvOT6uIwTWjuW78=
+			T+ii6hn6h9bJkofKp5PuGAs5jKgcnqSHyAcnRyVXKCA=
 			</data>
 		</dict>
 		<key>Headers/CarbideKit.h</key>
@@ -1729,7 +1751,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			cvAThRH5hII/x+3yjFU4lVUKcfRasFRdUr3K6TZMOTQ=
+			etiHVmFLT8Wn84ElaKs2F92Z4olSZjODf98VJiKSiNg=
 			</data>
 		</dict>
 		<key>Headers/SceneDataSource.h</key>
@@ -1750,35 +1772,35 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			1cNhMMRtfwQC4auEmnedqKTVPGLZkdJ93sjG7IW/yrk=
+			YI/ZHGcY+ZXgXmWSpElkf0JBEjZQi11t4liVkdgv2jI=
 			</data>
 		</dict>
 		<key>Headers/defines.h</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			1FiQlcxEPAb3KN8NKuq/BrxRDPpVjKqug6PopJKac/8=
+			3yKVqAlzK+uaG521oXV6uv3NDMYQyHquCSOvAYEKR+s=
 			</data>
 		</dict>
 		<key>Modules/CarbideKit.swiftmodule/Project/arm64-apple-ios-simulator.swiftsourceinfo</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			/10uN070QVL/ooqVu15grsvQIr0fbPGopkfpeO+KKHE=
+			PAH6LvbnUEOUsumCWjXoo/B1iqyaNV3ixFKH9X6S72c=
 			</data>
 		</dict>
 		<key>Modules/CarbideKit.swiftmodule/arm64-apple-ios-simulator.abi.json</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			ZAHVL/T+dW4Qejy9w5zUsLezcCLKNYfX5avWUPvXORo=
+			jpOQblf7Kq2p4uhQKG397kOXXH47b9JFTi7oTPARJuk=
 			</data>
 		</dict>
 		<key>Modules/CarbideKit.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			roT/qC3+XgzKXo1rK31Gby0gUSUMu5wHST1l2KEV30M=
+			dS42WK2oDSvyff1TEknz+G4qoWxXshpXbmW97sorjuA=
 			</data>
 		</dict>
 		<key>Modules/CarbideKit.swiftmodule/arm64-apple-ios-simulator.swiftdoc</key>
@@ -1792,14 +1814,14 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			roT/qC3+XgzKXo1rK31Gby0gUSUMu5wHST1l2KEV30M=
+			dS42WK2oDSvyff1TEknz+G4qoWxXshpXbmW97sorjuA=
 			</data>
 		</dict>
 		<key>Modules/CarbideKit.swiftmodule/arm64-apple-ios-simulator.swiftmodule</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			V9Y+oHOGsFqxIoeDDFQiiT+NWQolYbJKf2rxjo4OpbM=
+			BrXSqeOqYxje2hEJzEz7sVS7ChekM9sh96TOQWe0aHM=
 			</data>
 		</dict>
 		<key>Modules/module.modulemap</key>

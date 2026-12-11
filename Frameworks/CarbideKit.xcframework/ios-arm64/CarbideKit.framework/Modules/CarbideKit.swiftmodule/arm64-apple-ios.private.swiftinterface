@@ -100,12 +100,6 @@ public class MulticastDelegate<T> {
   public func invoke(_ invocation: (T) -> Swift::Void)
   @objc deinit
 }
-extension Foundation::NSString {
-  @objc dynamic public func asImage(withAttributes attributes: [Foundation::NSAttributedString.Foundation::Key : Any]? = nil, bounds: CoreFoundation::CGRect) -> UIKit::UIImage?
-}
-extension UIKit::UIImage {
-  @objc dynamic public func pixelData() -> Swift::UnsafeMutablePointer<Swift::UInt8>?
-}
 extension CarbideKit::CarbideOutputType : Swift::Equatable {}
 extension CarbideKit::CarbideOutputType : Swift::Hashable {}
 extension CarbideKit::CodeaImagePlayground : Swift::Sendable {}

@@ -39,12 +39,7 @@ vec4 evaluateMaterial(const MaterialInputs material) {
         uint layer = cascade;
         visibility = shadow(light_shadowMap, layer, getCascadeLightSpacePosition(cascade));
     }
-    if ((frameUniforms.directionalShadows & 0x2u) != 0u && visibility > 0.0) {
-        if (objectUniforms.screenSpaceContactShadows != 0u) {
-            visibility *= (1.0 - screenSpaceContactShadow(frameUniforms_lightDirection));
-        }
-    }
-    color *= visibility;
+    color.rgb *= visibility;
 #else
 //    color = vec4(0.0);
 #endif

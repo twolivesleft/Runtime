@@ -5,6 +5,7 @@
     {
         RENDER_DEPTH_ONLY = {false},
         HAS_SSAO = {false},
+        HAS_CONTACT_SHADOWS = {false},
         HAS_DIRECTIONAL_LIGHTING = {false},
         HAS_SHADOWING = {false},
         HAS_DYNAMIC_LIGHTING = {false},
@@ -151,8 +152,6 @@
                 float oneOverFroxelDimensionY;
                                 
                 // bit 0: directional (sun) shadow enabled
-                // bit 1: directional (sun) screen-space contact shadow enabled
-                // bit 8-15: screen-space contact shadows ray casting steps
                 uint directionalShadows;
                 uint cascades;
                 
@@ -169,7 +168,6 @@
                 // ibl max mip level
                 // view
                 vec3 worldOffset;
-                float ssContactShadowDistance;
                 // fog
                 // more camera stuff
                 // CSM
@@ -179,7 +177,6 @@
             {
                 int skinningEnabled; // 0=disabled, 1=enabled, ignored unless variant & SKINNING_OR_MORPHING
                 int morphingEnabled; // 0=disabled, 1=enabled, ignored unless variant & SKINNING_OR_MORPHING
-                uint screenSpaceContactShadows; // 0=disabled, 1=enabled, ignored unless variant & SKINNING_OR_MORPHING
             };
 
             struct LightsUniforms
@@ -209,7 +206,6 @@
             
             #if defined(HAS_SHADOWING)
             frameUniforms.directionalShadows = frameUniforms_directionalShadows;
-            frameUniforms.ssContactShadowDistance = 0u;
             frameUniforms.cascades = frameUniforms_cascades;
             #endif
             
@@ -293,7 +289,6 @@
                 #define CODEA_SHADOW_SAMPLER sampler2DArrayShadow
                 #endif
                 uniform highp CODEA_SHADOW_SAMPLER light_shadowMap;
-                uniform sampler2D light_structure;
                 #include <codea/shaders/shadowing.fs>
                 #endif
                 
@@ -306,6 +301,9 @@
 
                 #include <codea/shaders/brdf.fs>
                 #include <codea/shaders/ambient_occlusion.fs>
+                #if defined(HAS_CONTACT_SHADOWS)
+                #include <codea/shaders/contact_shadows.fs>
+                #endif
                 #if defined(MATERIAL_HAS_CUSTOM_SURFACE_SHADING)
                     #include "user_shading.glsl"
                     #include <codea/shaders/shading_lit_custom.fs>
