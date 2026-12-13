@@ -12,8 +12,7 @@
 -- nil. The symbol name is the exception -- it is required, so it is always the
 -- first argument.
 --
--- iOS-only (uses objc); required from common.lua under pcall so Android and
--- other platforms simply do not get the API.
+-- Apple platforms render the symbol through objc. Web supplies a placeholder.
 
 -- UIImageSymbolWeight / UIImageSymbolScale. These are stable UIKit enum values;
 -- objc.enum does not carry them.
@@ -219,6 +218,8 @@ local function _configuration(options)
     return configuration
 end
 
+local webFallback = package.loaded._codea_web_symbol
+
 --- image.symbol(name, options...)
 ---
 --- Returns a Codea image for the named SF Symbol, or nil when no such symbol
@@ -244,7 +245,10 @@ local function systemSymbol(name, ...)
 
     local options = _processSymbolArguments({...})
 
-    -- SF Symbols exist only on Apple platforms; elsewhere no name is a symbol
+    if webFallback then
+        return webFallback(options.pointSize)
+    end
+
     if objc == nil then
         return nil
     end

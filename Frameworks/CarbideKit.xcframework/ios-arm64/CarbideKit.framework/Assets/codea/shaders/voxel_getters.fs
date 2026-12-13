@@ -19,7 +19,7 @@ uniform mediump sampler2DArray voxel_textures;
  * @public-api
  */
 vec4 getVoxelColor() {
-    vec4 color = texture(voxel_textures, vec3(getUV0(), floor(getUV1().x + 0.5))) * unpackUnorm4x8(vertex_zzVoxel.x);
+    vec4 color = texture(voxel_textures, vec3(getUV0(), floor(getUV1().x + 0.5))) * unpackVoxelUnorm4x8(vertex_zzVoxel.x);
 #if defined(VOXEL_CUTOUT)
     if (color.a < 0.5) discard;
     color.a = 1.0;
@@ -42,7 +42,7 @@ float getVoxelOcclusion() {
 // The block's surface setting in a channel, if the block type gives one
 float getVoxelSurface(uint channel, float fallback, float range) {
     bool given = (vertex_zzVoxel.y & (1u << (24u + channel))) != 0u;
-    return given ? unpackUnorm4x8(vertex_zzVoxel.y)[channel] * range : fallback;
+    return given ? unpackVoxelUnorm4x8(vertex_zzVoxel.y)[channel] * range : fallback;
 }
 
 /** @public-api The block type's roughness, or fallback if it doesn't give one */

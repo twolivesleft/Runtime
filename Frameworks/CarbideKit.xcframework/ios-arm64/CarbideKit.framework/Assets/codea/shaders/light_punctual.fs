@@ -8,7 +8,7 @@
 //
 //  * From texel 0, one texel per froxel: the first record (x) and the count (y)
 //  * From LIGHT_GRID_LIGHTS, four texels per light (third texel w enables contact shadows, last
-//    texel z selects the spot shadow map)
+//    texel z is the shadow slot plus one)
 //  * From LIGHT_GRID_RECORDS, variable-length records: light indices, four to a texel
 //
 // Make sure these match the constants in LightGrid.hpp
@@ -120,7 +120,8 @@ Light getLight(const uint index) {
     light.castsShadows = scaleOffsetType.z > 0.5;
     light.contactShadows = direction.w > 0.5;
     light.shadowIndex = uint(max(scaleOffsetType.z - 1.0, 0.0));
-    light.shadowLayer = 0u;
+    // Selects the punctual shadow path; the point face is chosen during sampling.
+    light.shadowLayer = uint(scaleOffsetType.w);
 
     if (uint(scaleOffsetType.w) == LIGHT_TYPE_SPOT) {
         light.attenuation *= getAngleAttenuation(-direction.xyz, light.l, scaleOffsetType.xy);
@@ -136,6 +137,9 @@ Light getLight(const uint index) {
  */
 #if defined(HAS_SPOT_SHADOW)
 #include <codea/shaders/spot_shadow.fs>
+#endif
+#if defined(HAS_POINT_SHADOW)
+#include <codea/shaders/point_shadow.fs>
 #endif
 
 void evaluatePunctualLights(const MaterialInputs material, const PixelParams pixel, inout vec3 color) {
@@ -156,7 +160,11 @@ void evaluatePunctualLights(const MaterialInputs material, const PixelParams pix
         Light light = getLight(index);
         float visibility = 1.0;
 #if defined(HAS_SPOT_SHADOW)
-        if (light.castsShadows && light.attenuation > 0.0) visibility = spotShadowVisibility(light);
+        if (light.shadowLayer == LIGHT_TYPE_SPOT && light.castsShadows && light.attenuation > 0.0) visibility = spotShadowVisibility(light);
+#endif
+#if defined(HAS_POINT_SHADOW)
+        if (light.shadowLayer == LIGHT_TYPE_POINT && light.castsShadows && light.attenuation > 0.0)
+            visibility = pointShadowVisibility(light);
 #endif
 #if defined(HAS_CONTACT_SHADOWS)
         if (light.contactShadows && light.NoL > 0.0 && light.attenuation > 0.0 && contactShadowWanted(visibility)) {

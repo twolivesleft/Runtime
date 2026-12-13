@@ -14,8 +14,7 @@ local _requireEnvStack = { _ENV }
 local _requireQueue = {}
 
 -- Platform detection
-local _isAndroid = (device and device.platform == "android")
-local _isApple = not _isAndroid
+local _isApple = not (device and (device.platform == "android" or device.platform == "web"))
 
 -- Platform-specific file loading
 

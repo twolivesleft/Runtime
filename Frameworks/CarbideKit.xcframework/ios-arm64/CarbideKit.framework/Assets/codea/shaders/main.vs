@@ -72,7 +72,7 @@ void main() {
     vertex_uv01.zw = material.uv1;
 #endif
 #if defined(HAS_VOXELS)
-    vertex_zzVoxel = uvec2(packUnorm4x8(mesh_color), packUnorm4x8(mesh_custom0));
+    vertex_zzVoxel = uvec2(packVoxelUnorm4x8(mesh_color), packVoxelUnorm4x8(mesh_custom0));
 #endif
 
     // Handle user-defined interpolated attributes

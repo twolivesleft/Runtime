@@ -10,6 +10,7 @@
         HAS_SHADOWING = {false},
         HAS_DYNAMIC_LIGHTING = {false},
         HAS_SPOT_SHADOW = {false},
+        HAS_POINT_SHADOW = {false},
 
         SHADING_MODEL_STANDARD = {false},
         SHADING_MODEL_UNLIT = {false},

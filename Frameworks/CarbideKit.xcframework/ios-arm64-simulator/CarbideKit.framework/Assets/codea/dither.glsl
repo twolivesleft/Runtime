@@ -50,3 +50,10 @@ vec4 cameraDither(vec4 color, vec2 pixel, vec4 settings)
     }
     return vec4(rgb, color.a);
 }
+
+// Apply animated grain at the final output resolution.
+float cameraGrain(vec2 uv, float seconds, float strength)
+{
+    float noise = fract(sin(dot(uv * 1000.0 + fract(seconds * 0.1) * 100.0, vec2(12.9898, 78.233))) * 43758.5453);
+    return (noise - 0.5) * strength * 0.05;
+}

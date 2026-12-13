@@ -3876,6 +3876,21 @@ namespace bgfx
 
     void generateMipmaps(TextureHandle _handle);
 
+	/// One-shot native Metal operation ordered with blits before draws in a view.
+	/// The pointers passed to encode are borrowed id<MTLCommandBuffer> and
+	/// id<MTLTexture> objects. End any encoders you create. Do not commit the
+	/// command buffer or call back into bgfx.
+	struct MetalTexturePassI
+	{
+		virtual ~MetalTexturePassI() = default;
+		virtual void encode(void* _commandBuffer, void* _dst, void* _src) = 0;
+	};
+
+	/// Takes ownership of a heap-allocated pass, including on failure. The pass
+	/// is deleted after encoding (even on skipped frames), not GPU completion.
+	/// Returns false if unsupported or the operation could not be queued.
+	bool submitMetalTexturePass(ViewId _id, TextureHandle _dst, TextureHandle _src, MetalTexturePassI* _pass);
+
 	/// Replace an external Metal texture without invalidating cached texture handles.
 	/// The backend retains the native texture until queued GPU work has finished.
 	bool updateExternalTexture(TextureHandle _handle, uintptr_t _ptr);

@@ -69,11 +69,13 @@ local props = {
 -- is a dynamic accessor that walks the live UIKit hierarchy (see LuaBridge.lua),
 -- so it returns nil while this module is being required during Runtime init and
 -- only becomes valid once the view controller is attached. Caching the result
--- once at load time would capture nil permanently. Android's `_android_viewer`
--- is a plain global registered before Lua loads, so re-resolving is a no-op.
+-- once at load time would capture nil permanently. The other hosts register
+-- their backends before project scripts run.
 local function getBackend()
     if device and device.platform == "android" then
         return _android_viewer
+    elseif device and device.platform == "web" then
+        return _web_viewer
     elseif objc then
         return objc._viewerContainer
     end

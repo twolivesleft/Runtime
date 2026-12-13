@@ -328,6 +328,7 @@
 /// until used, but may disable texture compression on some
 /// hardware.
 #define BGFX_TEXTURE_SRGB_MUTABLE                 UINT64_C(0x0040000000000000)
+#define BGFX_TEXTURE_METAL_PRIVATE                UINT64_C(0x0080000000000000) //!< GPU-only Metal storage for native texture passes.
 
 /**
  * Do not use! Top nibble is reserved for internal texture flags (see bgfx_p.h).

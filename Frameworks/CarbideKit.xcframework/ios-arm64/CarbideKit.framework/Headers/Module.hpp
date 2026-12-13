@@ -9,7 +9,7 @@
 #ifndef Module_hpp
 #define Module_hpp
 
-#import <LuaKit/LuaLibraries.h>
+#include <LuaKit/LuaLibraries.h>
 
 #include <vector>
 #include <memory>

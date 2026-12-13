@@ -76,8 +76,7 @@ void main()
     // Dark corners, and grain that also stops dark gradients banding
     vec2 d = uv - 0.5;
     c.rgb *= max(0.0, 1.0 - dot(d, d) * grade.y);
-    float noise = fract(sin(dot(uv * 1000.0 + fract(u_time.x * 0.1) * 100.0, vec2(12.9898, 78.233))) * 43758.5453);
-    c.rgb += (noise - 0.5) * grade.z * 0.05;
+    c.rgb += cameraGrain(uv, u_time.x, grade.z);
 
     FragColor = cameraDither(c, gl_FragCoord.xy, outputDither);
 }

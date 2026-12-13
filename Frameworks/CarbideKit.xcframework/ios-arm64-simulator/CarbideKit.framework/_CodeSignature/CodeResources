@@ -22,7 +22,7 @@
 		</data>
 		<key>Assets/codea/common.glsl</key>
 		<data>
-		a51fIZ52iJ8MB3dDVlOnp8XGbCc=
+		+sTFB4YHj/ZJX7+lXC4LQ+Gys1k=
 		</data>
 		<key>Assets/codea/component.lua</key>
 		<data>
@@ -30,7 +30,7 @@
 		</data>
 		<key>Assets/codea/dither.glsl</key>
 		<data>
-		g0wbVTZy3jvqBQTIjidvMMkYYSM=
+		cyrALy0f2nP9hvthKgIgK4L0aqU=
 		</data>
 		<key>Assets/codea/dkjson.lua</key>
 		<data>
@@ -234,7 +234,7 @@
 		</data>
 		<key>Assets/codea/shaders/light_punctual.fs</key>
 		<data>
-		gA/N20LVNhTZRgR6GdG09KucT/E=
+		BsyivFUGRpNtfCeUb04WmyxcGx0=
 		</data>
 		<key>Assets/codea/shaders/main.fs</key>
 		<data>
@@ -242,7 +242,7 @@
 		</data>
 		<key>Assets/codea/shaders/main.vs</key>
 		<data>
-		xylfjT5tZ2nsA6+HPI9tJTyjPCQ=
+		CcyawRbp3h4cH7a7oeoU368WpSE=
 		</data>
 		<key>Assets/codea/shaders/material_inputs.fs</key>
 		<data>
@@ -251,6 +251,10 @@
 		<key>Assets/codea/shaders/material_inputs.vs</key>
 		<data>
 		pJzzmokdgXCMqjW7jDLpYU6mbzE=
+		</data>
+		<key>Assets/codea/shaders/point_shadow.fs</key>
+		<data>
+		2LJraqACZ1hA2yhOsJiO8IvfiMc=
 		</data>
 		<key>Assets/codea/shaders/post_process.fs</key>
 		<data>
@@ -314,7 +318,7 @@
 		</data>
 		<key>Assets/codea/shaders/voxel_getters.fs</key>
 		<data>
-		IeushgyYEzOaoopgPZAPPOlKmr0=
+		xgZhnkh1sejmpwprZh8+eWWlZ9U=
 		</data>
 		<key>Assets/codea/shaders/voxel_inputs.vs</key>
 		<data>
@@ -358,7 +362,7 @@
 		</data>
 		<key>Assets/runtime/cameraEffects/finish.fs</key>
 		<data>
-		JoRqZFtXu4eJwJxEGBI2uGtd1EM=
+		m7uZ4PjA+RY2Qy35IjdrY/7zi18=
 		</data>
 		<key>Assets/runtime/cameraEffects/fullscreen.vs</key>
 		<data>
@@ -399,6 +403,10 @@
 		<key>Assets/runtime/cameraEffects/tiltShift.fs</key>
 		<data>
 		A1EFsxCmKPShVS0STNXUT+sFZxQ=
+		</data>
+		<key>Assets/runtime/cameraEffects/upscale.fs</key>
+		<data>
+		7TUozD1oLjMozjYpNhAe7b8GnGU=
 		</data>
 		<key>Assets/runtime/depth/ShaderV2.lua</key>
 		<data>
@@ -470,7 +478,7 @@
 		</data>
 		<key>Assets/runtime/surface/ShaderV2.lua</key>
 		<data>
-		fWm9VBmPtLMIn7iX6Zy1/aPwbNY=
+		roGg0Qzuq9lfD7cFWp0VOm+6jlw=
 		</data>
 		<key>Assets/runtime/voxel/ShaderV2.lua</key>
 		<data>
@@ -510,7 +518,7 @@
 		</data>
 		<key>Headers/Module.hpp</key>
 		<data>
-		D6I66jSa9Bf2R83ZfVSrGoYaqlk=
+		bcv7k2z8X2svEsnJFTuJFti69Ok=
 		</data>
 		<key>Headers/Runtime.hpp</key>
 		<data>
@@ -526,11 +534,11 @@
 		</data>
 		<key>Headers/bgfx.h</key>
 		<data>
-		KHBUW73e+2igKeEFO+6TOMcNrAI=
+		OgabVEJko65Y8DgY/l1Kzb3fSpU=
 		</data>
 		<key>Headers/defines.h</key>
 		<data>
-		olgokpmTzd9hjqp9YTVatb2wuAY=
+		rbi0odZUx2lus+fH8fh0BskPqw4=
 		</data>
 		<key>Info.plist</key>
 		<data>
@@ -558,7 +566,7 @@
 		</data>
 		<key>Modules/CarbideKit.swiftmodule/arm64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		M1LXgXQwWn0p4Ow2SKO8dx8Rwnw=
+		za+q2TjEVmAgzkQHJ4rsnVQkntU=
 		</data>
 		<key>Modules/module.modulemap</key>
 		<data>
@@ -890,7 +898,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			bOYhLV/8nS12MoHZqpjhvEPcydDnZ+Nl/f5waTO1E+g=
+			fzoiB6MRESLPTaoar1NnVuxK8Hpyk58x4JVe6KzXNZs=
 			</data>
 		</dict>
 		<key>Assets/codea/component.lua</key>
@@ -904,7 +912,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			OWx9R9EkcScDqHA5TVb5wNksSCrS44+PpxmkUuz3NLw=
+			bDMzCNm6hZRUJXsHeTya/ovzEKarXVvpe4qZGS8fWFc=
 			</data>
 		</dict>
 		<key>Assets/codea/dkjson.lua</key>
@@ -1261,7 +1269,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			IP4QZVRnfxmLTpmQsbmduC2DQBc33vQeNmYwye88uHE=
+			ZTq0tEh8Z3QpQYmeN+lG/f/ONuvsGKxKA+ybNRMC8AM=
 			</data>
 		</dict>
 		<key>Assets/codea/shaders/main.fs</key>
@@ -1275,7 +1283,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			miePH5S24EvXJi+TrtszMXR2exX+r6GnNhdFRILQJ5I=
+			LMbgQS6jkcIXJLxZJ2eTjJqMIhs82pQEQOdxUZhAkI8=
 			</data>
 		</dict>
 		<key>Assets/codea/shaders/material_inputs.fs</key>
@@ -1290,6 +1298,13 @@
 			<key>hash2</key>
 			<data>
 			QCX/SZ3V26/hpxYAOxmBINQLwVLGcYUONvUupC8AzfY=
+			</data>
+		</dict>
+		<key>Assets/codea/shaders/point_shadow.fs</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			IIEg5t7Rr4IjYs+65eoDIvGFVjtO3Yd/O8LQOJXC334=
 			</data>
 		</dict>
 		<key>Assets/codea/shaders/post_process.fs</key>
@@ -1401,7 +1416,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			ktaY9MAuwvqx1ru8A10jZu0je2Vy4/p0HsUFww57qy0=
+			UbJwJCflkd9g19zEqln7I0mAMIaGCZU8oS1FTaZZJH0=
 			</data>
 		</dict>
 		<key>Assets/codea/shaders/voxel_inputs.vs</key>
@@ -1478,7 +1493,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			EEkgBsINW077RUq3qyuM/72HO39sTTpe5figMTK20Qs=
+			bkRHB+uWDnkvip36q0j7FRXsVCD5Diy2xpRGP4SXuU0=
 			</data>
 		</dict>
 		<key>Assets/runtime/cameraEffects/fullscreen.vs</key>
@@ -1549,6 +1564,13 @@
 			<key>hash2</key>
 			<data>
 			BLAUfpllCbFcuWqH68AJAZA5a5nts1WJdgp27nD5Uc4=
+			</data>
+		</dict>
+		<key>Assets/runtime/cameraEffects/upscale.fs</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			iiTxe/V8zX5wQ1T6XL+x33GV+tvmBihYg9bUIjHCz9U=
 			</data>
 		</dict>
 		<key>Assets/runtime/depth/ShaderV2.lua</key>
@@ -1674,7 +1696,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			heNgLs1vKULPuruHa5sHKk/bXEdFDd9fvdO2U3/WCdg=
+			L4JpWxjKbRDtUHih4dHJgBTXgLwOB2aG6bmtw4taOmA=
 			</data>
 		</dict>
 		<key>Assets/runtime/voxel/ShaderV2.lua</key>
@@ -1744,7 +1766,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			qftodfd4yGvvHvrsXUaiv4UaeIn3CPIap8aH9PEIoCc=
+			nHoZEHmdjeThrSHg35i3NnbiXqeV9CiZVg1UX7duc3U=
 			</data>
 		</dict>
 		<key>Headers/Runtime.hpp</key>
@@ -1772,14 +1794,14 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			YI/ZHGcY+ZXgXmWSpElkf0JBEjZQi11t4liVkdgv2jI=
+			Awvs7HEOb1rRHGbsEZVxhmtmnZihsKrDdRbjAdLleDY=
 			</data>
 		</dict>
 		<key>Headers/defines.h</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			3yKVqAlzK+uaG521oXV6uv3NDMYQyHquCSOvAYEKR+s=
+			aa7h6+V1d8iKaEy5tMyHuKPp4i6zMlRbX6LkmsRLQ4k=
 			</data>
 		</dict>
 		<key>Modules/CarbideKit.swiftmodule/Project/arm64-apple-ios-simulator.swiftsourceinfo</key>
@@ -1821,7 +1843,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			BrXSqeOqYxje2hEJzEz7sVS7ChekM9sh96TOQWe0aHM=
+			7A7zDKBHZoTIK0R4DfmKpNgsSnNKzSxAs6frcR1Orks=
 			</data>
 		</dict>
 		<key>Modules/module.modulemap</key>

@@ -155,3 +155,7 @@ vec4 gradient(float index, float t)
     )                        \
     _buffer[_offset*2+0] = uvec4(_numIndices, _numInstances, _startIndex, _startVertex); \
     _buffer[_offset*2+1] = uvec4(_startInstance, 0u, 0u, 0u)
+
+
+#define packVoxelUnorm4x8 packUnorm4x8
+#define unpackVoxelUnorm4x8 unpackUnorm4x8
