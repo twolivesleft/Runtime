@@ -162,7 +162,7 @@
 		</data>
 		<key>Modules/LuaKit.swiftmodule/arm64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		mdx4j7CXSBUDkGF+csWkHvKhYLU=
+		LHzxOVeEtvJ1mDmkPLoL55b2Gqc=
 		</data>
 		<key>Modules/LuaKit.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<data>
@@ -182,7 +182,7 @@
 		</data>
 		<key>Modules/LuaKit.swiftmodule/x86_64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		xPf5OteDgQS+RT+uVUJEcPFoapg=
+		5uLYfalPqW9+DZL4s5PY8NligYE=
 		</data>
 		<key>Modules/module.modulemap</key>
 		<data>
@@ -557,7 +557,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			5Ji2cPmXxn4CVvhakb3r9u91EuH0Mda2jyQAMRfmUuA=
+			CZkRfZ/5yEhFb74TugESjm62VckZ2O9/pgQOgkIAnKA=
 			</data>
 		</dict>
 		<key>Modules/LuaKit.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
@@ -592,7 +592,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			hrH1jYKt6r3k6fKuhGm6Ey2CATo6nsitMabIHjDOElc=
+			OJSehW8j+SK3Cr9ZyveDOxhSL6xd/1pHV9/90fQfCQg=
 			</data>
 		</dict>
 		<key>Modules/module.modulemap</key>

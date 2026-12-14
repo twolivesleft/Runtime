@@ -162,7 +162,7 @@
 		</data>
 		<key>Modules/LuaKit.swiftmodule/arm64-apple-tvos-simulator.swiftmodule</key>
 		<data>
-		QHLWoshr3eB1padQ2HZR6kkDBFg=
+		SEH2QJLoB10+D5xVjJCZDxVd+Ok=
 		</data>
 		<key>Modules/LuaKit.swiftmodule/x86_64-apple-tvos-simulator.abi.json</key>
 		<data>
@@ -182,7 +182,7 @@
 		</data>
 		<key>Modules/LuaKit.swiftmodule/x86_64-apple-tvos-simulator.swiftmodule</key>
 		<data>
-		Pobmi72PGI8756Sygbk6w0Bw1as=
+		T3K4hGt1LWXCCMHPFc21j1ObEtA=
 		</data>
 		<key>Modules/module.modulemap</key>
 		<data>
@@ -557,7 +557,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			wgtdPaJLOidYK2gmBFUf10nBTgYBiLOdYtzQLJXx9L8=
+			Dqf19G8TQHCxXbC5KYaAg4g6cU3xOVBOi2IOGSOOehE=
 			</data>
 		</dict>
 		<key>Modules/LuaKit.swiftmodule/x86_64-apple-tvos-simulator.abi.json</key>
@@ -592,7 +592,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			WV56Hd/bsQW07+2353j4G3sxQSKjpyTqAqwbKogZhRk=
+			GgrNX0sLB26+ldAJH1Wq7H5cG2zbDLeJ4ElkIl8hJ/8=
 			</data>
 		</dict>
 		<key>Modules/module.modulemap</key>
