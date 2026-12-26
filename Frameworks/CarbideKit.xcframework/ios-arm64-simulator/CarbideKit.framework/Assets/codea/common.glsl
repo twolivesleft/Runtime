@@ -76,6 +76,14 @@ vec4 gradient(float index, float t)
 
 #endif // !defined(SPIRV)
 
+// For implicit-LOD material lookups in fragment shaders, e.g. texture(map, uv, u_materialMipBias).
+// Leave data textures, explicit levels, shadow maps and screen-space effects unbiased.
+#if defined(METAL)
+uniform float u_materialMipBias;
+#else
+const float u_materialMipBias = 0.0;
+#endif
+
 
 // Compute Shade Defines
 #define IMAGE_XX(_name, _format, _image, _access) \

@@ -2755,91 +2755,91 @@
   },
   "ConstValues": [
     {
-      "filePath": "\/Users\/sim\/Developer\/Codea\/Carbide\/CarbideKit\/Platform\/iOS\/CarbideExampleViewController.swift",
+      "filePath": "\/Users\/jfperusse\/Git\/codea-super-haptics\/Carbide\/CarbideKit\/Platform\/iOS\/CarbideExampleViewController.swift",
       "kind": "BooleanLiteral",
       "offset": 325,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/Users\/sim\/Developer\/Codea\/Carbide\/CarbideKit\/Platform\/iOS\/CarbideExampleViewController.swift",
+      "filePath": "\/Users\/jfperusse\/Git\/codea-super-haptics\/Carbide\/CarbideKit\/Platform\/iOS\/CarbideExampleViewController.swift",
       "kind": "Array",
       "offset": 1282,
       "length": 2,
       "value": "[]"
     },
     {
-      "filePath": "\/Users\/sim\/Developer\/Codea\/Carbide\/CarbideKit\/Platform\/iOS\/CarbideExampleViewController.swift",
+      "filePath": "\/Users\/jfperusse\/Git\/codea-super-haptics\/Carbide\/CarbideKit\/Platform\/iOS\/CarbideExampleViewController.swift",
       "kind": "FloatLiteral",
       "offset": 1603,
       "length": 4,
       "value": "0.06"
     },
     {
-      "filePath": "\/Users\/sim\/Developer\/Codea\/Carbide\/CarbideKit\/Platform\/iOS\/CarbideExampleViewController.swift",
+      "filePath": "\/Users\/jfperusse\/Git\/codea-super-haptics\/Carbide\/CarbideKit\/Platform\/iOS\/CarbideExampleViewController.swift",
       "kind": "IntegerLiteral",
       "offset": 1616,
       "length": 1,
       "value": "1"
     },
     {
-      "filePath": "\/Users\/sim\/Developer\/Codea\/Carbide\/CarbideKit\/Platform\/iOS\/CarbideViewController.swift",
+      "filePath": "\/Users\/jfperusse\/Git\/codea-super-haptics\/Carbide\/CarbideKit\/Platform\/iOS\/CarbideViewController.swift",
       "kind": "BooleanLiteral",
       "offset": 285,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/Users\/sim\/Developer\/Codea\/Carbide\/CarbideKit\/Platform\/iOS\/CarbideViewController.swift",
+      "filePath": "\/Users\/jfperusse\/Git\/codea-super-haptics\/Carbide\/CarbideKit\/Platform\/iOS\/CarbideViewController.swift",
       "kind": "BooleanLiteral",
       "offset": 329,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/Users\/sim\/Developer\/Codea\/Carbide\/CarbideKit\/Platform\/iOS\/CarbideViewController.swift",
+      "filePath": "\/Users\/jfperusse\/Git\/codea-super-haptics\/Carbide\/CarbideKit\/Platform\/iOS\/CarbideViewController.swift",
       "kind": "BooleanLiteral",
       "offset": 679,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/Users\/sim\/Developer\/Codea\/Carbide\/CarbideKit\/Platform\/iOS\/CarbideViewController.swift",
+      "filePath": "\/Users\/jfperusse\/Git\/codea-super-haptics\/Carbide\/CarbideKit\/Platform\/iOS\/CarbideViewController.swift",
       "kind": "BooleanLiteral",
       "offset": 716,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/Users\/sim\/Developer\/Codea\/Carbide\/CarbideKit\/Platform\/iOS\/CarbideViewController.swift",
+      "filePath": "\/Users\/jfperusse\/Git\/codea-super-haptics\/Carbide\/CarbideKit\/Platform\/iOS\/CarbideViewController.swift",
       "kind": "BooleanLiteral",
       "offset": 750,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/Users\/sim\/Developer\/Codea\/Carbide\/CarbideKit\/Platform\/iOS\/CarbideViewController.swift",
+      "filePath": "\/Users\/jfperusse\/Git\/codea-super-haptics\/Carbide\/CarbideKit\/Platform\/iOS\/CarbideViewController.swift",
       "kind": "BooleanLiteral",
       "offset": 3486,
       "length": 4,
       "value": "true"
     },
     {
-      "filePath": "\/Users\/sim\/Developer\/Codea\/Carbide\/CarbideKit\/Platform\/iOS\/CarbideViewController+Project.swift",
+      "filePath": "\/Users\/jfperusse\/Git\/codea-super-haptics\/Carbide\/CarbideKit\/Platform\/iOS\/CarbideViewController+Project.swift",
       "kind": "BooleanLiteral",
       "offset": 174,
       "length": 4,
       "value": "true"
     },
     {
-      "filePath": "\/Users\/sim\/Developer\/Codea\/Carbide\/CarbideKit\/Platform\/iOS\/CodeaImagePlayground.swift",
+      "filePath": "\/Users\/jfperusse\/Git\/codea-super-haptics\/Carbide\/CarbideKit\/Platform\/iOS\/CodeaImagePlayground.swift",
       "kind": "BooleanLiteral",
       "offset": 731,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/Users\/sim\/Developer\/Codea\/Carbide\/CarbideKit\/Platform\/iOS\/CodeaImagePlayground.swift",
+      "filePath": "\/Users\/jfperusse\/Git\/codea-super-haptics\/Carbide\/CarbideKit\/Platform\/iOS\/CodeaImagePlayground.swift",
       "kind": "Dictionary",
       "offset": 1644,
       "length": 3,

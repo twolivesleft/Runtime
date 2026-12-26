@@ -10,7 +10,7 @@
 		</data>
 		<key>Headers/AssetKit-Swift.h</key>
 		<data>
-		tMwPoyMqzKBd/s9MSPkSCBuXSrU=
+		mxdtuaCa5ykpy4sCWEmeKA+nnd0=
 		</data>
 		<key>Headers/AssetKit.h</key>
 		<data>
@@ -22,31 +22,31 @@
 		</data>
 		<key>Info.plist</key>
 		<data>
-		4F/9umgongMgb2E7WRJM0Crzog8=
+		cOCUKVvK/B3F8kGujFyPfKMbbFU=
 		</data>
 		<key>Modules/AssetKit.swiftmodule/Project/arm64-apple-ios.swiftsourceinfo</key>
 		<data>
-		SBACnAfjdz7WVxgvQeL0QjzpTmc=
+		4fUlCLvKuECPR0ESOhVR4L4OZWo=
 		</data>
 		<key>Modules/AssetKit.swiftmodule/arm64-apple-ios.abi.json</key>
 		<data>
-		fZmtC6RdlnQTo15r8m+SMzd/t/U=
+		wMumg01LVeOcxege4tk0M3W8LYQ=
 		</data>
 		<key>Modules/AssetKit.swiftmodule/arm64-apple-ios.private.swiftinterface</key>
 		<data>
-		HNHjRJP+4dnPGe9Lcu284u+okwc=
+		pjf/ocjWxfCqecFpS0alSkfK5FI=
 		</data>
 		<key>Modules/AssetKit.swiftmodule/arm64-apple-ios.swiftdoc</key>
 		<data>
-		LUfXT9vuf9MHGeiwDSstnPiqzCc=
+		Ac8Re+KfguEkY2HJyMO5wNxsnDM=
 		</data>
 		<key>Modules/AssetKit.swiftmodule/arm64-apple-ios.swiftinterface</key>
 		<data>
-		HNHjRJP+4dnPGe9Lcu284u+okwc=
+		pjf/ocjWxfCqecFpS0alSkfK5FI=
 		</data>
 		<key>Modules/AssetKit.swiftmodule/arm64-apple-ios.swiftmodule</key>
 		<data>
-		bi4Y/AxrQwehEl2iITrKRYHjoo0=
+		6dOZLzb/XcRWkomK1Cgs6N2PaBY=
 		</data>
 		<key>Modules/module.modulemap</key>
 		<data>
@@ -66,7 +66,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			QlqkSWfOWkl/UZuXZPVRvemsVbhz5fLEd4GwJ9sh4XI=
+			yYxq4MtoXAotjJV3UaNi9q1LC4rIx7Y0NYZYol4FCe0=
 			</data>
 		</dict>
 		<key>Headers/AssetKit.h</key>
@@ -87,42 +87,42 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			RGiTIIMld+Fk/oZmnKwvTodrhtxesylS66uMUdWTANQ=
+			kNPyzMENt34Eb5ZZpucqvp7KnDVOe/EaawGgp1dNUEg=
 			</data>
 		</dict>
 		<key>Modules/AssetKit.swiftmodule/arm64-apple-ios.abi.json</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			96NqYI13sGE6AEiOjx4rIBqowBOpd2E0HbecK9ZVq2Q=
+			g+ekdRpICgY25kO8NnKxslByG2U7hYVMUJF0h2g6SSg=
 			</data>
 		</dict>
 		<key>Modules/AssetKit.swiftmodule/arm64-apple-ios.private.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			xAXLezEe3K6zf2qC1YXqXUNAY9iiexpD9j2OAhkXJT4=
+			e00A+c6c4LP+0wAxMcARL1VQ4QzzGiOBVtRN2sYO0Rk=
 			</data>
 		</dict>
 		<key>Modules/AssetKit.swiftmodule/arm64-apple-ios.swiftdoc</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			WQrltwPt88NOzJolT1RhdmEHUljKe88k7iNpcIbRRU8=
+			7dr1PcZxunhsmTB+YUbMtsXakH5DvLpW1JAyNzzKiZU=
 			</data>
 		</dict>
 		<key>Modules/AssetKit.swiftmodule/arm64-apple-ios.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			xAXLezEe3K6zf2qC1YXqXUNAY9iiexpD9j2OAhkXJT4=
+			e00A+c6c4LP+0wAxMcARL1VQ4QzzGiOBVtRN2sYO0Rk=
 			</data>
 		</dict>
 		<key>Modules/AssetKit.swiftmodule/arm64-apple-ios.swiftmodule</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			ElcnlV+SqysDYboXPR2/dPNoBYBCfgRYbjQKe8MfuEM=
+			hJBzETbOZXPxOpmT16azow5Q4rsDzJ3hyi7PaJiHnVg=
 			</data>
 		</dict>
 		<key>Modules/module.modulemap</key>

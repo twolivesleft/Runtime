@@ -68,7 +68,7 @@
                     #if defined(SPIRV)
                     FragColor = texture(sampler2D(s_texture, s_textureSampler), v_texcoord0) * color;
                     #else
-                    FragColor = texture(s_texture, v_texcoord0) * color;
+                    FragColor = texture(s_texture, v_texcoord0, u_materialMipBias) * color;
                     #endif
                 #else
                     FragColor = color;

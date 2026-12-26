@@ -269,7 +269,7 @@
 
                 #if defined(MATERIAL_IS_LIT)
                 #if defined(HAS_NORMAL_MAP)
-                material.normal = texture(normalMap, uv).xyz * 2.0 - 1.0;
+                material.normal = texture(normalMap, uv, u_materialMipBias).xyz * 2.0 - 1.0;
                 material.normal.y *= -1;
                 #endif
 
@@ -282,15 +282,15 @@
 
                 material.baseColor = color;
                 #if defined(HAS_BASE_COLOR_MAP)
-                    material.baseColor *= texture(map, uv);
+                    material.baseColor *= texture(map, uv, u_materialMipBias);
                 #endif
                 
                 material.emissive = emissive;
                 #if defined(HAS_EMISSIVE_MAP)
                     #if defined(MULTIPLY_EMISSIVE_MAP)
-                    material.emissive.rgb *= texture(emissiveMap, uv).rgb;
+                    material.emissive.rgb *= texture(emissiveMap, uv, u_materialMipBias).rgb;
                     #else
-                    material.emissive.rgb += texture(emissiveMap, uv).rgb;
+                    material.emissive.rgb += texture(emissiveMap, uv, u_materialMipBias).rgb;
                     #endif
                 #endif
 
@@ -306,7 +306,7 @@
                 #endif
                 
                 #if defined(HAS_COMBINED_METALLIC_ROUGHNESS_MAPS)
-                    vec3 maskMap = texture(metallicMap, uv).rgb;
+                    vec3 maskMap = texture(metallicMap, uv, u_materialMipBias).rgb;
                     #if defined(HAS_COMBINED_OCCLUSION)
                     material.ambientOcclusion = maskMap.r;
                     #endif
@@ -316,14 +316,14 @@
                     #endif
                 #else
                     #if defined(HAS_METALLIC_MAP) && !defined(SHADING_MODEL_CLOTH)
-                        material.metallic *= texture(metallicMap, uv).r;
+                        material.metallic *= texture(metallicMap, uv, u_materialMipBias).r;
                     #endif
                     #if defined(HAS_ROUGHNESS_MAP)
-                        material.roughness *= texture(roughnessMap, uv).r;
+                        material.roughness *= texture(roughnessMap, uv, u_materialMipBias).r;
                     #endif
                 #endif
                 #if defined(HAS_OCCLUSION_MAP)
-                    material.ambientOcclusion = texture(occlusionMap, uv).r;
+                    material.ambientOcclusion = texture(occlusionMap, uv, u_materialMipBias).r;
                 #endif
                 #if defined(MATERIAL_HAS_AMBIENT_OCCLUSION)
                     material.ambientOcclusion = mix(1.0, material.ambientOcclusion, clamp(occlusionStrength, 0.0, 1.0));
@@ -340,7 +340,7 @@
                 #if defined(MATERIAL_HAS_ANISOTROPY)
                 material.anisotropy = anisotropy;
                 #if defined(HAS_ANISOTROPY_DIRECTION_MAP)
-                    material.anisotropyDirection = texture(anisotropyDirectionMap, uv).rgb * 2.0 - 1.0;
+                    material.anisotropyDirection = texture(anisotropyDirectionMap, uv, u_materialMipBias).rgb * 2.0 - 1.0;
                 #else
                     material.anisotropyDirection = anisotropyDirection;
                 #endif

@@ -10,14 +10,15 @@ in vec2 uv;
 out vec4 FragColor;
 
 uniform sampler2D source;
+uniform sampler2D coverage;
+uniform vec2 sourceOffset;
 uniform sampler2D glow;
-uniform sampler2D haze;
 // As in tiltShift.fs, the second pass of the blur
 uniform vec4 blurStep;
 uniform vec4 band;
-// Bloom strength (x)
+// Bloom strength (x), coverage UV jitter (zw)
 uniform vec4 bloom;
-// Saturation (x), vignette (y) and grain (z)
+// Saturation (x), vignette (y), grain (z) and original coverage (w)
 uniform vec4 grade;
 // Tonemapper (0 = linear, 1 = AgX), exposure multiplier, gamma-space input
 uniform vec4 tonemap;
@@ -35,7 +36,8 @@ uniform vec4 outputDither;
 void main()
 {
     float radius = smoothstep(band.y, band.y + band.z, abs(uv.y - band.x)) * band.w;
-    vec4 c = texture(source, uv);
+    vec2 sourceUV = uv + sourceOffset;
+    vec4 c = texture(source, sourceUV);
     if (radius > 0.0)
     {
         vec4 sum = vec4(0.0);
@@ -43,15 +45,17 @@ void main()
         for (int i = -7; i <= 7; i++)
         {
             float weight = exp(-float(i * i) / 24.0);
-            sum += texture(source, uv + blurStep.xy * float(i) * radius / 7.0) * weight;
+            sum += texture(source, sourceUV + blurStep.xy * float(i) * radius / 7.0) * weight;
             total += weight;
         }
         c = sum / total;
     }
 
+    if (grade.w > 0.0) c.a = texture(coverage, uv + bloom.zw).a;
+
     if (bloom.x > 0.0)
     {
-        c.rgb += (texture(glow, uv).rgb * 0.8 + texture(haze, uv).rgb * 0.6) * bloom.x;
+        c.rgb += texture(glow, sourceUV).rgb * (1.4 * bloom.x);
     }
 
     // The default render path is linear, including the floating-point camera image.

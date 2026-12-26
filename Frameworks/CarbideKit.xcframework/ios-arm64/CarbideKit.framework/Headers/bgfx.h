@@ -560,6 +560,20 @@ namespace bgfx
 		};
 	};
 
+	/// Whether a program's pipelines have been built.
+	struct ProgramStatus
+	{
+		/// Program status:
+		enum Enum
+		{
+			Ready,    //!< Nothing is being built in the background.
+			Building, //!< Draws or dispatches are being skipped until a pipeline is built.
+			Failed,   //!< A background build failed. What needs that pipeline stays skipped.
+
+			Count
+		};
+	};
+
 	/// Render frame enum.
 	///
 	/// @attention C99's equivalent binding is `bgfx_render_frame_t`.
@@ -3890,6 +3904,16 @@ namespace bgfx
 	/// is deleted after encoding (even on skipped frames), not GPU completion.
 	/// Returns false if unsupported or the operation could not be queued.
 	bool submitMetalTexturePass(ViewId _id, TextureHandle _dst, TextureHandle _src, MetalTexturePassI* _pass);
+
+	/// Build this program's pipelines on background threads. A draw or dispatch
+	/// whose pipeline isn't built yet is skipped, rather than waited for. A compute
+	/// program starts building at once, a graphics program at the first draw with
+	/// each state and frame buffer format. Only Metal does this. Other renderers
+	/// ignore it and always report Ready.
+	void setProgramAsync(ProgramHandle _handle, bool _async);
+
+	/// Ask before a dispatch that must not be lost.
+	ProgramStatus::Enum getProgramStatus(ProgramHandle _handle);
 
 	/// Replace an external Metal texture without invalidating cached texture handles.
 	/// The backend retains the native texture until queued GPU work has finished.

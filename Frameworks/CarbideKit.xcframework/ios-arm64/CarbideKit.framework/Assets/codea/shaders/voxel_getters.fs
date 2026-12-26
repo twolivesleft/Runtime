@@ -19,7 +19,8 @@ uniform mediump sampler2DArray voxel_textures;
  * @public-api
  */
 vec4 getVoxelColor() {
-    vec4 color = texture(voxel_textures, vec3(getUV0(), floor(getUV1().x + 0.5))) * unpackVoxelUnorm4x8(vertex_zzVoxel.x);
+    vec3 uv = vec3(getUV0(), floor(getUV1().x + 0.5));
+    vec4 color = texture(voxel_textures, uv, u_materialMipBias) * unpackVoxelUnorm4x8(vertex_zzVoxel.x);
 #if defined(VOXEL_CUTOUT)
     if (color.a < 0.5) discard;
     color.a = 1.0;

@@ -10,7 +10,7 @@
 		</data>
 		<key>Headers/AssetKit-Swift.h</key>
 		<data>
-		Cx2ZsyNRtTYEgyg/DUR7qAVBL2Y=
+		WTKvOtHvZNM1JwoLG4JcjaMw+Yg=
 		</data>
 		<key>Headers/AssetKit.h</key>
 		<data>
@@ -22,55 +22,55 @@
 		</data>
 		<key>Info.plist</key>
 		<data>
-		Br/y33KLG+mxXDN/jswKUi/2uy8=
+		QG4XbQVD4ZUXzeaX1YFk5mbyEZ8=
 		</data>
 		<key>Modules/AssetKit.swiftmodule/Project/arm64-apple-tvos-simulator.swiftsourceinfo</key>
 		<data>
-		rFT5vXlgqpV1j2bLujvGHN5EMp4=
+		gufwWJAttF6i51/LhOR/f35bTF0=
 		</data>
 		<key>Modules/AssetKit.swiftmodule/Project/x86_64-apple-tvos-simulator.swiftsourceinfo</key>
 		<data>
-		4iGX9gqe4Ds6NegmKqGSJeS1Lyk=
+		ykfdNITwP90ZCvRhsRKutXowj5k=
 		</data>
 		<key>Modules/AssetKit.swiftmodule/arm64-apple-tvos-simulator.abi.json</key>
 		<data>
-		fZmtC6RdlnQTo15r8m+SMzd/t/U=
+		wMumg01LVeOcxege4tk0M3W8LYQ=
 		</data>
 		<key>Modules/AssetKit.swiftmodule/arm64-apple-tvos-simulator.private.swiftinterface</key>
 		<data>
-		eCPYOlrHqvqHDRQepmsTyDMRnmY=
+		DkzGCwoB/LlhVpoEyrOiP6oxIQs=
 		</data>
 		<key>Modules/AssetKit.swiftmodule/arm64-apple-tvos-simulator.swiftdoc</key>
 		<data>
-		x5WxYFUOSXXVx/VAQZjbd0Em9cc=
+		LFe69MZ825n7KXvaX5+JYy2Ya9Y=
 		</data>
 		<key>Modules/AssetKit.swiftmodule/arm64-apple-tvos-simulator.swiftinterface</key>
 		<data>
-		eCPYOlrHqvqHDRQepmsTyDMRnmY=
+		DkzGCwoB/LlhVpoEyrOiP6oxIQs=
 		</data>
 		<key>Modules/AssetKit.swiftmodule/arm64-apple-tvos-simulator.swiftmodule</key>
 		<data>
-		TKKnOFIoMfGz9QDtBWhQJkr1dZY=
+		jzkRPT7I8tmZxpiUo9Tc0EbS/m8=
 		</data>
 		<key>Modules/AssetKit.swiftmodule/x86_64-apple-tvos-simulator.abi.json</key>
 		<data>
-		fZmtC6RdlnQTo15r8m+SMzd/t/U=
+		wMumg01LVeOcxege4tk0M3W8LYQ=
 		</data>
 		<key>Modules/AssetKit.swiftmodule/x86_64-apple-tvos-simulator.private.swiftinterface</key>
 		<data>
-		ACFfbyjXJY+fZ6buM8dW95HoxOA=
+		4gteWvubXTuW+c9OW+DvnJFBMVE=
 		</data>
 		<key>Modules/AssetKit.swiftmodule/x86_64-apple-tvos-simulator.swiftdoc</key>
 		<data>
-		01p8+90op9+6HPqndy4IgoiELfE=
+		AWZqZIUT1g96KEJ7KA9J6Oah4PA=
 		</data>
 		<key>Modules/AssetKit.swiftmodule/x86_64-apple-tvos-simulator.swiftinterface</key>
 		<data>
-		ACFfbyjXJY+fZ6buM8dW95HoxOA=
+		4gteWvubXTuW+c9OW+DvnJFBMVE=
 		</data>
 		<key>Modules/AssetKit.swiftmodule/x86_64-apple-tvos-simulator.swiftmodule</key>
 		<data>
-		SJmR+uOBfJWlWwYfCzSfZRgMbYk=
+		aZ3d7Du4l4EmJzGjxpjDaOjY8cI=
 		</data>
 		<key>Modules/module.modulemap</key>
 		<data>
@@ -90,7 +90,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			5CfTZanrBtLbBRuDcr5OqWzo59Lb/m+sKQUvttNQiGI=
+			NxQC/iQ1m/L2fWkTtKGmwPpokSOGsbYY1A75l/BlO9Q=
 			</data>
 		</dict>
 		<key>Headers/AssetKit.h</key>
@@ -111,84 +111,84 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			ZMtT3QjMTiuZMriBvgXiGtxfIIQKt1WDoFVt/kA2qtM=
+			ywK4FHpMgJ3LvrAFFPTttqghGqoSE8lYRUXWS7Td0t8=
 			</data>
 		</dict>
 		<key>Modules/AssetKit.swiftmodule/Project/x86_64-apple-tvos-simulator.swiftsourceinfo</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			WqaR/UkuuKK+7Yh+aU4aqBXWBPVV0rT0ioaNfEaBi7I=
+			JWLoH8A3WieKLwQ38ywQtXbx9cUGIkGc2sO+s7dF1ZE=
 			</data>
 		</dict>
 		<key>Modules/AssetKit.swiftmodule/arm64-apple-tvos-simulator.abi.json</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			96NqYI13sGE6AEiOjx4rIBqowBOpd2E0HbecK9ZVq2Q=
+			g+ekdRpICgY25kO8NnKxslByG2U7hYVMUJF0h2g6SSg=
 			</data>
 		</dict>
 		<key>Modules/AssetKit.swiftmodule/arm64-apple-tvos-simulator.private.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			HO4e+HzIZgcRDFCsi3oiLwFmLUaP5ehyxdQKpWRDmzs=
+			Yh7WLkxXhb6PDUhOu94sZm4EOq40Ginna7Ew75BzYO4=
 			</data>
 		</dict>
 		<key>Modules/AssetKit.swiftmodule/arm64-apple-tvos-simulator.swiftdoc</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			BCV9bkVB5tlMCHZfOWrTF5O/Q+YVywNOg8km3gkJCQw=
+			StJdSMIEnYS5lzJEtci+P5JqV8cdwl7dLjPMdF/1rB8=
 			</data>
 		</dict>
 		<key>Modules/AssetKit.swiftmodule/arm64-apple-tvos-simulator.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			HO4e+HzIZgcRDFCsi3oiLwFmLUaP5ehyxdQKpWRDmzs=
+			Yh7WLkxXhb6PDUhOu94sZm4EOq40Ginna7Ew75BzYO4=
 			</data>
 		</dict>
 		<key>Modules/AssetKit.swiftmodule/arm64-apple-tvos-simulator.swiftmodule</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			M1T1DcVia+uwk2AZKAxhnPPfTyVqLmFrsrzjMqn44Po=
+			ICnf19ObdkucpPnLK2Kxq3IrCMj1jKrIcLQwJnuBiXM=
 			</data>
 		</dict>
 		<key>Modules/AssetKit.swiftmodule/x86_64-apple-tvos-simulator.abi.json</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			96NqYI13sGE6AEiOjx4rIBqowBOpd2E0HbecK9ZVq2Q=
+			g+ekdRpICgY25kO8NnKxslByG2U7hYVMUJF0h2g6SSg=
 			</data>
 		</dict>
 		<key>Modules/AssetKit.swiftmodule/x86_64-apple-tvos-simulator.private.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			SoBgKeISX2HKSUUdRuCnfERbV7JdtZnmlvdAVD1Pz7U=
+			JBRjrmUXHYkAdpapXn8WPGO3Enjsa7TBxM9giFt3Z+k=
 			</data>
 		</dict>
 		<key>Modules/AssetKit.swiftmodule/x86_64-apple-tvos-simulator.swiftdoc</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			NDNY2CAJKtFDTw6/KmYlGn6Y65vi402byXUwwmgunkk=
+			rqRiXBcNUGpPr14jQrURieFJoBm2MD97aF2RkOql4yI=
 			</data>
 		</dict>
 		<key>Modules/AssetKit.swiftmodule/x86_64-apple-tvos-simulator.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			SoBgKeISX2HKSUUdRuCnfERbV7JdtZnmlvdAVD1Pz7U=
+			JBRjrmUXHYkAdpapXn8WPGO3Enjsa7TBxM9giFt3Z+k=
 			</data>
 		</dict>
 		<key>Modules/AssetKit.swiftmodule/x86_64-apple-tvos-simulator.swiftmodule</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			S1O+hJqCoQGIBtNvW/vWkiX0sUQnTEImuQYOYbm1t44=
+			G/eUq0CBqpgWfQbM62mfQpvoQs7cB4w/jULpgEujgk0=
 			</data>
 		</dict>
 		<key>Modules/module.modulemap</key>

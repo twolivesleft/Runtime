@@ -34,7 +34,7 @@
 		</data>
 		<key>Headers/LuaKit-Swift.h</key>
 		<data>
-		R6ytnCK8J+/ufXceiHp7m1Dn3HE=
+		S3My8b6xLAfSIr32zFVSqCal200=
 		</data>
 		<key>Headers/LuaKit.h</key>
 		<data>
@@ -130,7 +130,7 @@
 		</data>
 		<key>Info.plist</key>
 		<data>
-		imxnSOw50NG0imMn0l385d0WHCk=
+		Rasw5Ia1Tn2bd3N5YTIo36T8qX4=
 		</data>
 		<key>LuaBridge.lua</key>
 		<data>
@@ -138,27 +138,27 @@
 		</data>
 		<key>Modules/LuaKit.swiftmodule/Project/arm64-apple-ios.swiftsourceinfo</key>
 		<data>
-		8zEPhhzq5KEb83DVZYfL700Xr4o=
+		8JP8AxmCBKxeTgEjd+2t3Y+IUfY=
 		</data>
 		<key>Modules/LuaKit.swiftmodule/arm64-apple-ios.abi.json</key>
 		<data>
-		rIbf3PnRMkCpDqEJNqBbcL+eJQ8=
+		rQVYBbc06op5sNbizBcM2bYbnVU=
 		</data>
 		<key>Modules/LuaKit.swiftmodule/arm64-apple-ios.private.swiftinterface</key>
 		<data>
-		V2BNaYEbNsGv52kz4ZTTeksvNGE=
+		RrvC88PExgFVVj7B0woyedzk89Y=
 		</data>
 		<key>Modules/LuaKit.swiftmodule/arm64-apple-ios.swiftdoc</key>
 		<data>
-		FVWKrWAU3zpbnzVqt6+R6Nrir5w=
+		OLXgf3XXdoX+Z/TRVb4bTs8Fx2w=
 		</data>
 		<key>Modules/LuaKit.swiftmodule/arm64-apple-ios.swiftinterface</key>
 		<data>
-		V2BNaYEbNsGv52kz4ZTTeksvNGE=
+		RrvC88PExgFVVj7B0woyedzk89Y=
 		</data>
 		<key>Modules/LuaKit.swiftmodule/arm64-apple-ios.swiftmodule</key>
 		<data>
-		C12kNcqjpsmlVwDqUV1uOu1rR0k=
+		g5qpACa24fOctD/aBcytctK37eI=
 		</data>
 		<key>Modules/module.modulemap</key>
 		<data>
@@ -316,7 +316,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			maAnD5wmtPHx+qNiHjco5ux7iXoUU4FiWb9r3kkYX08=
+			VRldyJB23m059fRqOE5VgeAeA2fMMlh/dncnKWpOTD8=
 			</data>
 		</dict>
 		<key>Headers/LuaKit.h</key>
@@ -491,42 +491,42 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			db4adRKZJbVoTNxYSaqnd4cI4DPxYA/BGikQNC0QPQM=
+			/z9WF01OeFazevXnYKBMJzL/BdGAJHqt2DOBj+fikR4=
 			</data>
 		</dict>
 		<key>Modules/LuaKit.swiftmodule/arm64-apple-ios.abi.json</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			entsZECdVcnOJx+AIRGGvj6Ldgq8+EjNHoH13vGZLaQ=
+			l9eJq4Z4G+b17UNbZCLyD0ZW6Khd8FVyoWiXx2+F73M=
 			</data>
 		</dict>
 		<key>Modules/LuaKit.swiftmodule/arm64-apple-ios.private.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			wC3E8KsLXwbWws9Grp5fDMhWSsAz2WgGbZfxloXT9ek=
+			i0phMC8f7/4fs5MBU8qPeW1TUF+JqGXsWwKRwSV6hOY=
 			</data>
 		</dict>
 		<key>Modules/LuaKit.swiftmodule/arm64-apple-ios.swiftdoc</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			8rMgNCAV6JWquUwR2jrWeN/BHu0PIC1nBrQzVdT8muk=
+			doTIM5v9RVD7SgpqErTYJQTsUnGbW8VIySJQIdwuz9w=
 			</data>
 		</dict>
 		<key>Modules/LuaKit.swiftmodule/arm64-apple-ios.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			wC3E8KsLXwbWws9Grp5fDMhWSsAz2WgGbZfxloXT9ek=
+			i0phMC8f7/4fs5MBU8qPeW1TUF+JqGXsWwKRwSV6hOY=
 			</data>
 		</dict>
 		<key>Modules/LuaKit.swiftmodule/arm64-apple-ios.swiftmodule</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			TMDNk+kyhWJ/ckqwBBPykVCZAsMpdlXzKBElr7Jjuhw=
+			tlJxJXkpOR/ucQL05UxsvAsQrDUYD5np+VWtKKG74jE=
 			</data>
 		</dict>
 		<key>Modules/module.modulemap</key>

@@ -67,7 +67,10 @@ float D_GGX(float roughness, float NoH, const vec3 h) {
     // Overall this yields better performance, keeping all computations in mediump
 #if defined(TARGET_MOBILE)
     vec3 NxH = cross(shading_normal, h);
-    float oneMinusNoHSquared = dot(NxH, NxH);
+    // NoH is clamped to zero on the back side. The cross product alone
+    // would also approach zero for opposite vectors, creating a second
+    // specular peak. Match 1 - NoH² there and keep precision on the front.
+    float oneMinusNoHSquared = NoH > 0.0 ? dot(NxH, NxH) : 1.0;
 #else
     float oneMinusNoHSquared = 1.0 - NoH * NoH;
 #endif

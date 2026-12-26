@@ -22,7 +22,7 @@
 		</data>
 		<key>Assets/codea/common.glsl</key>
 		<data>
-		+sTFB4YHj/ZJX7+lXC4LQ+Gys1k=
+		h6MQobIXRL5mv4tpsONj7e+gH0U=
 		</data>
 		<key>Assets/codea/component.lua</key>
 		<data>
@@ -150,7 +150,7 @@
 		</data>
 		<key>Assets/codea/shaders/brdf.fs</key>
 		<data>
-		B4s6By8vn3PStEDThZYh8RDxD4U=
+		UCcnAol0uiPgsg6z4UIQhy8x2aU=
 		</data>
 		<key>Assets/codea/shaders/common_getters.fs</key>
 		<data>
@@ -318,7 +318,7 @@
 		</data>
 		<key>Assets/codea/shaders/voxel_getters.fs</key>
 		<data>
-		xgZhnkh1sejmpwprZh8+eWWlZ9U=
+		T7Ow9OWjqK5EHHFaSR8cIjUjbCk=
 		</data>
 		<key>Assets/codea/shaders/voxel_inputs.vs</key>
 		<data>
@@ -348,13 +348,17 @@
 		<data>
 		q9ocsEWCQ1BxynEXVPVAvBdwaq8=
 		</data>
+		<key>Assets/runtime/cameraEffects/bloomMix.fs</key>
+		<data>
+		Jslo4ZlHU0GtGM8jJMCnMQnEb6U=
+		</data>
 		<key>Assets/runtime/cameraEffects/blur.fs</key>
 		<data>
-		HKyfde1p8+bcdmOZlpU91PRwx6Y=
+		WVX1tu/012z4LkAbaEF3edxE+4g=
 		</data>
 		<key>Assets/runtime/cameraEffects/bright.fs</key>
 		<data>
-		oKHVQZkeV9veCxtgtnb4EsQNCH8=
+		eyHiFSVqyqHWCZ2S8chTUIw0x3w=
 		</data>
 		<key>Assets/runtime/cameraEffects/deband.fs</key>
 		<data>
@@ -362,11 +366,23 @@
 		</data>
 		<key>Assets/runtime/cameraEffects/finish.fs</key>
 		<data>
-		m7uZ4PjA+RY2Qy35IjdrY/7zi18=
+		r45A5NA/0UepgByvrKGhNSKZgzk=
 		</data>
 		<key>Assets/runtime/cameraEffects/fullscreen.vs</key>
 		<data>
 		IG50N9IrrTWkyiCz0NWNDSjmX7M=
+		</data>
+		<key>Assets/runtime/cameraEffects/motion.fs</key>
+		<data>
+		1FHVAFoRXW8T/m1wy80R1eeQ5n4=
+		</data>
+		<key>Assets/runtime/cameraEffects/motionMesh.fs</key>
+		<data>
+		uDEALQnEFv5kIhFMCF3l6rxmOh8=
+		</data>
+		<key>Assets/runtime/cameraEffects/motionMesh.vs</key>
+		<data>
+		fXnIc4BqJjC6AOaFCzxizbAbOAo=
 		</data>
 		<key>Assets/runtime/cameraEffects/smaa/AreaTex.png</key>
 		<data>
@@ -434,7 +450,7 @@
 		</data>
 		<key>Assets/runtime/mesh/ShaderV2.lua</key>
 		<data>
-		4aBp8KYdEk340WXCMRKOW6T+2xQ=
+		jphkmBHdo/1Z21XoBj3Te96Y7hE=
 		</data>
 		<key>Assets/runtime/missing/ShaderV2.lua</key>
 		<data>
@@ -474,7 +490,7 @@
 		</data>
 		<key>Assets/runtime/standard/ShaderV2.lua</key>
 		<data>
-		Td7IwFSo5Ju20rZNCZ+xYoVEvmE=
+		u/pB46zn013/qhhI0+bQSN1wONA=
 		</data>
 		<key>Assets/runtime/surface/ShaderV2.lua</key>
 		<data>
@@ -490,7 +506,7 @@
 		</data>
 		<key>Headers/CarbideKit-Swift.h</key>
 		<data>
-		NdR23f8EAn8j5To7wR0N0txipJE=
+		BgTwOtKvhD8XC/YhTp6L7Yo62cI=
 		</data>
 		<key>Headers/CarbideKit.h</key>
 		<data>
@@ -522,7 +538,7 @@
 		</data>
 		<key>Headers/Runtime.hpp</key>
 		<data>
-		Vx31671k2VqUI7o7nTwcTJqgfBc=
+		yUJhzr461TZOT/gAJ8NoU6V6yI0=
 		</data>
 		<key>Headers/SceneDataSource.h</key>
 		<data>
@@ -534,7 +550,7 @@
 		</data>
 		<key>Headers/bgfx.h</key>
 		<data>
-		OgabVEJko65Y8DgY/l1Kzb3fSpU=
+		QI4HsFenTiYzEVjCRPNUSKdHMoM=
 		</data>
 		<key>Headers/defines.h</key>
 		<data>
@@ -542,31 +558,31 @@
 		</data>
 		<key>Info.plist</key>
 		<data>
-		eWSm2SmhB/PbbQ1HVks2toNMHa8=
+		WUvo3VW43b+AuUG2EFUFfUCMBXY=
 		</data>
 		<key>Modules/CarbideKit.swiftmodule/Project/arm64-apple-ios-simulator.swiftsourceinfo</key>
 		<data>
-		hQsD1HU4xf9LMqWrGA7J98k0eoc=
+		XApu4yDtmwispR/VN5sQwo+a9Q0=
 		</data>
 		<key>Modules/CarbideKit.swiftmodule/arm64-apple-ios-simulator.abi.json</key>
 		<data>
-		9aNilHEJeCSQpGTtugl6qG5rSaY=
+		oUUqtiWlRFpnoF0pvV7NHogLKHU=
 		</data>
 		<key>Modules/CarbideKit.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
-		q9jJGLLljD0g3Xh5O05lzjHn1u4=
+		Swr/q4F3EZqEwl8M5P4ihYEOUe8=
 		</data>
 		<key>Modules/CarbideKit.swiftmodule/arm64-apple-ios-simulator.swiftdoc</key>
 		<data>
-		ms4bMqw2+b7ou/Cwe41hqpgazog=
+		JHjjfmxLVIs29WoXaRQRn7g7etE=
 		</data>
 		<key>Modules/CarbideKit.swiftmodule/arm64-apple-ios-simulator.swiftinterface</key>
 		<data>
-		q9jJGLLljD0g3Xh5O05lzjHn1u4=
+		Swr/q4F3EZqEwl8M5P4ihYEOUe8=
 		</data>
 		<key>Modules/CarbideKit.swiftmodule/arm64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		Sb9sPcfFFgoIow1Ausb8zht/IWI=
+		nBFIMihLvuIfzBsZzuREKaQ3FgM=
 		</data>
 		<key>Modules/module.modulemap</key>
 		<data>
@@ -898,7 +914,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			fzoiB6MRESLPTaoar1NnVuxK8Hpyk58x4JVe6KzXNZs=
+			hp6Q/Sg37H+uojzlQjVqXoFv5EBe5/LV3FYX5Z/Vg68=
 			</data>
 		</dict>
 		<key>Assets/codea/component.lua</key>
@@ -1122,7 +1138,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			69QhClA1TJYWhkT6Gexgi9NtYTbdhGANr+0mAUdKjDI=
+			fncedhNi6KxZdEgxgnSB4QXn+DVSB3hk1t2jfRxvHOY=
 			</data>
 		</dict>
 		<key>Assets/codea/shaders/common_getters.fs</key>
@@ -1416,7 +1432,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			UbJwJCflkd9g19zEqln7I0mAMIaGCZU8oS1FTaZZJH0=
+			TwBzDw+YgEfP7IFWFidAjzaq9XwV9hehHbhfHdIqyaw=
 			</data>
 		</dict>
 		<key>Assets/codea/shaders/voxel_inputs.vs</key>
@@ -1468,18 +1484,25 @@
 			sENeOz5OVSOPBfSzBvMFJKGy4gFHgQ1DbqpVT6aFXIA=
 			</data>
 		</dict>
+		<key>Assets/runtime/cameraEffects/bloomMix.fs</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			ZzZjVdpYV2Xl9kzTGtzTjzXfAMHx3IXwoSU5UlLEOcg=
+			</data>
+		</dict>
 		<key>Assets/runtime/cameraEffects/blur.fs</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			DOxfNYv2M9+8A18hhBjCDf7L9Q+2GskslMRKjaUy1Qc=
+			eR05m2kbW9C379rAMihF+MIuxbywmYR1GeLiPu7ZlPY=
 			</data>
 		</dict>
 		<key>Assets/runtime/cameraEffects/bright.fs</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			vHGpAxfF2UZs/KHYaIl8tX2bb5FRir4KYGJBWnhRcIQ=
+			svaSFvzPiPIeKHcypxLoE2VX9aHrhiClhB/7eLPhXMQ=
 			</data>
 		</dict>
 		<key>Assets/runtime/cameraEffects/deband.fs</key>
@@ -1493,7 +1516,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			bkRHB+uWDnkvip36q0j7FRXsVCD5Diy2xpRGP4SXuU0=
+			eDtR4OPEFJDsChCr6W/DIZkq9NFebnxUmJneGqW5iLs=
 			</data>
 		</dict>
 		<key>Assets/runtime/cameraEffects/fullscreen.vs</key>
@@ -1501,6 +1524,27 @@
 			<key>hash2</key>
 			<data>
 			EmmUXEY+IeWdGQu67b7eRcoCV0mcszH73RGThPMmkHI=
+			</data>
+		</dict>
+		<key>Assets/runtime/cameraEffects/motion.fs</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			nbIp4Ys4CBJDpUfNn59HRVhm/AADAj9WJ3JZ+LWSNPw=
+			</data>
+		</dict>
+		<key>Assets/runtime/cameraEffects/motionMesh.fs</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			xPf8Go1ggmz/Tc0/V6/5eTCKmoIOVZ9v0BNsZD0KSx4=
+			</data>
+		</dict>
+		<key>Assets/runtime/cameraEffects/motionMesh.vs</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			MI8MKfoKc/OFlFM+Z1FSBxoYXrzgQY/4rovMtyjizVw=
 			</data>
 		</dict>
 		<key>Assets/runtime/cameraEffects/smaa/AreaTex.png</key>
@@ -1619,7 +1663,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			//uOEJr1LLH7dk6Utb2eAHdF6gVB/bBz+1AicK85514=
+			65WDhXnkUGzS9NdTQ+Km0jH+EVcZ9AX6JR09sjuxTuA=
 			</data>
 		</dict>
 		<key>Assets/runtime/missing/ShaderV2.lua</key>
@@ -1689,7 +1733,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			aCT1RbNHMkwjn8wwba6IfplGfp5ALLWpq3UFzTYwdhY=
+			Yl9ONSWF7Zb+IXhsc6lNG33EfV1gDo5GDjKqpVo54RY=
 			</data>
 		</dict>
 		<key>Assets/runtime/surface/ShaderV2.lua</key>
@@ -1717,7 +1761,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			T+ii6hn6h9bJkofKp5PuGAs5jKgcnqSHyAcnRyVXKCA=
+			fUe2mFqebIOdG08eBh1+YBLbIfNHUy5vBnl/hp4KMP4=
 			</data>
 		</dict>
 		<key>Headers/CarbideKit.h</key>
@@ -1773,7 +1817,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			etiHVmFLT8Wn84ElaKs2F92Z4olSZjODf98VJiKSiNg=
+			Cng1TKsZZeQAFG+QEQsgLHgWHuEOEgdvwlu31HnA7ic=
 			</data>
 		</dict>
 		<key>Headers/SceneDataSource.h</key>
@@ -1794,7 +1838,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			Awvs7HEOb1rRHGbsEZVxhmtmnZihsKrDdRbjAdLleDY=
+			l6jm2hsqZqQ7QqOW6BPpqiVm80eHTVfwkmVDgfb6a5k=
 			</data>
 		</dict>
 		<key>Headers/defines.h</key>
@@ -1808,42 +1852,42 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			PAH6LvbnUEOUsumCWjXoo/B1iqyaNV3ixFKH9X6S72c=
+			B1Ot8jjPbAksi+1XtJKEHrsEKAzEx9+xi9p4Bl3KXzM=
 			</data>
 		</dict>
 		<key>Modules/CarbideKit.swiftmodule/arm64-apple-ios-simulator.abi.json</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			jpOQblf7Kq2p4uhQKG397kOXXH47b9JFTi7oTPARJuk=
+			9VzJr16ghKPxQyVqQq79dayMkqDE0n/MK413jFZkKkI=
 			</data>
 		</dict>
 		<key>Modules/CarbideKit.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			dS42WK2oDSvyff1TEknz+G4qoWxXshpXbmW97sorjuA=
+			AKGGKYCA2H4FCW5Gy4ONzIeav5Tq1pVYKubeRh0pKV4=
 			</data>
 		</dict>
 		<key>Modules/CarbideKit.swiftmodule/arm64-apple-ios-simulator.swiftdoc</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			IpbH0FP6v02MS/bgO7p60zXfFgG/nf0mnY2Ko5nlH7M=
+			sjXaiFwvYA1nQpaUBCgEbM9+jyMqB1KRnrGwT9tjc8Q=
 			</data>
 		</dict>
 		<key>Modules/CarbideKit.swiftmodule/arm64-apple-ios-simulator.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			dS42WK2oDSvyff1TEknz+G4qoWxXshpXbmW97sorjuA=
+			AKGGKYCA2H4FCW5Gy4ONzIeav5Tq1pVYKubeRh0pKV4=
 			</data>
 		</dict>
 		<key>Modules/CarbideKit.swiftmodule/arm64-apple-ios-simulator.swiftmodule</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			W20UjJ49yyehocc/tXURNae0W4hvsGTSoDRSrRWJXh8=
+			sYdd5xm1FgtvYf3nwhbszfL3vAD33dM5uIo/cfl3BjI=
 			</data>
 		</dict>
 		<key>Modules/module.modulemap</key>

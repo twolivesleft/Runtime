@@ -34,7 +34,7 @@
 		</data>
 		<key>Headers/LuaKit-Swift.h</key>
 		<data>
-		JNYbHMYlbU6WnGxnjClOn+ZdBCM=
+		6kJHkbDVSc2rnpmbWWIgMMKLeUQ=
 		</data>
 		<key>Headers/LuaKit.h</key>
 		<data>
@@ -130,7 +130,7 @@
 		</data>
 		<key>Info.plist</key>
 		<data>
-		id8k/S7y9b7sBS4Uqa7lznHqchw=
+		GRq1tC8kqE5OVj6JHTojETDIR7U=
 		</data>
 		<key>LuaBridge.lua</key>
 		<data>
@@ -138,51 +138,51 @@
 		</data>
 		<key>Modules/LuaKit.swiftmodule/Project/arm64-apple-tvos-simulator.swiftsourceinfo</key>
 		<data>
-		SOlupJEi+k4mR26FIF9Mj7IqIDM=
+		8Z1YN4UJhrLvLSuARsBiaWHXN9k=
 		</data>
 		<key>Modules/LuaKit.swiftmodule/Project/x86_64-apple-tvos-simulator.swiftsourceinfo</key>
 		<data>
-		QlCdFxpTGQqgtg3jTP34F2YL/nQ=
+		CJ0Mf8GcxxvbwUAyUPeUzHNBLxU=
 		</data>
 		<key>Modules/LuaKit.swiftmodule/arm64-apple-tvos-simulator.abi.json</key>
 		<data>
-		rIbf3PnRMkCpDqEJNqBbcL+eJQ8=
+		rQVYBbc06op5sNbizBcM2bYbnVU=
 		</data>
 		<key>Modules/LuaKit.swiftmodule/arm64-apple-tvos-simulator.private.swiftinterface</key>
 		<data>
-		dWdcWOFx/e6JzXWq8UcR+REvpb8=
+		xI9xA1U6yBkXYny8Tkh8/SYwMSo=
 		</data>
 		<key>Modules/LuaKit.swiftmodule/arm64-apple-tvos-simulator.swiftdoc</key>
 		<data>
-		Nxw5nmlIxoRGmYdJm6CHjPEOYl8=
+		WrojKrutG47uKY+bqaLMCDMIyFw=
 		</data>
 		<key>Modules/LuaKit.swiftmodule/arm64-apple-tvos-simulator.swiftinterface</key>
 		<data>
-		dWdcWOFx/e6JzXWq8UcR+REvpb8=
+		xI9xA1U6yBkXYny8Tkh8/SYwMSo=
 		</data>
 		<key>Modules/LuaKit.swiftmodule/arm64-apple-tvos-simulator.swiftmodule</key>
 		<data>
-		SEH2QJLoB10+D5xVjJCZDxVd+Ok=
+		PYZCRUZS9H7Wzee9UAOWSJ5J7Pk=
 		</data>
 		<key>Modules/LuaKit.swiftmodule/x86_64-apple-tvos-simulator.abi.json</key>
 		<data>
-		rIbf3PnRMkCpDqEJNqBbcL+eJQ8=
+		rQVYBbc06op5sNbizBcM2bYbnVU=
 		</data>
 		<key>Modules/LuaKit.swiftmodule/x86_64-apple-tvos-simulator.private.swiftinterface</key>
 		<data>
-		G7I3AFibgXeEX/kVZnIXt1/Mq3I=
+		FyhccWa19sf3KZj5KHj4eU0aM8k=
 		</data>
 		<key>Modules/LuaKit.swiftmodule/x86_64-apple-tvos-simulator.swiftdoc</key>
 		<data>
-		mRdQ7nNzSRVJcc54c4j+edoysQ4=
+		VqkEHcPIiDdPindSY3BGfKVmejE=
 		</data>
 		<key>Modules/LuaKit.swiftmodule/x86_64-apple-tvos-simulator.swiftinterface</key>
 		<data>
-		G7I3AFibgXeEX/kVZnIXt1/Mq3I=
+		FyhccWa19sf3KZj5KHj4eU0aM8k=
 		</data>
 		<key>Modules/LuaKit.swiftmodule/x86_64-apple-tvos-simulator.swiftmodule</key>
 		<data>
-		T3K4hGt1LWXCCMHPFc21j1ObEtA=
+		IsHjONzR/zeTUWmKTSjl0DtM7aI=
 		</data>
 		<key>Modules/module.modulemap</key>
 		<data>
@@ -340,7 +340,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			1YaPU6VJPIrR5bD4IPg3mc5teOj2yGKeJTvHenozJTM=
+			Ss0Cpa098f7lHAzjwPg7+GERO1L0+FFPV9m6QL8/P20=
 			</data>
 		</dict>
 		<key>Headers/LuaKit.h</key>
@@ -515,84 +515,84 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			mb/klhFf/Nzk4Txx/o8th4VhdsiZUBuTUS23ElpEsKc=
+			6sT/6/mhvuoCGRPNW8azWQnvzrevv3WPrtIdkBuzaDE=
 			</data>
 		</dict>
 		<key>Modules/LuaKit.swiftmodule/Project/x86_64-apple-tvos-simulator.swiftsourceinfo</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			kJWItE1DvsuCs1ailgZQc9pvaT3UArTpLFfmoJqStj8=
+			aFo1PA9igDaEmmho9gkUIs1Sy01Da/Np9NyVkinpKPA=
 			</data>
 		</dict>
 		<key>Modules/LuaKit.swiftmodule/arm64-apple-tvos-simulator.abi.json</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			entsZECdVcnOJx+AIRGGvj6Ldgq8+EjNHoH13vGZLaQ=
+			l9eJq4Z4G+b17UNbZCLyD0ZW6Khd8FVyoWiXx2+F73M=
 			</data>
 		</dict>
 		<key>Modules/LuaKit.swiftmodule/arm64-apple-tvos-simulator.private.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			ojI/Ixf15b1QHZgDk4oDO0xFWcKPTp1CWpjcE2cOUzs=
+			ShVZEV6RTfNnPVblcDYUNNFkW4D3ga4tgbIse8Kp9K0=
 			</data>
 		</dict>
 		<key>Modules/LuaKit.swiftmodule/arm64-apple-tvos-simulator.swiftdoc</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			UfIhinYuK4Ak0x6oXPnDe6yHKeWyIattam+UdM8ta8g=
+			YZbZVoYx9eyQhXnCh+HaHxIz+Ych/8rIEzB1intncNw=
 			</data>
 		</dict>
 		<key>Modules/LuaKit.swiftmodule/arm64-apple-tvos-simulator.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			ojI/Ixf15b1QHZgDk4oDO0xFWcKPTp1CWpjcE2cOUzs=
+			ShVZEV6RTfNnPVblcDYUNNFkW4D3ga4tgbIse8Kp9K0=
 			</data>
 		</dict>
 		<key>Modules/LuaKit.swiftmodule/arm64-apple-tvos-simulator.swiftmodule</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			Dqf19G8TQHCxXbC5KYaAg4g6cU3xOVBOi2IOGSOOehE=
+			m+bt450Bewomnli+lHpbMFU77OaguD4nrvOxAwV8CcA=
 			</data>
 		</dict>
 		<key>Modules/LuaKit.swiftmodule/x86_64-apple-tvos-simulator.abi.json</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			entsZECdVcnOJx+AIRGGvj6Ldgq8+EjNHoH13vGZLaQ=
+			l9eJq4Z4G+b17UNbZCLyD0ZW6Khd8FVyoWiXx2+F73M=
 			</data>
 		</dict>
 		<key>Modules/LuaKit.swiftmodule/x86_64-apple-tvos-simulator.private.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			nOPipMgnwrktSY2SOaKq255ToNuiYSEr198uvqcy8aE=
+			Jp/WNhpP36kCf111cQZ0lkmNSCkl0xepR2IMtY1oGh0=
 			</data>
 		</dict>
 		<key>Modules/LuaKit.swiftmodule/x86_64-apple-tvos-simulator.swiftdoc</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			CNwiSePLE6eSxRau42z1E7mvXfG+bW9Qu0lReZ5ItGc=
+			m+XOfWQ2e9N+lp0Ad8iBaomHSdoKUu6nJq1+xJiaGeA=
 			</data>
 		</dict>
 		<key>Modules/LuaKit.swiftmodule/x86_64-apple-tvos-simulator.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			nOPipMgnwrktSY2SOaKq255ToNuiYSEr198uvqcy8aE=
+			Jp/WNhpP36kCf111cQZ0lkmNSCkl0xepR2IMtY1oGh0=
 			</data>
 		</dict>
 		<key>Modules/LuaKit.swiftmodule/x86_64-apple-tvos-simulator.swiftmodule</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			GgrNX0sLB26+ldAJH1Wq7H5cG2zbDLeJ4ElkIl8hJ/8=
+			gniTzz6SUF3iq+n9jVLFaz8LzXPXQfVbOrEnggJSmSQ=
 			</data>
 		</dict>
 		<key>Modules/module.modulemap</key>
