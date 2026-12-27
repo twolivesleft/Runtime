@@ -58,8 +58,8 @@ namespace Carbide
     class Mesh;
     typedef std::shared_ptr<Mesh> MeshPtr;
 
-    class Animation;
-    typedef std::shared_ptr<Animation> AnimationPtr;
+    class MeshAnimation;
+    typedef std::shared_ptr<MeshAnimation> MeshAnimationPtr;
 
     class Material;
     typedef std::shared_ptr<Material> MaterialPtr;

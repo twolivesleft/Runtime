@@ -6,7 +6,12 @@
         {"axisColorX", "vec4", {1.0, 1.0, 1.0, 0.8}, color = true},
         {"axisColorZ", "vec4", {1.0, 1.0, 1.0, 0.8}, color = true},
         {"lineColor", "vec4", {0.735, 0.735, 0.735, 0.8}, color = true},
-        {"params", "vec4", {1.0, 1.0, 0.0, 0.0}}
+        {"params", "vec4", {1.0, 1.0, 0.0, 0.0}},
+        -- The plane: a point on it, two axes along it and its normal
+        {"planeOrigin", "vec4", {0.0, 0.0, 0.0, 0.0}},
+        {"planeU", "vec4", {1.0, 0.0, 0.0, 0.0}},
+        {"planeV", "vec4", {0.0, 0.0, 1.0, 0.0}},
+        {"planeNormal", "vec4", {0.0, 1.0, 0.0, 0.0}}
     },
 
     pass =
@@ -63,12 +68,20 @@
                 vec4 axisColorZ;
                 vec4 lineColor;
                 vec4 params;
+                vec4 planeOrigin;
+                vec4 planeU;
+                vec4 planeV;
+                vec4 planeNormal;
             };
             #else
             uniform vec4 axisColorX;
             uniform vec4 axisColorZ;
             uniform vec4 lineColor;
             uniform vec4 params;
+            uniform vec4 planeOrigin;
+            uniform vec4 planeU;
+            uniform vec4 planeV;
+            uniform vec4 planeNormal;
             #endif
 
             layout(location = 1) in vec3 nearPoint; // nearPoint calculated in vertex shader
@@ -82,9 +95,9 @@
                 return smoothstep(threshold-afwidth, threshold+afwidth, value);
             }
 
-            vec4 grid(vec3 fragPos3D, float scale, float thickness)
+            vec4 grid(vec2 planePos, float scale, float thickness)
             {
-                vec2 coord = fragPos3D.xz * scale;
+                vec2 coord = planePos * scale;
                 vec2 derivative = fwidth(coord) * 1.0f;
                 vec2 grid = abs(fract(coord - 0.5) - 0.5) / derivative;
                 vec2 line = vec2(aastep(thickness, grid.x), aastep(thickness, grid.y));
@@ -120,14 +133,19 @@
 
             void main()
             {
-                float t = -nearPoint.y / (farPoint.y - nearPoint.y);
-                vec3 fragPos3D = nearPoint + t * (farPoint - nearPoint);
+                // Where the view ray meets the plane; a ray along the plane never does
+                vec3 ray = farPoint - nearPoint;
+                float facing = dot(ray, planeNormal.xyz);
+                float t = abs(facing) > 1e-6 ? dot(planeOrigin.xyz - nearPoint, planeNormal.xyz) / facing : -1.0;
+                vec3 fragPos3D = nearPoint + max(t, 0.0) * ray;
+                vec3 offset = fragPos3D - planeOrigin.xyz;
+                vec2 planePos = vec2(dot(offset, planeU.xyz), dot(offset, planeV.xyz));
 
                 float linearDepth = clamp(computeLinearDepth(fragPos3D), 0, 200);
                 float fading = max(0.0, smoothstep(linearDepth, 200, 150));
 
                 gl_FragDepth = computeDepth(fragPos3D);
-                fragColor = grid(fragPos3D, params.x, params.y) * float(t > 0) * fading;
+                fragColor = grid(planePos, params.x, params.y) * float(t > 0.0) * fading;
             }
         ]],
     }

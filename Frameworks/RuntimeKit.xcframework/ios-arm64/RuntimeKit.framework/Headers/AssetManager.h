@@ -53,8 +53,6 @@ extern NSString *const kAssetUnknownKey;
 @property (nonatomic, readonly, nonnull) NSString *downloadsPath;
 @property (nonatomic, readonly, nonnull) NSString *documentsPath;
 
-@property (nonatomic, weak, nullable) id<AssetManagerDelegate> delegate;
-
 @property (nonatomic, assign) BOOL allowProjectAssetPack;
 @property (nonatomic, assign) BOOL allowRemoteAssetPacks;
 
@@ -62,6 +60,9 @@ extern NSString *const kAssetUnknownKey;
 
 + (nonnull NSString*) assetPackExtension;
 + (nonnull NSString*) assetPackGroupName;
+
+// Held weakly; every window and asset picker showing the packs follows their downloads
+- (void) addDelegate:(nonnull id<AssetManagerDelegate>)delegate NS_SWIFT_NAME(addDelegate(_:));
 
 - (void) refreshUserAssetPacks;
 

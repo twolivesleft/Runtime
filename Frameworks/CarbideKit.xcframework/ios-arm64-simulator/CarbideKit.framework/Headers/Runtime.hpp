@@ -51,8 +51,9 @@ namespace Carbide
         
         void init();
         bool hasInitialized() { return m_initCalled; }
-        void setup();
-        bool draw();
+        bool setup();
+        // Returns false if setup failed and the host requested a stop.
+        bool draw(bool stopOnSetupError = false);
         int frameCount() const { return m_frameCount; }
         // Submits the frame to bgfx, waiting for the previous one to render
         uint32_t frame();

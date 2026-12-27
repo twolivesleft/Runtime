@@ -196,17 +196,31 @@ else
         end
     end
 
+    -- Lists every file under dirPath, subfolders included ("ep/Atlas.lua"),
+    -- like NSFileManager's enumerator on iOS
     _listDirectory = function(dirPath)
         local files = {}
         local ok, lfs = pcall(_defaultRequire, "lfs")
         if not ok then return files end
-        local iter, dir_obj = lfs.dir(dirPath)
-        if not iter then return files end
-        for entry in iter, dir_obj do
-            if entry ~= "." and entry ~= ".." then
-                table.insert(files, entry)
+        local function walk(dir, prefix)
+            local okDir, iter, dir_obj = pcall(lfs.dir, dir)
+            if not okDir or not iter then return end
+            local entries = {}
+            for entry in iter, dir_obj do
+                if entry ~= "." and entry ~= ".." then
+                    table.insert(entries, entry)
+                end
+            end
+            table.sort(entries)
+            for _, entry in ipairs(entries) do
+                table.insert(files, prefix .. entry)
+                local attr = lfs.attributes(dir .. "/" .. entry)
+                if attr and attr.mode == "directory" then
+                    walk(dir .. "/" .. entry, prefix .. entry .. "/")
+                end
             end
         end
+        walk(dirPath, "")
         return files
     end
 
