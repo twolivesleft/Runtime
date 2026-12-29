@@ -299,6 +299,11 @@ typedef struct global_State {
 /// @TWOLIVESLEFT-BEGIN jfperusse: Add a pointer to the context (see luacontext.c)
   void* context;
 /// @TWOLIVESLEFT-END jfperusse: Add a pointer to the context (see luacontext.c)
+#if LUA_USE_GAMELUA
+  /* Free blocks belonging to the default allocator, shared by coroutines. */
+  void *blockcache[96];  /* exact byte sizes 24 through 119 */
+  l_mem cachedbytes;  /* negative disables reuse */
+#endif
 } global_State;
 
 

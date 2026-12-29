@@ -774,13 +774,6 @@
         ]
       },
       {
-        "kind": "Import",
-        "name": "AVFAudio",
-        "printedName": "AVFAudio",
-        "declKind": "Import",
-        "moduleName": "CarbideKit"
-      },
-      {
         "kind": "TypeDecl",
         "name": "CarbideViewController",
         "printedName": "CarbideViewController",
@@ -2785,42 +2778,42 @@
     {
       "filePath": "\/Users\/jfperusse\/Git\/codea-super-pr-comments\/Carbide\/CarbideKit\/Platform\/iOS\/CarbideViewController.swift",
       "kind": "BooleanLiteral",
-      "offset": 285,
+      "offset": 269,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/jfperusse\/Git\/codea-super-pr-comments\/Carbide\/CarbideKit\/Platform\/iOS\/CarbideViewController.swift",
       "kind": "BooleanLiteral",
-      "offset": 329,
+      "offset": 313,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/jfperusse\/Git\/codea-super-pr-comments\/Carbide\/CarbideKit\/Platform\/iOS\/CarbideViewController.swift",
       "kind": "BooleanLiteral",
-      "offset": 679,
+      "offset": 663,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/jfperusse\/Git\/codea-super-pr-comments\/Carbide\/CarbideKit\/Platform\/iOS\/CarbideViewController.swift",
       "kind": "BooleanLiteral",
-      "offset": 716,
+      "offset": 700,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/jfperusse\/Git\/codea-super-pr-comments\/Carbide\/CarbideKit\/Platform\/iOS\/CarbideViewController.swift",
       "kind": "BooleanLiteral",
-      "offset": 750,
+      "offset": 734,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/jfperusse\/Git\/codea-super-pr-comments\/Carbide\/CarbideKit\/Platform\/iOS\/CarbideViewController.swift",
       "kind": "BooleanLiteral",
-      "offset": 3486,
+      "offset": 1954,
       "length": 4,
       "value": "true"
     },

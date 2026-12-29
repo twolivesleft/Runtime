@@ -102,7 +102,7 @@
 		</data>
 		<key>Headers/lstate.h</key>
 		<data>
-		NNl49MFTdBuNkhrJIomaiANJIHs=
+		IxT5Y7f2kWN4+mjQskKrJsAK8LI=
 		</data>
 		<key>Headers/lua.h</key>
 		<data>
@@ -158,7 +158,7 @@
 		</data>
 		<key>Modules/LuaKit.swiftmodule/arm64-apple-tvos.swiftmodule</key>
 		<data>
-		qJt2uSVfUKoKiyCC/Z1LNLIq4d4=
+		b0m1iU+wTOw8G0bY3Vrf45Tr6t4=
 		</data>
 		<key>Modules/module.modulemap</key>
 		<data>
@@ -435,7 +435,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			mu+E+d/U+Nh/5VOFQE1/qugAeCMBOB61xj6ztw2NTqE=
+			Cb1C92JIUezMWhs5byKj2zbUy6BNm4luutyPo1728V0=
 			</data>
 		</dict>
 		<key>Headers/lua.h</key>
@@ -526,7 +526,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			9sjinyW914+77eN0vVtnbBMu53yVC5bdaTBoTHILM04=
+			fKwZKP5tCnor/a9aiVyh3GpYfUWCBEw96mYgarUOxks=
 			</data>
 		</dict>
 		<key>Modules/module.modulemap</key>

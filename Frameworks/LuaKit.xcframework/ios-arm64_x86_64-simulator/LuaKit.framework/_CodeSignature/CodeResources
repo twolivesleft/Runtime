@@ -102,7 +102,7 @@
 		</data>
 		<key>Headers/lstate.h</key>
 		<data>
-		NNl49MFTdBuNkhrJIomaiANJIHs=
+		IxT5Y7f2kWN4+mjQskKrJsAK8LI=
 		</data>
 		<key>Headers/lua.h</key>
 		<data>
@@ -162,7 +162,7 @@
 		</data>
 		<key>Modules/LuaKit.swiftmodule/arm64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		TZ8+9lP64CEzNdDmc1s7TcQSFWU=
+		3IKTI5jV/Rk+4JjcqSBo/+va8/E=
 		</data>
 		<key>Modules/LuaKit.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<data>
@@ -182,7 +182,7 @@
 		</data>
 		<key>Modules/LuaKit.swiftmodule/x86_64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		DiAOHTRubUNqOmovpnxJzTFr5H4=
+		7JLwkbU/kVBpLIz/7JutlDJSYOU=
 		</data>
 		<key>Modules/module.modulemap</key>
 		<data>
@@ -459,7 +459,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			mu+E+d/U+Nh/5VOFQE1/qugAeCMBOB61xj6ztw2NTqE=
+			Cb1C92JIUezMWhs5byKj2zbUy6BNm4luutyPo1728V0=
 			</data>
 		</dict>
 		<key>Headers/lua.h</key>
@@ -557,7 +557,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			0NoBbgMG3PAbj31BLrfAYzw1gY4b9hkHieBIjGoMJh8=
+			K8C81+zvpZIX+FACtb0DOM+1AzAhEEyUhSgE2/CjSxg=
 			</data>
 		</dict>
 		<key>Modules/LuaKit.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
@@ -592,7 +592,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			mqy80s/cOR6SNYJQDIaM3oa/aqGLNJQ8AhvzFrmqVmc=
+			sXzz6WklXCfRlBFrKaehAkH16MbEOpb4t76CyuNmoMM=
 			</data>
 		</dict>
 		<key>Modules/module.modulemap</key>
