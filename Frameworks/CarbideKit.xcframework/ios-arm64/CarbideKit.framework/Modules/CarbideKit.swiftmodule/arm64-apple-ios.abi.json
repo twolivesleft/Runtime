@@ -1035,6 +1035,128 @@
           },
           {
             "kind": "Var",
+            "name": "projectWillPlay",
+            "printedName": "projectWillPlay",
+            "children": [
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "() -> ()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  }
+                ]
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:10CarbideKit0A14ViewControllerC15projectWillPlayyycvp",
+            "mangledName": "$s10CarbideKit0A14ViewControllerC15projectWillPlayyycvp",
+            "moduleName": "CarbideKit",
+            "declAttributes": [
+              "HasInitialValue",
+              "Preconcurrency",
+              "Custom",
+              "HasStorage",
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeFunc",
+                    "name": "Function",
+                    "printedName": "() -> ()",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "Void",
+                        "printedName": "()"
+                      },
+                      {
+                        "kind": "TypeNominal",
+                        "name": "Void",
+                        "printedName": "()"
+                      }
+                    ]
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:10CarbideKit0A14ViewControllerC15projectWillPlayyycvg",
+                "mangledName": "$s10CarbideKit0A14ViewControllerC15projectWillPlayyycvg",
+                "moduleName": "CarbideKit",
+                "implicit": true,
+                "accessorKind": "get"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Set",
+                "printedName": "Set()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  },
+                  {
+                    "kind": "TypeFunc",
+                    "name": "Function",
+                    "printedName": "() -> ()",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "Void",
+                        "printedName": "()"
+                      },
+                      {
+                        "kind": "TypeNominal",
+                        "name": "Void",
+                        "printedName": "()"
+                      }
+                    ]
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:10CarbideKit0A14ViewControllerC15projectWillPlayyycvs",
+                "mangledName": "$s10CarbideKit0A14ViewControllerC15projectWillPlayyycvs",
+                "moduleName": "CarbideKit",
+                "implicit": true,
+                "accessorKind": "set"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Modify",
+                "printedName": "Modify()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:10CarbideKit0A14ViewControllerC15projectWillPlayyycvM",
+                "mangledName": "$s10CarbideKit0A14ViewControllerC15projectWillPlayyycvM",
+                "moduleName": "CarbideKit",
+                "implicit": true,
+                "accessorKind": "_modify"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
             "name": "loadAndPlay",
             "printedName": "loadAndPlay",
             "children": [
@@ -1429,6 +1551,53 @@
                 "moduleName": "CarbideKit",
                 "implicit": true,
                 "accessorKind": "_modify"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "isClosing",
+            "printedName": "isClosing",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Bool",
+                "printedName": "Swift.Bool",
+                "usr": "s:Sb"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:10CarbideKit0A14ViewControllerC9isClosingSbvp",
+            "mangledName": "$s10CarbideKit0A14ViewControllerC9isClosingSbvp",
+            "moduleName": "CarbideKit",
+            "declAttributes": [
+              "HasInitialValue",
+              "Preconcurrency",
+              "Custom",
+              "HasStorage",
+              "SetterAccess",
+              "AccessControl"
+            ],
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Bool",
+                    "printedName": "Swift.Bool",
+                    "usr": "s:Sb"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:10CarbideKit0A14ViewControllerC9isClosingSbvg",
+                "mangledName": "$s10CarbideKit0A14ViewControllerC9isClosingSbvg",
+                "moduleName": "CarbideKit",
+                "implicit": true,
+                "accessorKind": "get"
               }
             ]
           },
@@ -2792,28 +2961,28 @@
     {
       "filePath": "\/Users\/jfperusse\/Git\/codea-super-pr-comments\/Carbide\/CarbideKit\/Platform\/iOS\/CarbideViewController.swift",
       "kind": "BooleanLiteral",
-      "offset": 663,
+      "offset": 802,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/jfperusse\/Git\/codea-super-pr-comments\/Carbide\/CarbideKit\/Platform\/iOS\/CarbideViewController.swift",
       "kind": "BooleanLiteral",
-      "offset": 700,
+      "offset": 839,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/jfperusse\/Git\/codea-super-pr-comments\/Carbide\/CarbideKit\/Platform\/iOS\/CarbideViewController.swift",
       "kind": "BooleanLiteral",
-      "offset": 734,
+      "offset": 885,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/jfperusse\/Git\/codea-super-pr-comments\/Carbide\/CarbideKit\/Platform\/iOS\/CarbideViewController.swift",
       "kind": "BooleanLiteral",
-      "offset": 1954,
+      "offset": 2105,
       "length": 4,
       "value": "true"
     },

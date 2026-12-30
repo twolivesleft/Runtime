@@ -19,4 +19,5 @@ FOUNDATION_EXPORT const unsigned char CarbideKitVersionString[];
 #import <CarbideKit/CarbideView.h>
 #import <CarbideKit/SceneDataSource.h>
 #import <CarbideKit/CarbideProxyView.h>
+#import <CarbideKit/CarbideModelLoader.h>
 #import <CarbideKit/CarbideOutputDelegate.h>

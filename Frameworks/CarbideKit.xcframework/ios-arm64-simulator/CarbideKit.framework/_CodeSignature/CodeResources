@@ -510,7 +510,11 @@
 		</data>
 		<key>Headers/CarbideKit.h</key>
 		<data>
-		hG3NpDyJPfNlgdqRCse8XydP320=
+		95D9OPKu6VCGm3j7oGxxKV5yzHc=
+		</data>
+		<key>Headers/CarbideModelLoader.h</key>
+		<data>
+		Zf75kXBn2fG/GSsbJBM7UH65nyY=
 		</data>
 		<key>Headers/CarbideOutputDelegate.h</key>
 		<data>
@@ -562,27 +566,27 @@
 		</data>
 		<key>Modules/CarbideKit.swiftmodule/Project/arm64-apple-ios-simulator.swiftsourceinfo</key>
 		<data>
-		ytx6sb2W/LWdWYhV/ZUXOmtjQL8=
+		xorAmn+AT1XN0nhdhEe6IFWpLu4=
 		</data>
 		<key>Modules/CarbideKit.swiftmodule/arm64-apple-ios-simulator.abi.json</key>
 		<data>
-		gIBYx4ivka2a6qLypxnjyG50eWE=
+		UdEDpC/lWRclZcAawB7Jma04Cbk=
 		</data>
 		<key>Modules/CarbideKit.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
-		qJsgQy8TxBn+emqxMyr33QgdtME=
+		k84MTyg+BOyQtYuuHeuxwg5cm3Y=
 		</data>
 		<key>Modules/CarbideKit.swiftmodule/arm64-apple-ios-simulator.swiftdoc</key>
 		<data>
-		JHjjfmxLVIs29WoXaRQRn7g7etE=
+		Dsb6Vk1q4+4G+jRHu3IO91qBqPc=
 		</data>
 		<key>Modules/CarbideKit.swiftmodule/arm64-apple-ios-simulator.swiftinterface</key>
 		<data>
-		qJsgQy8TxBn+emqxMyr33QgdtME=
+		k84MTyg+BOyQtYuuHeuxwg5cm3Y=
 		</data>
 		<key>Modules/CarbideKit.swiftmodule/arm64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		uS7RF+oi4KtNsPsiPMyqth7cxNY=
+		neUDnGs8M+rp64ws4BdBX1kKG/g=
 		</data>
 		<key>Modules/module.modulemap</key>
 		<data>
@@ -1768,7 +1772,14 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			8//wjzxLI9rZD3kfjPxyRwbL7CguhMgADOgpkp4Ptjo=
+			GsXe0bX5nmkPwiJvv0F8gCIjVVQEU7rMlCTY0Kqc9gY=
+			</data>
+		</dict>
+		<key>Headers/CarbideModelLoader.h</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			QkuNeaIvStVen3D5mwuCRYWsrf1oh2NbUm3uzps2C6g=
 			</data>
 		</dict>
 		<key>Headers/CarbideOutputDelegate.h</key>
@@ -1852,42 +1863,42 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			W/Jk4RUnOEVTS3tzYIlCbldIpTZ3gS0Loap438HHirw=
+			8Ez4AXiwIQsVgRuwtoJJSrnxblldFMfeAUnCagWzCcU=
 			</data>
 		</dict>
 		<key>Modules/CarbideKit.swiftmodule/arm64-apple-ios-simulator.abi.json</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			u3gnIOkg1LrLAGoVoQy2KdiD5nhvQGl296+iuFlr8wU=
+			2lqsfe2u0JUk/nnsaeJp1sFDIPSGQFTiGv8ik1trUas=
 			</data>
 		</dict>
 		<key>Modules/CarbideKit.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			9jg7UamZbeQ6MybtZOJM51VmZDyJDuIEI4sfKZLCyPU=
+			t56QQqi/cErrUt1WxBcWfNyz4HvHOMRGROYiTOIO+nw=
 			</data>
 		</dict>
 		<key>Modules/CarbideKit.swiftmodule/arm64-apple-ios-simulator.swiftdoc</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			sjXaiFwvYA1nQpaUBCgEbM9+jyMqB1KRnrGwT9tjc8Q=
+			6Sc5lLlpJmkQ4ReQrr5MJNKbupb4SbroaJZswzLydwc=
 			</data>
 		</dict>
 		<key>Modules/CarbideKit.swiftmodule/arm64-apple-ios-simulator.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			9jg7UamZbeQ6MybtZOJM51VmZDyJDuIEI4sfKZLCyPU=
+			t56QQqi/cErrUt1WxBcWfNyz4HvHOMRGROYiTOIO+nw=
 			</data>
 		</dict>
 		<key>Modules/CarbideKit.swiftmodule/arm64-apple-ios-simulator.swiftmodule</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			y4MQ7h0GOvGlW/0895ojluysiZUC2BIZfReitp6FrSY=
+			KOwEVfcVjfrLgUm6nkluLYE7JWEXSdx/Sb34e1pnfIQ=
 			</data>
 		</dict>
 		<key>Modules/module.modulemap</key>

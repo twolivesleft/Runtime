@@ -43,11 +43,15 @@ public protocol CarbideDelegate {
   }
   @_Concurrency::MainActor @preconcurrency public var projectLoaded: Swift::Bool
   @_Concurrency::MainActor @preconcurrency public var closeButtonPressed: () -> Swift::Void
+  @_Concurrency::MainActor @preconcurrency public var projectWillPlay: () -> Swift::Void
   @_Concurrency::MainActor @preconcurrency public var loadAndPlay: () async throws -> Swift::Void
   @_Concurrency::MainActor @preconcurrency final public let activityType: Swift::String
   @_Concurrency::MainActor @preconcurrency final public let url: Foundation::URL?
   @_Concurrency::MainActor @preconcurrency final public let carbideView: CarbideKit::CarbideView
   @_Concurrency::MainActor @preconcurrency public var delegate: CarbideKit::MulticastDelegate<any CarbideKit::CarbideDelegate>
+  @_Concurrency::MainActor @preconcurrency public var isClosing: Swift::Bool {
+    get
+  }
   @_Concurrency::MainActor @preconcurrency public init(url: Foundation::URL, activityType: Swift::String)
   @objc deinit
   @_Concurrency::MainActor @preconcurrency @objc required dynamic public init?(coder: Foundation::NSCoder)
